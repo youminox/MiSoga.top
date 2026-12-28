@@ -1,0 +1,235 @@
+{
+  "id": 86,
+  "slug": "como-proteger-cable-acero-en-hormigon-asfalto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombrillas-superficies-salto",
+  "title": "Cómo Saltar sobre Asfalto u Hormigón Sin Destruir el Cable en 1 Semana",
+  "metaDescription": "Guía técnica en español sobre saltar la cuerda en asfalto sin romper el cable: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "saltar la cuerda en asfalto sin romper el cable",
+  "secondaryKeywords": [
+    "alfombrillas superficies salto",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver saltar la cuerda en asfalto sin romper el cable con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Entrenamiento exterior sobre pavimento duro",
+    "cableDiameter": "2,5 mm – 4,0 mm recubierto + alfombrilla 6 – 7 mm",
+    "handleMaterial": "Aluminio o polímero con rodamiento sellado",
+    "surfaceNote": "Usa alfombrilla de PVC denso o caucho para anular la abrasión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1218,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saltar la cuerda en asfalto sin romper el cable en pocos días, coloca una alfombrilla de PVC de alta densidad (6 a 7 mm) o caucho vulcanizado bajo tus pies para eliminar el roce mineral. Ajusta la longitud para que el arco apenas toque el suelo, prioriza fundas de nailon o PVC de 2,5 a 4 mm en exteriores y añade un protector termorretráctil en el tramo central.",
+  "comparisonTable": {
+    "caption": "Resistencia del cable según superficie y protección aplicada",
+    "headers": [
+      "Configuración",
+      "Grosor",
+      "Abrasión",
+      "Vida útil",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Acero desnudo en hormigón",
+        "1,8 – 2,0 mm",
+        "Extrema",
+        "2 – 5 días",
+        "Prohibido en exterior"
+      ],
+      [
+        "Acero + PVC fino en asfalto",
+        "2,0 – 2,5 mm",
+        "Alta",
+        "1 – 2 semanas",
+        "Solo sesiones puntuales"
+      ],
+      [
+        "Nailon + funda protectora",
+        "2,5 – 3,2 mm",
+        "Media",
+        "4 – 8 semanas",
+        "Cemento liso sin tapete"
+      ],
+      [
+        "Acero recubierto + alfombrilla",
+        "2,5 – 4,0 mm + 6,35 mm",
+        "Mínima",
+        "6 – 12+ meses",
+        "Diario en asfalto u hormigón"
+      ],
+      [
+        "Soga PVC 5 mm o cuentas",
+        "5,0 mm maciza",
+        "Baja",
+        "3 – 6 meses",
+        "Cardio directo en calle"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope LE Jump Rope Mat",
+      "badge": "Protección de referencia en exterior",
+      "bestFor": "Quienes entrenan con cables de acero recubiertos o sogas lastradas sobre asfalto y hormigón",
+      "category": "Alfombrilla técnica para comba",
+      "cableMaterial": "PVC de alta densidad (6,35 mm · 137 × 91 cm)",
+      "bearingType": "Bordes biselados antitropezones",
+      "priceRange": "85 € – 105 €",
+      "keySpecs": [
+        "137 × 91 cm ovalada",
+        "6,35 mm PVC denso",
+        "3,2 kg con correa"
+      ],
+      "pros": [
+        "Aísla por completo el cable del árido abrasivo",
+        "Dureza firme que conserva el rebote rápido"
+      ],
+      "cons": [
+        "Precio superior al de una esterilla genérica",
+        "Anchura justa en desplazamientos laterales"
+      ],
+      "analysis": "La Crossrope LE Jump Rope Mat resuelve el problema principal de entrenar con cuerda para saltar en patios, aceras o pistas exteriores: la abrasión inmediata del pavimento sobre la camisa plástica. Su compuesto de PVC de alta densidad de 6,35 mm ofrece la firmeza justa para que una comba rápida o lastrada rebote de forma limpia sin hundirse ni frenar el giro en cada contacto. El formato ovalado de 137 × 91 cm cubre la zona exacta de impacto del cable y los bordes biselados evitan que las puntas de las zapatillas se enganchen en secuencias rápidas. Con 3,2 kg de peso, permanece plana sobre cemento irregular sin deslizarse ni levantar esquinas, alargando durante meses la vida de cualquier cable de acero recubierto incluso en entrenamientos diarios exigentes.",
+      "queryES": "Crossrope LE Jump Rope Mat",
+      "queryUS": "Crossrope LE Jump Rope Mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-asfalto-destruye-cable-acero",
+      "heading": "Por qué el asfalto y el hormigón destruyen un cable en días",
+      "level": 2,
+      "paragraphs": [
+        "El asfalto y el hormigón cepillado actúan como una lija gruesa por sus áridos de cuarzo y poros minerales. Al golpear a más de cien revoluciones por minuto, la soga sufre fricción térmica y corte puntual sobre los mismos cinco centímetros centrales.",
+        "Una camisa estándar de PVC mide apenas 0,3 a 0,5 milímetros sobre el alma de acero 7x7. Bastan cuatro sesiones de veinte minutos para pelar ese polímero y abrir las hebras metálicas."
+      ],
+      "bullets": [
+        "El árido grueso reblandece el PVC por calor en cada impacto.",
+        "Un solo hilo roto desestabiliza el giro y parte el núcleo.",
+        "Las juntas del cemento muerden el cable si entra inclinado."
+      ]
+    },
+    {
+      "id": "protocolo-proteccion-inmediata-suelo-funda",
+      "heading": "Protocolo paso a paso para blindar tu comba en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "La defensa más eficaz es interponer una alfombrilla de PVC denso o caucho de 6 a 7 mm entre el suelo y el cable. Esa base amortigua el latigazo sin deformarse ni frenar la velocidad de giro.",
+        "Si entrenas sin tapete, combina cables recubiertos de nailon o PVC grueso (3 a 4 mm) con un protector plástico clip-on o doble funda termorretráctil en el tramo de impacto."
+      ],
+      "callout": {
+        "label": "Regla de oro del ajuste",
+        "text": "Acorta la comba hasta que, pisando el centro con un pie, los mangos lleguen bajo las axilas. Cuatro centímetros de exceso provocan treinta centímetros de arrastre sobre el hormigón."
+      }
+    },
+    {
+      "id": "tabla-progresion-semanal-tecnica-arco",
+      "heading": "Progresión semanal y ajuste técnico para reducir el impacto",
+      "level": 2,
+      "paragraphs": [
+        "Mantener codos pegados al tronco y muñecas a la altura de la cadera proyecta un arco limpio que apenas roza el pavimento. Sigue esta progresión semanal para corregir la postura antes de acelerar.",
+        "Durante los primeros siete días limita el salto a dos o tres centímetros sobre las puntas de los pies, evitando latigazos bruscos contra el cemento."
+      ],
+      "table": {
+        "caption": "Progresión de 7 días y mantenimiento en exteriores",
+        "headers": [
+          "Fase",
+          "Superficie y equipo",
+          "Volumen",
+          "Foco técnico"
+        ],
+        "rows": [
+          [
+            "Días 1 – 2",
+            "Alfombrilla o cemento + funda",
+            "6 × 1 min",
+            "Ajustar longitud sin arrastre"
+          ],
+          [
+            "Días 3 – 4",
+            "Misma base + cable 2,5–3 mm",
+            "8 × 90 s",
+            "Muñecas fijas en cadera"
+          ],
+          [
+            "Días 5 – 7",
+            "Inspección tramo central",
+            "10 × 2 min",
+            "Salto bajo de 2–3 cm"
+          ],
+          [
+            "Semana 2+",
+            "Tapete fijo en series rápidas",
+            "HIIT / dobles",
+            "Rotar protector cada 2 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-habituales-y-senales-desgaste",
+      "heading": "Errores habituales y señales tempranas antes de que parta",
+      "level": 2,
+      "paragraphs": [
+        "Improvisar con una esterilla blanda de yoga o planchas de espuma EVA empeora el problema: los pies se hunden, el cable queda atrapado al pasar y la espuma se desgarra en días.",
+        "Evita caminar arrastrando la cuerda entre series y mantén ambas manos simétricas para no concentrar el desgaste en un lateral."
+      ],
+      "bullets": [
+        "Franja blanquecina o mate en el PVC: aviso inicial de abrasión.",
+        "Cara plana al tacto en el centro: instala protector de inmediato.",
+        "Brillo metálico visible: sustituye el cable antes de que rompa."
+      ]
+    },
+    {
+      "id": "alternativas-sin-alfombrilla-en-asfalto",
+      "heading": "Qué cuerda elegir si vas a entrenar directo sobre pavimento",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no puedas cargar una alfombrilla, cambia el tipo de cuerda en lugar de sacrificar un cable fino. Las sogas de PVC macizo de 5 mm sin alma de acero soportan meses de asfalto.",
+        "Las cuerdas segmentadas con cuentas rígidas también resisten muy bien en hormigón porque las piezas de polímero protegen el cordón interior."
+      ],
+      "callout": {
+        "label": "Estrategia de doble cable",
+        "text": "Reserva tu cable fino de 2,0 o 2,5 mm para caucho o alfombrilla, y usa una soga PVC de 5 mm o cable de nailon con funda en acera."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un cable de acero recubierto saltando directo sobre asfalto?",
+      "answer": "Sin alfombrilla ni funda protectora, un cable de acero con recubrimiento fino de PVC de 2,0 a 2,5 mm suele perder la cobertura en un plazo de cinco a diez sesiones sobre asfalto rugoso. Una vez que el pavimento lija el plástico y expone el trenzado metálico, las hebras pierden tensión rápidamente y pueden partir por completo en una o dos sesiones adicionales."
+    },
+    {
+      "question": "¿Sirve una esterilla de yoga o tatami EVA para proteger la cuerda en hormigón?",
+      "answer": "No es recomendable porque la espuma blanda de yoga o EVA cede bajo el peso corporal y carece de resistencia al cizallamiento continuo. El cable corta la superficie en pocos días, se frena al hundirse en el acolchado y el borde ligero tiende a levantarse con el viento o con el movimiento de los pies, aumentando mucho el riesgo de tropiezos."
+    },
+    {
+      "question": "¿Qué recubre mejor el cable en exteriores: PVC o nailon?",
+      "answer": "El recubrimiento de nailon o poliamida ofrece mayor dureza superficial y resiste mejor la abrasión seca sobre cemento liso que un PVC blando estándar, especialmente en días calurosos de verano. Sin embargo, en asfalto con grava suelta ambos materiales sufren desgaste rápido si no interpones una alfombrilla de alta densidad o un tubo protector central reemplazable en el tramo inferior."
+    },
+    {
+      "question": "¿Puedo poner cinta aislante o tubo termorretráctil para proteger el centro del cable?",
+      "answer": "La cinta aislante común se despega y deja residuos pegajosos en pocos minutos de roce, por lo que no funciona bien en pistas exteriores. En cambio, un trozo de funda termorretráctil de pared media o un protector plástico desmontable colocado en los quince centímetros centrales absorbe el golpe contra el hormigón y se sustituye en pocos segundos cuando muestra desgaste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombrillas-para-saltar-la-cuerda",
+    "mejores-esterillas-antirruido-saltar-piso",
+    "crossrope-le-jump-rope-mat",
+    "elite-srs-jump-rope-mat",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

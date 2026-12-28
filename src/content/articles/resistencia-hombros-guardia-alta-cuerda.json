@@ -1,0 +1,214 @@
+{
+  "id": 132,
+  "slug": "resistencia-hombros-guardia-alta-cuerda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-boxeo-combate",
+  "title": "Resistencia Isométrica de Hombros con Cuerda para No Bajar la Guardia",
+  "metaDescription": "Guía técnica en español sobre resistencia de hombros boxeo saltando la cuerda: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "resistencia de hombros boxeo saltando la cuerda",
+  "secondaryKeywords": [
+    "cuerdas boxeo combate",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver resistencia de hombros boxeo saltando la cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Boxeo, Muay Thai y deportes de combate",
+    "cableDiameter": "4,8 mm – 6,4 mm (PVC denso, cuero o lastre ¼–½ lb)",
+    "handleMaterial": "Polímero antideslizante con rodamientos sellados",
+    "surfaceNote": "Entrena sobre tatami firme, tarima de madera o esterilla de caucho de 6 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1255,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desarrollar resistencia de hombros en boxeo saltando la cuerda y mantener la guardia alta, sostén los codos cerca de las costillas con los hombros descendidos y gira la soga desde las muñecas durante asaltos de tres minutos. Progresa desde una comba de PVC de 5 mm hacia cables lastrados de ¼ o ½ libra e intercala descansos activos sosteniendo los puños en guardia.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de progresión para resistencia isométrica de hombros con cuerda",
+    "headers": [
+      "Fase",
+      "Cuerda",
+      "Cadencia",
+      "Asaltos",
+      "Foco técnico"
+    ],
+    "rows": [
+      [
+        "1. Base postural",
+        "PVC 5 mm (180 g)",
+        "115–125 rpm",
+        "4 x 3 min",
+        "Escápulas bajas y codos pegados"
+      ],
+      [
+        "2. Resistencia local",
+        "Cable ¼ lb (113 g)",
+        "125–135 rpm",
+        "6 x 3 min",
+        "Flujo sanguíneo en deltoides"
+      ],
+      [
+        "3. Carga media",
+        "Cable ½ lb (227 g)",
+        "105–120 rpm",
+        "5 x 3 min",
+        "Tolerancia al lactato sin trapecio"
+      ],
+      [
+        "4. Contraste 90/90",
+        "½ lb + Speed 2,5 mm",
+        "110 / 150 rpm",
+        "4 x 3 min",
+        "Brazos ligeros tras la carga"
+      ],
+      [
+        "5. Transferencia ring",
+        "PVC 5 mm + sombra",
+        "130–145 rpm",
+        "6 x 3 min",
+        "Guardia firme bajo fatiga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope Get Lean Set",
+      "badge": "Sistema progresivo para hombros",
+      "bestFor": "Alternar cables de ¼ lb y ½ lb en asaltos de boxeo",
+      "category": "Cuerda lastrada modular",
+      "cableMaterial": "Acero recubierto de 4,8 mm y 6,4 mm",
+      "bearingType": "Doble rodamiento sellado Fast-Clip",
+      "priceRange": "110 € – 145 € / $115 – $139 USD",
+      "keySpecs": [
+        "Cables de 113 g y 227 g",
+        "Cambio Fast-Clip en 3 s",
+        "Mangos Slim antideslizantes"
+      ],
+      "pros": [
+        "Peso repartido en el cable para tensión uniforme",
+        "Cambio rápido entre ritmo y carga"
+      ],
+      "cons": [
+        "Precio superior a una comba PVC",
+        "Exige elegir talla fija exacta"
+      ],
+      "analysis": "Para mejorar la resistencia de hombros boxeo saltando la cuerda sin estropear la mecánica de los brazos, el Crossrope Get Lean Set permite progresar con precisión mediante dos cables intercambiables. El cable verde de ¼ lb (113 g) mantiene una cadencia viva ideal para bloques largos de entrenamiento comba cardio con el paso del boxeador, generando tensión continua y manejable en el deltoides anterior. Al colocar el cable blanco de ½ lb (227 g) con su cierre rápido Fast-Clip, la fuerza centrífuga exige mayor estabilidad escapular y resistencia al ardor muscular en asaltos de tres minutos sin obligarte a abrir los codos. Como la masa está repartida en el cable y no en los mangos, las muñecas rotan limpias mientras tus hombros sostienen el esfuerzo isométrico real del combate.",
+      "queryES": "Crossrope Get Lean Set",
+      "queryUS": "Crossrope Get Lean Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cae-la-guardia-en-combate",
+      "heading": "Por qué se fatigan los hombros y cae la guardia",
+      "level": 2,
+      "paragraphs": [
+        "En boxeo y Muay Thai, la guardia alta exige una contracción isométrica continua en el deltoides anterior y el manguito rotador. Al sostener los puños arriba entre intercambios, el riego sanguíneo disminuye y la fatiga aparece antes.",
+        "La cuerda para saltar reproduce esa tensión submáxima durante asaltos de tres minutos. Frente al trabajo pesado hasta el fallo, la soga entrena la economía postural y mantiene el flujo sanguíneo constante."
+      ],
+      "bullets": [
+        "Prioriza resistencia capilar frente a fuerza máxima.",
+        "Respira fluido: bloquear el aire dispara la acidez en deltoides.",
+        "Relaja el trapecio entre ráfagas sin bajar las manos."
+      ]
+    },
+    {
+      "id": "postura-escapular-y-tecnica-correcta",
+      "heading": "Alineación de escápulas, codos y muñecas al saltar",
+      "level": 2,
+      "paragraphs": [
+        "Una buena tecnica saltar la cuerda orientada al combate coloca los codos junto a las costillas y las manos delante de la cadera. Mantén los hombros descendidos y el cuello libre cuando suba el pulso.",
+        "El giro nace desde las muñecas con círculos pequeños y antebrazos a noventa grados. Si dibujas óvalos amplios desde el hombro, sobrecargas la articulación y llegas agotado al trabajo de saco."
+      ],
+      "bullets": [
+        "Hombros bajos y pecho abierto en todo momento.",
+        "Codos estables a dos dedos del costado sin aletear.",
+        "Agarre firme sin tensar en exceso los antebrazos."
+      ],
+      "callout": {
+        "label": "Chequeo cada 30 segundos",
+        "text": "Exhala largo cada cuatro giros y deja caer mentalmente los hombros un centímetro; liberarás el trapecio superior al instante."
+      }
+    },
+    {
+      "id": "eleccion-de-cuerda-y-progresion-de-carga",
+      "heading": "Cómo elegir grosor y peso en cuerdas de combate",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de las cuerdas boxeo combate, la masa del cable marca la demanda isométrica real. Una speed rope de acero de 2,5 mm sirve para velocidad pura, pero ofrece poca resistencia sostenida sobre el cinturón escapular a ritmos medios.",
+        "Empieza con PVC sólido de 5 mm o cuero tradicional de unos 180 gramos y progresa hacia cables lastrados de ¼ lb (113 g) y ½ lb (227 g). Descarta las combas con pesas dentro del mango, porque cargan la muñeca sin estabilizar el arco."
+      ],
+      "bullets": [
+        "PVC 5 mm o cuero: base perfecta para seis u ocho asaltos limpios.",
+        "Lastre ¼ a ½ lb en el cable: estímulo directo sin deformar el ritmo.",
+        "Evita cables muy gruesos si priorizas velocidad en el jab."
+      ]
+    },
+    {
+      "id": "protocolos-de-asalto-y-contraste",
+      "heading": "Protocolos de entrenamiento comba cardio y guardia alta",
+      "level": 2,
+      "paragraphs": [
+        "Para transferir el trabajo al ring, aprovecha la pausa entre asaltos. En lugar de soltar los brazos el minuto entero, coloca los puños junto a los pómulos los últimos treinta segundos mientras mantienes desplazamientos suaves.",
+        "El método de contraste 90/90 funciona igual de bien: noventa segundos con cable de ½ lb seguidos de noventa segundos con cuerda ligera de velocidad. Así enseñas al sistema nervioso a sostener la guardia firme con manos ligeras."
+      ],
+      "bullets": [
+        "Descanso activo: 30 s suelto + 30 s en guardia alta entre rondas.",
+        "Superserie de ring: 2 min de comba + 1 min de sombra sin bajar codos."
+      ],
+      "callout": {
+        "label": "Frecuencia semanal",
+        "text": "Dos o tres sesiones de 15 minutos a la semana bastan para notar mayor aguante en la guardia desde la tercera semana."
+      }
+    },
+    {
+      "id": "errores-frecuentes-que-sobrecargan-hombros",
+      "heading": "Errores habituales que tensan el cuello sin ayudar",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual consiste en subir los hombros hacia las orejas cuando llega el cansancio en el quinto asalto. Ese gesto traslada el trabajo al trapecio superior, provoca rigidez cervical y frena tus golpes.",
+        "También perjudica ajustar mal la longitud de la soga. Si queda larga separas los codos hacia fuera para compensar; si queda corta adelantas la cabeza y cierras la postura."
+      ],
+      "bullets": [
+        "Codos abiertos: practica con una toalla pequeña bajo cada axila.",
+        "Salto alto: despega solo 2 o 3 cm para ahorrar energía.",
+        "Medida exacta: pisando el centro, los extremos llegan a la axila baja."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto peso debe tener una cuerda para trabajar la resistencia de hombros en boxeo?",
+      "answer": "El rango óptimo se sitúa entre 113 gramos (¼ lb) y 227 gramos (½ lb) repartidos en el cable, o bien una cuerda de PVC sólido de 5 milímetros cerca de 180 gramos. Con ese peso logras tensión isométrica real en los deltoides durante asaltos de tres minutos sin obligarte a abrir los codos ni deformar el giro natural de las muñecas al acelerar."
+    },
+    {
+      "question": "¿Por qué me duele el cuello o el trapecio superior al saltar varios asaltos?",
+      "answer": "Suele ocurrir por encoger los hombros hacia las orejas cuando el deltoides se fatiga, o por usar una soga demasiado corta que obliga a inclinar la cabeza hacia delante. Mantén las escápulas descendidas en todo momento, pega los codos a las costillas y suelta los brazos cinco segundos al terminar cada asalto antes de subir de nuevo la guardia alta."
+    },
+    {
+      "question": "¿Sirve una cuerda de velocidad ligera para no bajar la guardia en combate?",
+      "answer": "Ayuda al principio porque entrena la coordinación fina y el ritmo respiratorio en asaltos largos, pero un cable ultrafino apenas carga el deltoides anterior. Para ganar resistencia específica de combate conviene combinar la cuerda rápida con una comba de PVC de 5 mm, cuero tradicional o un cable lastrado de ½ lb que aumente la exigencia isométrica sin perder técnica."
+    },
+    {
+      "question": "¿Cuántas veces por semana conviene hacer esta rutina antes o después del saco?",
+      "answer": "Dos o tres sesiones semanales de quince a veinte minutos son suficientes, ya sea como calentamiento técnico antes de hacer sombra o al acabar el trabajo de saco para entrenar bajo fatiga acumulada. Deja al menos un día completo de recuperación entre sesiones intensas con cable lastrado de ½ lb para no restar frescura ni explosividad en días de sparring."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-boxeo-mma",
+    "mejores-cuerdas-de-cuero-boxeo",
+    "everlast-classic-leather-jump-rope",
+    "everlast-evergrip-pvc-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

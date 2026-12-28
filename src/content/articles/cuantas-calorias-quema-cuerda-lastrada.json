@@ -1,0 +1,233 @@
+{
+  "id": 62,
+  "slug": "cuantas-calorias-quema-cuerda-lastrada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-con-peso-lastre",
+  "title": "Calorías Quemadas con Cuerda Lastrada frente a Comba Ligera",
+  "metaDescription": "Guía técnica en español sobre calorias quemadas cuerda pesada vs normal: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "calorias quemadas cuerda pesada vs normal",
+  "secondaryKeywords": [
+    "cuerdas con peso lastre",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver calorias quemadas cuerda pesada vs normal con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio metabólico y fuerza-resistencia",
+    "cableDiameter": "2.5 mm (ligera) vs 6–9 mm (lastrada)",
+    "handleMaterial": "Aluminio moleteado o polímero con rodamiento sellado",
+    "surfaceNote": "Caucho de 6 mm o tarima; evitar asfalto sin funda protectora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una persona de 70 kg quema entre 310 y 370 kcal en 30 minutos con una comba ligera de 100 g, frente a 390–480 kcal usando una cuerda lastrada de 227–454 g. El lastre en el cable eleva entre un 15 % y un 28 % el gasto por minuto al reclutar hombros, antebrazos y core, compensando una cadencia menor.",
+  "comparisonTable": {
+    "caption": "Gasto calórico y especificaciones: comba ligera vs. cuerda lastrada (70 kg)",
+    "headers": [
+      "Tipo",
+      "Diámetro y peso",
+      "Rodamientos",
+      "Cadencia",
+      "Kcal / 30 min"
+    ],
+    "rows": [
+      [
+        "Velocidad acero",
+        "2.5 mm · 100 g",
+        "Doble 608",
+        "130–160 RPM",
+        "310–370 kcal"
+      ],
+      [
+        "Boxer PVC",
+        "5.0 mm · 150 g",
+        "Casquillo/rodamiento",
+        "110–135 RPM",
+        "340–400 kcal"
+      ],
+      [
+        "Lastrada 1/2 lb",
+        "6.0 mm · 227 g",
+        "Doble sellado",
+        "95–115 RPM",
+        "390–450 kcal"
+      ],
+      [
+        "Lastrada 1 lb",
+        "8.5 mm · 454 g",
+        "Reforzado",
+        "75–95 RPM",
+        "430–500 kcal"
+      ],
+      [
+        "Soga Battle",
+        "25 mm · 1.3 kg",
+        "Giro directo",
+        "45–65 RPM",
+        "450–540 kcal (HIIT)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope Get Lean Set",
+      "badge": "Cables intercambiables",
+      "bestFor": "Alternar comba ligera y lastrada en una misma sesión",
+      "category": "Cuerdas con peso y lastre",
+      "cableMaterial": "Acero recubierto (1/4 lb y 1/2 lb)",
+      "bearingType": "Doble rodamiento rápido",
+      "priceRange": "95–120 € / USD",
+      "keySpecs": [
+        "Cables 113 g y 227 g",
+        "Mosquetones rápidos",
+        "Mangos Slim antideslizantes",
+        "4 tallas por estatura"
+      ],
+      "pros": [
+        "Peso real en el cable, no en los mangos.",
+        "Cambio de cable en menos de 10 segundos.",
+        "Giro estable sin enredos a cualquier ritmo."
+      ],
+      "cons": [
+        "Precio alto frente a combas de PVC.",
+        "Requiere esterilla sobre cemento rugoso."
+      ],
+      "analysis": "El Crossrope Get Lean Set ilustra con precisión la diferencia real de calorías quemadas entre cuerda pesada y normal porque incorpora dos cables intercambiables con masa distribuida en toda su longitud: 113 g (1/4 lb) para ritmo continuo y 227 g (1/2 lb) para elevar la carga metabólica. Al conservar idénticos mangos Slim con doble rodamiento industrial sellado, el único factor variable es la inercia rotacional del cable. Esto permite calentar con la cuerda ligera a 125 RPM y pasar en diez segundos al cable lastrado durante bloques HIIT de 40 segundos. De ese modo incrementas el reclutamiento de deltoides, trapecios, antebrazos y abdomen sin castigar muñecas ni perder fluidez técnica en sesiones de entrenamiento comba cardio.",
+      "queryES": "Crossrope Get Lean Set cuerda saltar",
+      "queryUS": "Crossrope Get Lean Set weighted jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisiologia-gasto-calorico-peso-vs-cadencia",
+      "heading": "Por qué cambia el gasto calórico entre cuerda pesada y comba ligera",
+      "level": 2,
+      "paragraphs": [
+        "El consumo energético al saltar la cuerda depende del trabajo mecánico total por minuto, no solo de los giros registrados. Una comba ligera de acero de 2.5 mm pesa cerca de 100 gramos: exige agilidad de pies y ritmo cardiovascular estable hasta 150 RPM, pero mantiene el tren superior casi sin resistencia externa.",
+        "Con una cuerda para saltar lastrada de 227 a 454 gramos en el cable, la fuerza centrífuga se multiplica en cada vuelta. Deltoides, antebrazos, dorsales y abdomen sostienen una contracción isométrica continua que eleva antes las pulsaciones y potencia el consumo de oxígeno postejercicio (EPOC)."
+      ],
+      "bullets": [
+        "Comba ligera (95–120 g): ronda los 10–12 METs en salto continuo moderado a rápido.",
+        "Cuerda lastrada (227–454 g): alcanza 12–14.5 METs manteniendo 80–110 RPM.",
+        "Soga pesada (>1.2 kg): prioriza intervalos cortos de 30–40 segundos por fatiga local."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Para quemar más calorías en 25 minutos sin colapsar los antebrazos, alterna 45 segundos con cable de 227–454 g y 45 segundos de salto suave o descanso activo."
+      }
+    },
+    {
+      "id": "paso-a-paso-tecnica-cuerda-lastrada",
+      "heading": "Paso a paso: cómo adaptar tu técnica al pasar a una soga con peso",
+      "level": 2,
+      "paragraphs": [
+        "Quien domina la comba ligera suele perder ritmo las primeras sesiones con lastre al intentar mover el cable solo con las muñecas. Un diámetro de 6 a 9 mm genera mayor inercia y exige proyectar el giro desde muñeca y antebrazo con los codos pegados al costado.",
+        "Ajustar la medida también optimiza el esfuerzo. Si la cuerda de velocidad se corta a la altura del esternón, una cuerda lastrada rinde mejor llegando justo debajo de la axila para trazar un arco estable sin golpear fuerte el suelo."
+      ],
+      "bullets": [
+        "Paso 1: Pisa el centro del cable con un pie y verifica que los mangos lleguen a la axila.",
+        "Paso 2: Mantén agarre firme sin tensar en exceso los nudillos para retrasar la fatiga.",
+        "Paso 3: Despega solo 2–3 cm del suelo sobre los metatarsos con rodillas semiflexionadas."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-mitos-caloricos",
+      "heading": "Errores habituales que frenan la quema calórica y sobrecargan muñecas",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico es elegir combas con pesas dentro de los mangos pensando que igualan un cable lastrado. Añadir 200 gramos en la empuñadura junto a un cable fino de PVC sobrecarga las muñecas sin crear resistencia centrífuga real en el arco.",
+        "Otro fallo habitual consiste en saltar demasiado alto o patear los talones hacia atrás al aumentar el lastre. Ese exceso de vuelo agota gemelos y tendón de Aquiles antes de acumular el volumen necesario de trabajo cardiovascular."
+      ],
+      "bullets": [
+        "Empezar con sogas de 1 kg desde el primer día: corta las series a los 15 segundos.",
+        "Saltar sobre hormigón sin esterilla: desgasta el polímero del cable y castiga las tibias."
+      ]
+    },
+    {
+      "id": "tabla-progresion-semanal-comba-lastrada",
+      "heading": "Tabla práctica de progresión de 4 semanas y cuándo elegir cada cuerda",
+      "level": 2,
+      "paragraphs": [
+        "Combinar la comba ligera como base técnica con dosis progresivas de lastre evita sobrecargas tendinosas y sostiene un gasto semanal más alto. La tabla asume que ya encadenas 2 minutos seguidos con cuerda convencional.",
+        "Reserva la comba ligera para saltos dobles, juego de pies y cardio largo de 30 minutos; prioriza la cuerda lastrada cuando dispongas de 15–20 minutos y busques máxima densidad calórica con estímulo en hombros y espalda."
+      ],
+      "table": {
+        "caption": "Progresión semanal (sesiones de 20–25 min)",
+        "headers": [
+          "Semana",
+          "Peso de cable",
+          "Intervalos",
+          "Frecuencia",
+          "Kcal / sesión (70 kg)"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "110–150 g",
+            "10 × (45 s / 30 s pausa)",
+            "3 días",
+            "210–250 kcal"
+          ],
+          [
+            "Semana 2",
+            "110 g + 227 g",
+            "12 × (40 s lastrada / 35 s pausa)",
+            "3 días",
+            "260–310 kcal"
+          ],
+          [
+            "Semana 3",
+            "227 g (1/2 lb)",
+            "14 × (45 s / 25 s pausa)",
+            "3–4 días",
+            "300–360 kcal"
+          ],
+          [
+            "Semana 4",
+            "227 g + 454 g",
+            "16 × (40 s / 20 s pausa)",
+            "4 días",
+            "340–410 kcal"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas calorías reales se queman en 15 minutos con cuerda lastrada?",
+      "answer": "En 15 minutos efectivos de intervalos intensos, una persona de 70 kg quema entre 195 y 245 kcal con una cuerda lastrada de 227 a 454 gramos, frente a unas 155–185 kcal con una comba ligera de velocidad. La cifra final depende del peso corporal, de la cadencia mantenida en saltos por minuto y de lo breves que sean las pausas entre bloques."
+    },
+    {
+      "question": "¿Quema más grasa una cuerda con lastre en los mangos o en el cable?",
+      "answer": "El lastre distribuido en el cable genera mayor gasto calórico porque toda la masa gira alrededor del cuerpo y obliga a vencer fuerza centrífuga en cada revolución completa. Los cilindros metálicos ocultos dentro de los mangos apenas aportan inercia al giro, cargan de forma aislada los tendones de la muñeca y provocan fatiga prematura sin elevar proporcionalmente la quema energética real."
+    },
+    {
+      "question": "¿Qué peso de soga elegir si ya salto bien con comba ligera?",
+      "answer": "La transición más eficaz desde una comba estándar de 100 a 140 gramos es un cable lastrado de 227 gramos (1/2 lb) con 5 a 6 mm de grosor y doble rodamiento. Aporta suficiente retroalimentación para sentir el arco, trabajar hombros y elevar las pulsaciones sin destruir la técnica. Pasar directo a sogas de 1 kg suele acortar demasiado las series."
+    },
+    {
+      "question": "¿Puedo usar una cuerda pesada todos los días para adelgazar más rápido?",
+      "answer": "No conviene entrenar con cables de 454 gramos o sogas pesadas a diario, ya que los flexores del antebrazo, los hombros y el tendón de Aquiles requieren entre 24 y 48 horas de recuperación. Lo más eficiente para perder grasa es alternar 3 o 4 sesiones de cuerda lastrada con días de comba ligera suave o caminata rápida sin impacto excesivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-con-peso-lastre",
+    "mejores-sogas-pesadas-battle-jump-rope",
+    "velites-earth-2-0",
+    "crossrope-get-lean-set",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

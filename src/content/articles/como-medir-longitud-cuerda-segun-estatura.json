@@ -1,0 +1,205 @@
+{
+  "id": 31,
+  "slug": "como-medir-longitud-cuerda-segun-estatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Cómo Medir la Longitud Exacta de tu Cuerda Según Estatura y Nivel",
+  "metaDescription": "Guía técnica en español sobre como medir la longitud correcta de una cuerda para saltar: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "como medir la longitud correcta de una cuerda para saltar",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como medir la longitud correcta de una cuerda para saltar con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Ajuste universal (Cardio, Boxeo y Cross-Training)",
+    "cableDiameter": "2,0 mm – 5,0 mm",
+    "handleMaterial": "Aluminio moleteado o polímero técnico",
+    "surfaceNote": "Medir siempre con calzado habitual sobre suelo liso o tapete"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1256,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular como medir la longitud correcta de una cuerda para saltar, pisa el centro del cable con un solo pie, estira ambos extremos junto al torso y observa dónde quedan los topes del cable sin contar el largo del mango. Si estás empezando, el tope debe alcanzar la línea de la axila; con técnica avanzada conviene acortar entre 5 y 8 cm hasta la zona pectoral.",
+  "comparisonTable": {
+    "caption": "Referencia técnica de cable según estatura, nivel y diámetro",
+    "headers": [
+      "Estatura",
+      "Principiante",
+      "Avanzado / DUs",
+      "Cable ideal",
+      "Referencia"
+    ],
+    "rows": [
+      [
+        "1,50 – 1,62 m",
+        "245 – 255 cm",
+        "235 – 245 cm",
+        "PVC 4,5–5 mm",
+        "Axila a pecho"
+      ],
+      [
+        "1,63 – 1,73 m",
+        "260 – 270 cm",
+        "250 – 260 cm",
+        "Acero 2,5 mm",
+        "Axila a pectoral"
+      ],
+      [
+        "1,74 – 1,83 m",
+        "275 – 285 cm",
+        "265 – 275 cm",
+        "Acero 2,0–2,5 mm",
+        "Pecho a esternón"
+      ],
+      [
+        "1,84 – 1,93 m",
+        "290 – 300 cm",
+        "280 – 290 cm",
+        "Acero 2,5–3 mm",
+        "Pectoral a costillas"
+      ],
+      [
+        "Más de 1,94 m",
+        "305 – 315 cm",
+        "295 – 305 cm",
+        "Cable XL 3,0 mm",
+        "Base pectoral"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picsil Bee Rope",
+      "badge": "Ajuste rápido sin herramientas",
+      "bestFor": "Atletas que afinan su medida exacta antes del corte definitivo",
+      "category": "Cuerda de velocidad y ajuste progresivo",
+      "cableMaterial": "Acero trenzado de 2,5 mm recubierto en PVC",
+      "bearingType": "Doble rodamiento de bolas de alta precisión",
+      "priceRange": "20 € – 30 €",
+      "keySpecs": [
+        "Cable de 300 cm con tornillo de bloqueo rápido",
+        "Mangos ligeros de 13,5 cm y 110 g totales",
+        "Diámetro de 2,5 mm compatible con repuestos estándar"
+      ],
+      "pros": [
+        "Permite probar alturas milimétricas sin cortar de inmediato",
+        "Giro estable en saltos dobles y cruces"
+      ],
+      "cons": [
+        "El sobrante requiere tapón hasta realizar el corte",
+        "Desgaste acelerado sobre asfalto abrasivo"
+      ],
+      "analysis": "Al buscar una referencia fiable para ajustar tu comba mientras estabilizas la postura, la Picsil Bee Rope destaca por su sistema de tornillo prisionero accesible sin herramientas complejas. Su cable de acero recubierto de 2,5 mm ofrece una respuesta táctil muy nítida para percibir el arco superior sobre la cabeza y el paso frente a las punteras, evitando la falta de control de los cables de 1,5 mm excesivamente livianos. Gracias a sus 300 cm iniciales de fábrica y mangos ergonómicos de 13,5 cm, permite deslizar los topes centímetro a centímetro durante dos o tres semanas de rodaje práctico. Una vez validada tu postura con los codos pegados al tronco, basta recortar el sobrante con un cortacables limpio y colocar los tapones protectores.",
+      "queryES": "Picsil Bee Rope comba saltar",
+      "queryUS": "Picsil Bee Rope jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-pisada-punto-partida",
+      "heading": "El método de la pisada como punto de partida",
+      "level": 2,
+      "paragraphs": [
+        "Pisar el centro de la soga con un pie y estirar los extremos en vertical es el punto de partida más práctico, siempre que cuides la alineación. Colócate erguido, con zapatillas de entrenamiento y pisando solo con el arco plantar de un pie.",
+        "Separar ambos pies consume hasta 10 cm útiles y provoca cortes demasiado cortos. Con un pie centrado, la unión entre mango y cable debe llegar debajo de las axilas para saltos simples cómodos."
+      ],
+      "bullets": [
+        "Mide con tu calzado habitual, pues la suela añade entre 2 y 3,5 cm.",
+        "Mantén las muñecas pegadas a la cadera al revisar los topes.",
+        "Estira cualquier curva del PVC antes de marcar."
+      ]
+    },
+    {
+      "id": "ajuste-segun-nivel-tecnico",
+      "heading": "Cómo varía la medida según tu nivel y disciplina",
+      "level": 2,
+      "paragraphs": [
+        "Conforme mejoras la técnica, los brazos dejan de abrirse y los codos se estabilizan junto a las costillas. Ese ajuste reduce el diámetro vertical necesario para que el arco pase sobre la cabeza con fluidez.",
+        "Por eso, un practicante intermedio rinde mejor con una comba entre 5 y 8 cm más corta que un principiante de igual estatura. Una cuerda larga rebota fuerte contra el suelo y frena la cadencia."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Antes de cortar el cable definitivo, haz 3 series de 40 saltos simples y 15 dobles observando el impacto: el cable debe rozar suavemente entre 20 y 30 cm delante de tus punteras, sin golpear ni quedarse corto."
+      }
+    },
+    {
+      "id": "influencia-longitud-mango-y-cable",
+      "heading": "Influencia del largo del mango y grosor del cable",
+      "level": 2,
+      "paragraphs": [
+        "Dos cuerdas con idéntica longitud total giran distinto si una monta mangos cortos de 12 cm y otra usa empuñaduras largas de 17 cm para freestyle. El arco útil que rodea tu cuerpo depende del cable flexible más la proyección que sale de la puntera.",
+        "En combas rápidas con rodamiento axial y cable fino de 2,0 mm, mide siempre hasta la unión entre cable y mango. En cuerdas pesadas de PVC de 5 mm o cuentas segmentadas, la inercia abre más la curva y admite 2 o 3 cm adicionales."
+      ],
+      "bullets": [
+        "Mangos cortos (12–14 cm): mide la unión cable-mango a la altura pectoral.",
+        "Mangos largos (16–18 cm): alejan el punto de giro y permiten acortar 3 cm extra.",
+        "Cables pesados (más de 200 g): conserva margen para no sobrecargar los hombros."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-medir-cortar",
+      "heading": "Errores frecuentes al medir y cortar una cuerda nueva",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más costoso es cortar el cable de acero el primer día con alicates romos antes de fijar tus manos. Un recorte apresurado te deja sin margen si cambias a zapatillas con mayor suela.",
+        "Tampoco ajustes haciendo nudos debajo de los mangos en cables recubiertos. Los nudos desequilibran el giro y parten el alma metálica en pocas sesiones."
+      ],
+      "bullets": [
+        "Prueba la medida tres sesiones antes del corte definitivo.",
+        "Usa topes de tornillo o clips snap-lock en lugar de nudos.",
+        "Deja 2 a 3 cm de reserva tras el primer recorte."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-reajuste",
+      "heading": "Protocolo práctico de prueba dinámica en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Grábate de perfil durante 30 segundos saltando a 120 revoluciones por minuto. Comprueba que las manos permanecen ligeramente por delante de la cadera y que los codos apuntan hacia atrás en lugar de abrirse lateralmente.",
+        "Si el cable golpea el suelo demasiado lejos y rebota hacia tus espinillas, acorta 2 cm por lado. Si te enganchas en las punteras pese a saltar apenas 3 a 5 cm del piso, suelta 2 cm del tope y repite la prueba."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si entrenas sobre tapete de goma de 6 mm y suelo duro, calibra la medida sobre el tapete y usa funda protectora para evitar desgaste prematuro."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la longitud correcta de la cuerda para saltar según mi estatura?",
+      "answer": "Como norma técnica general, suma entre 90 y 95 cm a tu estatura total para obtener la longitud inicial del cable, o entre 80 y 85 cm en nivel avanzado. Por ejemplo, una persona de 1,75 m comienza cómoda con 275 cm de cable y progresa gradualmente hacia 265 cm en cuanto domina el giro compacto de muñeca y las series de saltos dobles."
+    },
+    {
+      "question": "¿Dónde deben llegar los mangos al pisar la comba con un pie?",
+      "answer": "Al pisar el centro exacto del cable con un solo pie y tus zapatillas puestas, la unión entre cable y mango debe quedar entre el pecho superior y la línea de la axila en principiantes. Si ya encadenas series fluidas de dobles o cruces con los codos pegados al torso, busca que el tope alcance justo la zona del esternón o pectoral medio."
+    },
+    {
+      "question": "¿Qué pasa si uso una cuerda para saltar demasiado larga o demasiado corta?",
+      "answer": "Una soga demasiado larga pierde tensión centrífuga, golpea fuerte contra el suelo provocando rebotes erráticos y te obliga a separar mucho los brazos para compensar el exceso de arco. Por el contrario, una cuerda demasiado corta reduce el margen libre sobre la cabeza, te fuerza a encoger ambas rodillas en cada salto y genera tropiezos continuos con las punteras de tus zapatillas."
+    },
+    {
+      "question": "¿Puedo acortar una cuerda de PVC o acero sin cortarla definitivamente?",
+      "answer": "Sí, la mayoría de combas de PVC con cierre snap-lock y cables de acero con tornillo prisionero permiten deslizar el tope interior para probar medidas más cortas antes de realizar el corte definitivo. Si el sobrante supera los 8 cm en cables de velocidad, fíjalo temporalmente con tapón de goma o cinta aislante para que no vibre durante el giro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-quitar-memoria-y-curvas-cuerda-pvc",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": 188,
+  "slug": "como-cambiar-rodamientos-gastados-mango",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Cómo Detectar y Reemplazar Rodamientos Bloqueados en tu Speed Rope",
+  "metaDescription": "Guía técnica en español sobre como cambiar rodamientos de una comba: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "como cambiar rodamientos de una comba",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como cambiar rodamientos de una comba con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Speed rope, Cross Training, double unders y boxeo de alta cadencia",
+    "cableDiameter": "1,8 mm – 3,0 mm (cables rápidos compatibles con giro axial y doble rodamiento)",
+    "handleMaterial": "Mangos de aluminio CNC o polímero con rodamientos sellados 608-2RS, 688 o MR105",
+    "surfaceNote": "Limpia el cabezal en seco tras usar magnesio y evita grasas densas que frenan el giro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1112,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para resolver como cambiar rodamientos de una comba, retira el tapón trasero del mango, extrae el circlip o tornillo de fijación y empuja el eje sin golpear la pista interior del repuesto. Mide diámetro interior, exterior y grosor —series 608, 688 o MR105 con sello 2RS—, limpia el alojamiento con alcohol isopropílico e inserta los rodamientos sellados presionando solo su anillo exterior.",
+  "comparisonTable": {
+    "caption": "Diagnóstico técnico de rodamientos comunes en combas de velocidad",
+    "headers": [
+      "Serie / Tipo",
+      "Medidas",
+      "Sellado",
+      "Síntoma de fallo",
+      "Cambio"
+    ],
+    "rows": [
+      [
+        "Serie 608",
+        "8x22x7 mm",
+        "2RS (goma)",
+        "Zumbido y frenazo",
+        "9–15 meses"
+      ],
+      [
+        "Serie 688",
+        "8x16x5 mm",
+        "2RS o ZZ",
+        "Holgura radial",
+        "6–12 meses"
+      ],
+      [
+        "Micro MR105",
+        "5x10x4 mm",
+        "2RS fino",
+        "Giro a saltos",
+        "6–10 meses"
+      ],
+      [
+        "Embridado F688",
+        "8x16x5 mm",
+        "ZZ / 2RS",
+        "Tope axial duro",
+        "8–12 meses"
+      ],
+      [
+        "Casquillo seco",
+        "Polímero",
+        "Sin bolas",
+        "Desgaste ovalado",
+        "4–8 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Doble rodamiento automotriz sellado",
+      "bestFor": "Deportistas que buscan máxima fluidez axial frente a magnesio y sudor",
+      "category": "Speed rope modular de aluminio",
+      "cableMaterial": "Acero con PVC (4 mm base; 2,5 mm y 8 mm intercambiables)",
+      "bearingType": "Doble rodamiento automotriz sellado",
+      "priceRange": "55 € – 99 €",
+      "keySpecs": [
+        "Doble rodamiento sellado antipolvo",
+        "Aluminio con llave Allen integrada",
+        "Desmontaje rápido del cabezal"
+      ],
+      "pros": [
+        "Sellado que frena la entrada de magnesio",
+        "Llave oculta para revisar el eje"
+      ],
+      "cons": [
+        "Precio superior a una comba básica",
+        "Recambios de marca propietarios"
+      ],
+      "analysis": "Cuando un rodamiento convencional empieza a chirriar o bloquearse en mitad de una serie de saltos dobles, el problema suele nacer en un sellado insuficiente frente al sudor y al magnesio del gimnasio. La Velites Earth 2.0 destaca precisamente en este punto gracias a su sistema de doble rodamiento de grado automotriz completamente sellado dentro de unos mangos de aluminio aeroespacial. Ese blindaje impide que las partículas abrasivas penetren en las pistas de acero, manteniendo un giro uniforme tanto en sesiones de cardio continuo como en trabajo explosivo con cables rápidos de 2,5 milímetros. Además, incorpora una llave Allen oculta en el cuerpo del mango que simplifica el acceso para inspeccionar el cable y limpiar el cabezal periódicamente, alargando la vida útil del conjunto sin necesidad de cargar herramientas sueltas.",
+      "queryES": "Velites Earth 2.0 comba rodamientos",
+      "queryUS": "Velites Earth 2.0 jump rope bearings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "senales-rodamientos-gastados-speed-rope",
+      "heading": "Cómo detectar rodamientos bloqueados antes de que fallen",
+      "level": 2,
+      "paragraphs": [
+        "Un rodamiento dañado empieza generando microresistencia que obliga a compensar con las muñecas. Si tu cuerda para saltar pierde inercia al girar o suena un clic seco, las bolas internas acumulan óxido o polvo de magnesio.",
+        "Suelta el cable y gira el ojal con el pulgar aplicando presión lateral. Un conjunto sano rota silencioso; si notas vibración granulada, toca desmontar."
+      ],
+      "bullets": [
+        "Giro en vacío: debe frenar progresivo, nunca de golpe.",
+        "Holgura lateral: cabeceo superior a 0,5 mm indica pista gastada.",
+        "Residuo oscuro junto al retén delata mezcla de sudor y grasa seca."
+      ]
+    },
+    {
+      "id": "herramientas-identificar-medida-rodamiento",
+      "heading": "Herramientas y cómo identificar la medida exacta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir repuestos abre un mango y mide con calibre digital diámetro interno (ID), externo (OD) y grosor. Modelos similares alternan ejes de 5 u 8 milímetros.",
+        "Muchos graban la referencia en el retén, como 608-2RS o 688ZZ. Para entrenamiento comba cardio con tiza, prioriza sellos de goma 2RS sobre tapas metálicas ZZ."
+      ],
+      "bullets": [
+        "Pie de rey para confirmar ID x OD x ancho.",
+        "Pinzas de punta fina para circlips y llave Allen de 1,5–2,5 mm.",
+        "Vaso cilíndrico que apoye solo en la pista exterior."
+      ],
+      "callout": {
+        "label": "Regla de sellado",
+        "text": "Elige acero ABEC-5 o ABEC-7 con sello 2RS frente a cerámicos abiertos: sellar contra polvo y humedad prolonga más la vida útil."
+      }
+    },
+    {
+      "id": "paso-a-paso-como-cambiar-rodamientos",
+      "heading": "Paso a paso: como cambiar rodamientos de una comba",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja sobre un paño claro y ordena arandelas y tapones conforme salgan del cabezal de aluminio para evitar montajes invertidos.",
+        "Inserta los repuestos nuevos presionando únicamente la pista exterior. Empujar el anillo interior marca las pistas con las propias bolas."
+      ],
+      "bullets": [
+        "1. Retira el cable, el tapón trasero o el tornillo del eje.",
+        "2. Extrae el circlip con pinzas sujetándolo para que no salte.",
+        "3. Empuja el eje fuera y limpia el mango con alcohol isopropílico.",
+        "4. Asienta los rodamientos rectos y cierra arandelas, eje y circlip."
+      ]
+    },
+    {
+      "id": "errores-habituales-limpieza-lubricacion",
+      "heading": "Errores habituales al limpiar y lubricar rodamientos",
+      "level": 2,
+      "paragraphs": [
+        "Rociar aflojatodo tipo WD-40 sobre el mango montado disuelve la grasa sellada y deja las bolas secas en dos días, acelerando el gripado.",
+        "Olvidar la arandela separadora entre ambos rodamientos arruina tu tecnica saltar la cuerda: al apretar el eje aprisionas las pistas y el cabezal gira frenado."
+      ],
+      "bullets": [
+        "Evita grasa espesa de litio: añade arrastre en saltos dobles.",
+        "Usa solo una microgota de aceite sintético fino o PTFE seco.",
+        "Cambia cualquier eje doblado o rayado antes de montar repuestos."
+      ]
+    },
+    {
+      "id": "tabla-practica-progresion-mantenimiento",
+      "heading": "Tabla práctica de progresión y mantenimiento preventivo",
+      "level": 2,
+      "paragraphs": [
+        "Los double unders, el magnesio y guardar la soga húmeda en mochila cerrada multiplican la corrosión interna del cabezal.",
+        "Usa esta progresión para decidir cuándo limpiar tu cuerda para saltar, cuándo lubricar y cuándo cambiar la pareja completa."
+      ],
+      "table": {
+        "caption": "Progresión práctica de inspección y reemplazo de rodamientos",
+        "headers": [
+          "Fase",
+          "Frecuencia",
+          "Acción preventiva",
+          "Alerta",
+          "Decisión"
+        ],
+        "rows": [
+          [
+            "Post-sesión",
+            "2–3 d/sem",
+            "Secar mangos con paño",
+            "Sudor en tapón",
+            "Ventilar fuera de bolsa"
+          ],
+          [
+            "Mensual",
+            "3–4 d/sem",
+            "Soplar magnesio en seco",
+            "Ruido de arenilla",
+            "Limpiar con alcohol"
+          ],
+          [
+            "Carga alta",
+            "5–6 d/sem",
+            "Abrir cada 6 semanas",
+            "Giro corto manual",
+            "Desengrasar + gota PTFE"
+          ],
+          [
+            "Desgaste final",
+            "Cualquiera",
+            "Revisar holgura y eje",
+            "Bloqueo o saltos",
+            "Cambiar pareja completa"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden limpiar rodamientos bloqueados sin cambiarlos?",
+      "answer": "Sí, cuando el bloqueo nace solo de magnesio o suciedad y no hay óxido ni holgura en las bolas. Extrae el rodamiento, levanta con cuidado el sello de goma con una aguja fina, lávalo en alcohol isopropílico hasta disolver los restos y deja secar bien. Aplica una sola gota de aceite ligero o lubricante de PTFE y vuelve a encajar el retén."
+    },
+    {
+      "question": "¿Conviene cambiar solo el rodamiento gripado o ambos del mango?",
+      "answer": "Lo más recomendable es sustituir siempre los dos rodamientos del mismo mango —e idealmente los cuatro de la comba— en la misma intervención. Cuando uno falla por fatiga o entrada de humedad, su compañero acumula idénticas horas de carga centrífuga. Cambiar solo uno traslada tensión desigual al repuesto nuevo, acorta su vida útil y genera una ligera asimetría de giro entre ambas manos durante los saltos."
+    },
+    {
+      "question": "¿Merecen la pena rodamientos cerámicos frente a acero inoxidable?",
+      "answer": "En una comba de velocidad suelen rendir mejor a largo plazo los rodamientos de acero cromado o inoxidable con doble sello 2RS que los cerámicos económicos. Una speed rope gira entre 120 y 240 RPM y sufre golpes frecuentes si cae al suelo durante el entrenamiento; ante impactos secos sobre hormigón o caucho, el acero absorbe mucho mejor la carga puntual sin fisurar las bolas internas."
+    },
+    {
+      "question": "¿Por qué la comba gira frenada tras poner rodamientos nuevos?",
+      "answer": "Cuando un cabezal queda duro después del montaje, revisa tres causas habituales: olvidaste colocar la arandela espaciadora entre ambos rodamientos y el cierre está aprisionando las pistas laterales; golpeaste el anillo interior al insertarlos deformando el camino de rodadura; o uno quedó ligeramente cruzado en el alojamiento de aluminio. Desmonta el eje, verifica que asienten rectos y comprueba el giro libre antes de cerrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

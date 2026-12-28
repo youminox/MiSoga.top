@@ -1,0 +1,215 @@
+{
+  "id": 54,
+  "slug": "grosor-ideal-alfombrilla-salto-6mm-vs-8mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombrillas-superficies-salto",
+  "title": "Grosor y Densidad Ideal (6 mm vs 8 mm vs 12 mm): Por Qué No Vale Muy Blanda",
+  "metaDescription": "Guía técnica en español sobre grosor ideal alfombrilla para saltar la cuerda: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "grosor ideal alfombrilla para saltar la cuerda",
+  "secondaryKeywords": [
+    "alfombrillas superficies salto",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver grosor ideal alfombrilla para saltar la cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio, boxeo, doble salto y protección de cables",
+    "cableDiameter": "2,5 mm – 6,0 mm (acero recubierto, PVC y cuentas)",
+    "handleMaterial": "Polímero técnico, PVC de alta densidad o caucho vulcanizado",
+    "surfaceNote": "Grosor óptimo de 6 mm a 8 mm con alta densidad (Shore A 55–70); evitar espuma blanda"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1202,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El grosor ideal alfombrilla para saltar la cuerda se sitúa entre 6 mm y 8 mm, siempre que esté fabricada en PVC de alta densidad o caucho compacto. Este rango absorbe el microimpacto articular sobre cemento o baldosa y protege el cable sin hundir el metatarso. Por encima de 10 o 12 mm en espuma blanda, la base absorbe el rebote, inestabiliza el tobillo y frena la comba.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica por grosor, densidad Shore A y respuesta al salto con comba",
+    "headers": [
+      "Grosor y material",
+      "Densidad",
+      "Retorno elástico",
+      "Estabilidad",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "3–4 mm · Espuma TPE",
+        "Shore A 25–35",
+        "Bajo; se aplasta",
+        "Media-baja",
+        "No apta para zapatillas"
+      ],
+      [
+        "6 mm · PVC denso",
+        "Shore A 60–70",
+        "Rápido y limpio",
+        "Muy alta",
+        "Asfalto, terraza y DU"
+      ],
+      [
+        "7–8 mm · Polímero",
+        "Shore A 55–65",
+        "Equilibrado",
+        "Alta",
+        "Piso interior y tarima"
+      ],
+      [
+        "10–12 mm · Espuma NBR",
+        "Shore A 15–25",
+        "Nulo; absorbe",
+        "Baja",
+        "Solo estiramientos"
+      ],
+      [
+        "12–15 mm · Caucho",
+        "Shore A 70–80",
+        "Firme sin ceder",
+        "Máxima",
+        "Garaje fijo y lastrada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope LE Jump Rope Mat",
+      "badge": "Referencia de 6,35 mm en alta densidad",
+      "bestFor": "Saltar en cemento o tarima buscando equilibrio entre protección articular, rebote rápido y larga vida del cable",
+      "category": "Alfombrilla técnica de PVC para comba",
+      "cableMaterial": "PVC de alta densidad (6,35 mm)",
+      "bearingType": "Bordes biselados antitropezones",
+      "priceRange": "85 € – 105 € / $89 – $99 USD",
+      "keySpecs": [
+        "Grosor técnico de 6,35 mm sin surcos",
+        "Óvalo de 137 × 91 cm adaptado al arco",
+        "Perímetro biselado antitropezones"
+      ],
+      "pros": [
+        "Densidad que conserva el rebote elástico",
+        "Resiste acero recubierto y sogas lastradas"
+      ],
+      "cons": [
+        "Precio superior al de esterillas genéricas",
+        "Anchura justa para saltos laterales amplios"
+      ],
+      "analysis": "La Crossrope LE Jump Rope Mat ejemplifica por qué el grosor ideal alfombrilla para saltar la cuerda depende tanto de la densidad del compuesto como de los milímetros de espesor. Con sus 6,35 mm de PVC de alta densidad, frena la abrasión del asfalto y suaviza el choque repetido sobre cerámica dura sin comportarse como un colchón blando. Al apoyar el metatarso, la superficie cede apenas lo justo para disipar el pico de impacto y devolver energía limpia hacia el siguiente salto, algo imposible en colchonetas de espuma de 10 o 12 mm. Sus bordes biselados perimetrales permiten entrar y salir del óvalo de 137 × 91 cm con pasos laterales o paso del boxeador sin enganchar la puntera de la zapatilla, convirtiéndola en una base fiable para entrenar con cuerdas ligeras, sogas de PVC o cables lastrados.",
+      "queryES": "Crossrope LE Jump Rope Mat",
+      "queryUS": "Crossrope LE Jump Rope Mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-densidad-mas-que-grosor",
+      "heading": "Por qué la densidad importa más que el grosor",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una esterilla gruesa no garantiza menor impacto en rodillas y tibias. La respuesta bajo carga depende de la dureza Shore A y del módulo de compresión, no solo de los milímetros.",
+        "Una base de 6 mm en PVC compacto apenas cede bajo tu peso y recupera su forma antes del siguiente apoyo. En cambio, 12 mm de espuma NBR se aplastan y disipan el impulso."
+      ],
+      "bullets": [
+        "Dureza recomendada para comba: 55 a 70 Shore A.",
+        "Baja densidad fatiga el sóleo y frena el ritmo.",
+        "Retorno rápido sincroniza muñecas y pies."
+      ],
+      "callout": {
+        "label": "Prueba rápida del pulgar",
+        "text": "Si presionas la alfombrilla con el pulgar y se hunde más de la mitad fácilmente, es demasiado blanda para saltar."
+      }
+    },
+    {
+      "id": "duelo-6mm-vs-8mm-vs-12mm",
+      "heading": "6 mm vs 8 mm vs 12 mm: diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "El formato de 6 mm en PVC denso es el estándar para velocidad, dobles y exterior sobre hormigón. Mantiene el contacto limpio del cable, conserva el rebote y pesa cerca de tres kilos para transportarla.",
+        "Subir a 7 u 8 mm en polímero compacto mejora el aislamiento acústico sobre tarima o loseta rígida en casa. Los 12 mm solo funcionan en caucho macizo; en espuma blanda arruinan el salto."
+      ],
+      "bullets": [
+        "6 mm (PVC denso): máximo retorno elástico y agilidad.",
+        "7–8 mm (polímero): menor ruido en piso interior.",
+        "12 mm espuma blanda: hundimiento y tropiezos."
+      ]
+    },
+    {
+      "id": "riesgos-de-usar-alfombrilla-muy-blanda",
+      "heading": "Por qué no vale una base muy blanda",
+      "level": 2,
+      "paragraphs": [
+        "Saltar sobre espuma esponjosa altera la propiocepción del tobillo. Al hundirse el metatarso de forma irregular, peroneos y tendón de Aquiles corrigen sin pausa la pisada, sobrecargando gemelos y fascia plantar.",
+        "Además, la cuerda para saltar pierde velocidad al golpear un material blando: el cable se frena contra la espuma y rebota a destiempo hacia las espinillas."
+      ],
+      "bullets": [
+        "Aumenta el riesgo de torcedura de tobillo.",
+        "Obliga a saltar más alto por frenado de la soga.",
+        "Las zapatillas desgarran rápido la espuma de yoga."
+      ],
+      "callout": {
+        "label": "Error habitual en casa",
+        "text": "Apilar dos esterillas finas de yoga empeora la estabilidad: deslizan entre sí y duplican la deformación."
+      }
+    },
+    {
+      "id": "como-elegir-segun-suelo-peso-y-cuerda",
+      "heading": "Cómo elegir según tu suelo y tipo de soga",
+      "level": 2,
+      "paragraphs": [
+        "Evalúa el suelo donde entrenas habitualmente. Sobre asfalto, patio o cemento rugoso, una alfombrilla de 6 mm en PVC de alta densidad blinda cables de acero recubierto y frena el desgaste.",
+        "En apartamento sobre baldosa o con molestias tibiales, conviene un tapete compacto de 7 u 8 mm con zapatillas ligeras. Con sogas lastradas pesadas, prioriza compuestos densos con bordes biselados."
+      ],
+      "bullets": [
+        "Exterior y dobles: 6 mm en PVC compacto.",
+        "Piso y protección articular: 7–8 mm en polímero.",
+        "Área mínima útil: 120 × 90 cm."
+      ]
+    },
+    {
+      "id": "progresion-adaptacion-superficie-nueva",
+      "heading": "Progresión para adaptar pies y gemelos al tapete",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar de suelo duro a una alfombrilla de 6 u 8 mm modifica ligeramente la cadencia del rebote. Dedica los primeros días a reajustar la longitud de la comba para compensar esos milímetros.",
+        "Empieza con intervalos de 45 a 60 segundos, manteniendo un despegue de 2 a 3 cm y giro desde las muñecas para asimilar el nuevo retorno elástico."
+      ],
+      "bullets": [
+        "Semana 1: 6 × 45 s básico y boxeador.",
+        "Semana 2: 8 × 60 s controlando altura.",
+        "Semana 3: bloques de 2 minutos en el centro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el grosor ideal de una alfombrilla para saltar la cuerda?",
+      "answer": "El grosor óptimo para saltar la cuerda se encuentra entre 6 mm y 8 mm, siempre en materiales compactos como PVC de alta densidad o polímero técnico. Esta medida protege los cables del desgaste contra el cemento y reduce el impacto en rodillas y tobillos sin absorber la energía elástica de la pisada. Más de 10 mm en espuma blanda empeora la técnica."
+    },
+    {
+      "question": "¿Puedo usar una esterilla de yoga de 10 mm o 12 mm para saltar la comba?",
+      "answer": "No es recomendable utilizar colchonetas de yoga o fitness de 10 a 12 mm fabricadas en espuma blanda NBR o TPE. Al comprimirse en exceso bajo el metatarso, generan inestabilidad en el tobillo, frenan el cable en cada contacto con el suelo y se desgarran rápidamente con el roce de las zapatillas deportivas. Solo los tapetes densos mantienen el rebote."
+    },
+    {
+      "question": "¿Es mejor 6 mm o 8 mm si salto dentro de un piso con vecinos abajo?",
+      "answer": "Si entrenas en un apartamento sobre tarima flotante o baldosa, un tapete firme de 7 a 8 mm de alta densidad suele aislar mejor el retumbo grave que uno de 6 mm, siempre que mantengas una técnica silenciosa aterrizando sobre los metatarsos. La diferencia clave está en que sea polímero denso y no espuma esponjosa, combinado con un cable ligero de PVC."
+    },
+    {
+      "question": "¿Se nota mucha diferencia en el rebote del cable entre 6 mm y caucho de 15 mm?",
+      "answer": "El caucho vulcanizado de 12 a 15 mm usado en gimnasios ofrece un rebote firme y muy duradero para cuerdas pesadas, aunque pesa demasiado para moverlo a diario. Una alfombrilla portátil de 6 a 6,35 mm en PVC de alta densidad consigue una respuesta de cable igual de limpia para saltos rápidos y dobles, con la ventaja de poder enrollarla fácilmente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombrillas-para-saltar-la-cuerda",
+    "mejores-esterillas-antirruido-saltar-piso",
+    "crossrope-le-jump-rope-mat",
+    "elite-srs-jump-rope-mat",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

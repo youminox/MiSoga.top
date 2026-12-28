@@ -1,0 +1,240 @@
+{
+  "id": 128,
+  "slug": "diametro-cable-1-8-vs-2-0-vs-2-5-mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Grosor de Cable (1.8, 2.0 y 2.5 mm): Cómo Cambia tu Velocidad",
+  "metaDescription": "Guía técnica en español sobre diferencia grosor cable comba 1.8 2.0 2.5 mm: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "diferencia grosor cable comba 1.8 2.0 2.5 mm",
+  "secondaryKeywords": [
+    "cuerdas velocidad crossfit",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver diferencia grosor cable comba 1.8 2.0 2.5 mm con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cross Training, double unders, triple unders y cardio de alta cadencia",
+    "cableDiameter": "1,8 mm (desnudo/fino) · 2,0 mm (competición) · 2,5 mm (polivalente)",
+    "handleMaterial": "Aluminio ligero con doble rodamiento de alta velocidad",
+    "surfaceNote": "Caucho de gimnasio o esterilla protectora; 1,8 mm nunca sobre hormigón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1258,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia grosor cable comba 1.8 2.0 2.5 mm reside en el equilibrio entre resistencia aerodinámica y retorno táctil. Un cable de 1,8 mm corta el aire con mínima fricción para triple unders y sprints, pero perdona poco el ritmo; el de 2,0 mm ofrece velocidad de competición con control estable; y el de 2,5 mm aporta mayor inercia y durabilidad para consolidar double unders.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de cables de velocidad: 1,8 mm vs 2,0 mm vs 2,5 mm",
+    "headers": [
+      "Criterio",
+      "1,8 mm",
+      "2,0 mm",
+      "2,5 mm"
+    ],
+    "rows": [
+      [
+        "Construcción",
+        "Acero desnudo o nailon fino",
+        "Acero + PVC fino",
+        "Acero + PVC estándar"
+      ],
+      [
+        "Arrastre al aire",
+        "Mínimo",
+        "Bajo",
+        "Moderado"
+      ],
+      [
+        "Feedback en muñeca",
+        "Muy bajo",
+        "Equilibrado",
+        "Alto y claro"
+      ],
+      [
+        "Uso ideal",
+        "Triple unders y sprints",
+        "WODs y double unders",
+        "Aprendizaje y HIIT"
+      ],
+      [
+        "Resistencia al roce",
+        "Solo caucho o tarima",
+        "Goma o tapete",
+        "Alta en goma"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picsil Bee Rope",
+      "badge": "Equilibrio ideal en 2,5 mm",
+      "bestFor": "Atletas que consolidan series largas de double unders antes de bajar a calibres de 2,0 o 1,8 mm",
+      "category": "Comba de velocidad Cross Training",
+      "cableMaterial": "Acero trenzado recubierto de PVC (2,5 mm)",
+      "bearingType": "Doble rodamiento integrado de alta velocidad",
+      "priceRange": "29 € – 39 € / $32 – $42 USD",
+      "keySpecs": [
+        "Cable PVC 2,5 mm",
+        "Aluminio de 14 cm",
+        "Autoajuste sin llave",
+        "Doble rodamiento"
+      ],
+      "pros": [
+        "Grosor de 2,5 mm con retorno táctil claro para mantener ritmo estable",
+        "Sistema de bloqueo sin tornillos que permite acortar la soga al instante"
+      ],
+      "cons": [
+        "Algo menos veloz en punta que un cable desnudo de 1,8 mm",
+        "Exige esterilla o suelo de caucho para conservar intacto el PVC"
+      ],
+      "analysis": "Para entender en la práctica cómo responde cada milímetro de grosor, conviene empezar por una referencia estable de 2,5 mm como la Picsil Bee Rope. Su cable de acero recubierto en PVC ofrece suficiente masa lineal para percibir dónde pasa el arco bajo las zapatillas cuando las pulsaciones suben y la coordinación flaquea. Esa sensación en las muñecas evita acelerar de más o desacompasar el salto en series de cuarenta o sesenta double unders seguidos. Además, sus mangos de aluminio de 14 cm con doble rodamiento giran de forma concéntrica sin cabeceos, mientras que el sistema de autoajuste sin llave permite recortar dos o tres centímetros en segundos a medida que compactas la postura. Es una cuerda para saltar muy agradecida para construir técnica limpia antes de dar el salto hacia cables más finos y exigentes.",
+      "queryES": "Picsil Bee Rope comba velocidad",
+      "queryUS": "Picsil Bee Rope speed jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-diametro-arrastre-y-masa-rotacional",
+      "heading": "Física del diámetro: arrastre aerodinámico y masa rotacional",
+      "level": 2,
+      "paragraphs": [
+        "Al evaluar la diferencia grosor cable comba 1.8 2.0 2.5 mm, siete décimas cambian el giro a 180–220 rpm. Bajar de 2,5 mm a 1,8 mm reduce un 28 % el área frontal contra el aire.",
+        "También cambia la masa lineal: un cable de 1,8 mm requiere menos par en la muñeca para acelerar, mientras la soga de 2,5 mm conserva mayor inercia y mantiene el arco tenso."
+      ],
+      "bullets": [
+        "1,8 mm: mínima fricción aérea y aceleración explosiva en sprints.",
+        "2,0 mm: equilibrio entre velocidad punta y respuesta estable.",
+        "2,5 mm: mayor peso periférico y trayectoria muy predecible."
+      ],
+      "callout": {
+        "label": "Dato biomecánico",
+        "text": "Un cable fino gira más rápido con menos fuerza de muñeca, pero pierde tensión si abres los brazos o dudas medio segundo."
+      }
+    },
+    {
+      "id": "cuando-elegir-1-8-2-0-o-2-5-mm",
+      "heading": "Cuándo elegir 1.8, 2.0 o 2.5 mm según tu nivel",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el cable más delgado desde el principio rara vez mejora tu marca. Si encadenas menos de treinta double unders seguidos, 2,5 mm aporta el retorno táctil necesario para coordinar el salto.",
+        "Al superar cincuenta saltos dobles limpios, bajar a 2,0 mm reduce la fatiga en antebrazos durante WODs largos. El calibre de 1,8 mm queda reservado para triple unders o pruebas cronometradas cortas."
+      ],
+      "bullets": [
+        "2,5 mm: ideal para consolidar saltos dobles, cardio diario o trabajo tras barra.",
+        "2,0 mm: óptimo para Cross Training competitivo con alto volumen.",
+        "1,8 mm: específico para saltos triples y sprints de 30 segundos."
+      ]
+    },
+    {
+      "id": "paso-a-paso-ajustar-comba-al-cambiar-grosor",
+      "heading": "Paso a paso para recalibrar la comba al bajar de grosor",
+      "level": 2,
+      "paragraphs": [
+        "Al pasar de una cuerda para saltar de 2,5 mm a 2,0 o 1,8 mm, tu muñeca espera una carga que desaparece. Si conservas la misma apertura de brazos, la comba se adelanta y golpea las punteras.",
+        "Dedica tres sesiones de ajuste a recalibrar longitud y cadencia antes de meter el cable fino en entrenamientos intensos."
+      ],
+      "bullets": [
+        "Paso 1: Acorta 1 a 2 cm respecto a tu medida en 2,5 mm si saltas con codos pegados.",
+        "Paso 2: Haz 4 × 40 simples rápidos con manos frente a la cadera y agarre de pinza.",
+        "Paso 3: Inserta un doble cada cinco simples acelerando la muñeca sin saltar más alto."
+      ]
+    },
+    {
+      "id": "tabla-practica-progresion-por-diametro",
+      "heading": "Tabla práctica de progresión y cadencia por diámetro",
+      "level": 2,
+      "paragraphs": [
+        "Muchos atletas llevan dos cables intercambiables para ajustar la herramienta al estímulo del día. Así evitan forzar un calibre demasiado ligero bajo fatiga extrema.",
+        "Esta tabla resume la progresión recomendada desde la base rítmica hasta la máxima velocidad."
+      ],
+      "table": {
+        "caption": "Progresión técnica según grosor del cable y objetivo",
+        "headers": [
+          "Fase",
+          "Calibre",
+          "Referencia técnica",
+          "Superficie"
+        ],
+        "rows": [
+          [
+            "Base rítmica",
+            "2,5 mm",
+            "100 simples + 15–30 DU",
+            "Caucho, tarima o esterilla"
+          ],
+          [
+            "Volumen WOD",
+            "2,0 mm",
+            "40–80 DU bajo fatiga",
+            "Caucho liso o tapete"
+          ],
+          [
+            "Velocidad punta",
+            "1,8 mm",
+            "80+ DU o 10+ triple unders",
+            "Caucho fino o madera"
+          ],
+          [
+            "Mixta",
+            "2,5 + 2,0 mm",
+            "Calentamiento y serie rápida",
+            "Gimnasio interior"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-habituales-y-desgaste-por-superficie",
+      "heading": "Errores habituales al cambiar de grosor y cuidado del cable",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es comprar 1,8 mm para intentar desbloquear los primeros double unders. Sin peso periférico, el atleta tensa los hombros y recibe latigazos muy dolorosos.",
+        "También acorta la vida útil usar 1,8 o 2,0 mm directo sobre cemento o asfalto: el árido lija la camisa fina en pocas sesiones y abre las hebras de acero."
+      ],
+      "bullets": [
+        "Enrolla los cables finos en bucles amplios de 20 cm sin doblar el acero.",
+        "Revisa el casquillo del mango: 1,8 mm marca rápido topes plásticos gastados.",
+        "Si tropiezas en talones, regresa temporalmente a 2,5 mm para recuperar ritmo."
+      ],
+      "callout": {
+        "label": "Regla de transición",
+        "text": "Pasa a 1,8 mm solo cuando encadenes 50 double unders limpios con 2,0 o 2,5 mm sin abrir los codos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre un cable de 1,8 mm y uno de 2,5 mm?",
+      "answer": "Un cable de 1,8 mm ofrece menos resistencia al aire y exige menor esfuerzo de muñeca para alcanzar cadencias altísimas, por lo que destaca en sprints y saltos triples. En cambio, una soga de 2,5 mm incorpora más recubrimiento de PVC, aporta mayor sensación del giro en las manos, perdona pequeños desajustes de coordinación bajo fatiga y resiste mejor el roce continuo sobre el suelo."
+    },
+    {
+      "question": "¿Qué grosor de cable es mejor para aprender double unders desde cero?",
+      "answer": "El calibre más recomendable para aprender double unders es 2,5 mm con recubrimiento de PVC sobre alma de acero trenzado. Ese diámetro conserva la velocidad propia de una speed rope pero mantiene suficiente retorno táctil para sentir en qué instante pasa el cable bajo tus pies. Bajar antes de tiempo a 1,8 mm suele provocar tropiezos constantes y golpes bastante más dolorosos en gemelos."
+    },
+    {
+      "question": "¿Puedo usar un cable de 1,8 mm o 2,0 mm en cualquier mango de comba?",
+      "answer": "No siempre resulta compatible sin verificar el cabezal. Muchos mangos con sistema de autoajuste rápido están calibrados para cables de 2,5 mm y pueden patinar si insertas un cordón desnudo de 1,8 mm sin casquillo adaptador. En cambio, las empuñaduras con tornillo prisionero o topes específicos suelen aceptar sin problema diámetros entre 1,8 mm y 2,5 mm siempre que fijes bien el prisionero."
+    },
+    {
+      "question": "¿Cuánto dura un cable fino de 2,0 mm si salto en cemento o asfalto?",
+      "answer": "Sobre hormigón cepillado o asfalto rugoso, un cable recubierto de 2,0 mm puede pelar su camisa protectora en apenas cinco a diez sesiones de veinte minutos, dejando expuesto el trenzado metálico hasta partirse. Si necesitas entrenar en exteriores, coloca debajo una alfombrilla de PVC de alta densidad o reserva el pavimento directo para una comba de PVC macizo de 5 mm o cable de 2,5 mm con funda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

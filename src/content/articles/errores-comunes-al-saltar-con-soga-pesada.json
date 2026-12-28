@@ -1,0 +1,248 @@
+{
+  "id": 256,
+  "slug": "errores-comunes-al-saltar-con-soga-pesada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-con-peso-lastre",
+  "title": "6 Errores Frecuentes al Saltar con Cuerda Pesada y Cómo Corregirlos",
+  "metaDescription": "Guía técnica en español sobre errores al saltar con cuerda pesada: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "errores al saltar con cuerda pesada",
+  "secondaryKeywords": [
+    "cuerdas con peso lastre",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver errores al saltar con cuerda pesada con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Corrección técnica con lastre y cardio metabólico",
+    "cableDiameter": "6 mm a 12 mm (cable lastrado o soga trenzada)",
+    "handleMaterial": "Aluminio moleteado o polímero con doble rodamiento",
+    "surfaceNote": "Caucho de 6–8 mm o tarima; evitar cemento desnudo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los errores al saltar con cuerda pesada más frecuentes son separar los codos, girar desde los hombros, usar demasiado lastre inicial, saltar muy alto, ajustar mal el largo y entrenar sobre cemento sin protección. Corregir la postura, limitar las series a 20–40 segundos y progresar desde 225 g evita sobrecargas en muñecas, antebrazos y tendón de Aquiles.",
+  "comparisonTable": {
+    "caption": "Mapa de errores al saltar con cuerda pesada y su ajuste técnico",
+    "headers": [
+      "Error",
+      "Síntoma",
+      "Riesgo",
+      "Corrección",
+      "Objetivo"
+    ],
+    "rows": [
+      [
+        "Separar codos",
+        "Brazos en cruz",
+        "Acorta arco y tropiezos",
+        "Pega codos al torso",
+        "Manos a 10–15 cm"
+      ],
+      [
+        "Girar hombros",
+        "Círculos amplios",
+        "Fatiga del deltoides",
+        "Gira desde muñecas",
+        "Arco compacto"
+      ],
+      [
+        "Peso excesivo",
+        "Soga ≥ 850 g inicial",
+        "Tendinitis en agarre",
+        "Empieza con 225–300 g",
+        "85–105 RPM"
+      ],
+      [
+        "Salto muy alto",
+        "Vuelo > 6 cm",
+        "Sobrecarga en Aquiles",
+        "Rebote en metatarsos",
+        "Despegue 2–3 cm"
+      ],
+      [
+        "Suelo abrasivo",
+        "Rebote seco en cemento",
+        "Periostitis y desgaste",
+        "Esterilla de caucho",
+        "Grosor 6–8 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Progresión Controlada",
+      "bestFor": "Corregir errores técnicos con carga intermedia antes de pasar a sogas de 1 lb o más",
+      "category": "Cuerdas con peso y lastre",
+      "cableMaterial": "Acero recubierto de 4 mm (opcionales 2,5 mm y 8 mm)",
+      "bearingType": "Doble rodamiento sellado en aluminio CNC",
+      "priceRange": "55 € – 85 € / $60 – $90 USD",
+      "keySpecs": [
+        "310 g de peso base total",
+        "Lastres roscables de 50 a 200 g",
+        "Mangos moleteados antideslizantes",
+        "Cables intercambiables de 2,5 a 8 mm"
+      ],
+      "pros": [
+        "Permite subir la resistencia de forma gradual sin forzar muñecas.",
+        "Rodamientos fluidos que evitan tirones al corregir la simetría.",
+        "Moleteado firme para sujetar sin apretar en exceso los dedos."
+      ],
+      "cons": [
+        "El lastre en los mangos no replica el arco de una soga de 1 lb.",
+        "Cambiar de cable requiere roscar el tope con llave."
+      ],
+      "analysis": "La Velites Earth 2.0 destaca para corregir errores al saltar con cuerda pesada porque ofrece un escalón intermedio muy controlado entre una comba fina y una soga de medio kilo. Su configuración base con cable de acero recubierto de 4 mm y mangos de aluminio CNC ronda los 310 gramos, peso suficiente para sentir el paso del arco y detectar si una mano gira más abierta que la otra. Gracias al doble rodamiento sellado, el cable gira sin bloqueos mecánicos y evita que compenses la fricción tirando desde el hombro. Además, su sistema modular admite lastres internos roscables y un cable grueso de 8 mm para endurecer el entrenamiento comba cardio cuando tu postura ya sea estable, evitando las sobrecargas habituales por saltar demasiado pronto a una soga de un kilo.",
+      "queryES": "Velites Earth 2.0 cuerda saltar",
+      "queryUS": "Velites Earth 2.0 weighted jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-soga-pesada-amplifica-fallos-tecnicos",
+      "heading": "Por qué la cuerda pesada amplifica los fallos de técnica",
+      "level": 2,
+      "paragraphs": [
+        "Con una comba ligera de 100 gramos, muchos fallos pasan inadvertidos por la baja inercia del cable. Con cuerdas con peso lastre de 250 a 900 gramos, la fuerza centrífuga multiplica cualquier asimetría entre brazos.",
+        "Ese lastre actúa como detector inmediato: si subes una mano más que otra o retrasas una muñeca, el cable pierde plano de giro y golpea de lado el suelo."
+      ],
+      "bullets": [
+        "Exige estabilidad continua del core y las escápulas.",
+        "Desviar los codos altera enseguida el punto de impacto.",
+        "Apretar el mango agota el antebrazo antes de tiempo."
+      ]
+    },
+    {
+      "id": "errores-tren-superior-codos-munecas-y-hombros",
+      "heading": "Errores 1 y 2: separar los codos y girar desde los hombros",
+      "level": 2,
+      "paragraphs": [
+        "Abrir los codos hacia fuera conforme pesa el cable acorta el arco útil de la cuerda para saltar bajo los pies y provoca tropiezos en las punteras.",
+        "El segundo fallo es trazar círculos amplios desde el hombro. Ese gesto fatiga el deltoides en segundos y desordena tu tecnica saltar la cuerda."
+      ],
+      "bullets": [
+        "Codos pegados a las costillas y manos delante de la cadera.",
+        "Giro compacto impulsado desde muñecas y antebrazos.",
+        "Agarre firme con pulgar e índice sin apretar en exceso."
+      ],
+      "callout": {
+        "label": "Prueba rápida de postura",
+        "text": "Sujeta una toalla bajo cada axila 20 segundos con cable de 225 g; si cae, estás abriendo los brazos."
+      }
+    },
+    {
+      "id": "errores-tren-inferior-altura-cadencia-y-apoyo",
+      "heading": "Errores 3 y 4: saltar demasiado alto y meter doble rebote",
+      "level": 2,
+      "paragraphs": [
+        "Ante el grosor de una soga pesada, muchos usuarios flexionan atrás las rodillas o despegan seis u ocho centímetros por miedo al impacto. Ese vuelo innecesario fatiga gemelos y tendones antes de tiempo.",
+        "También perjudica introducir un doble bote entre giros o caer sobre los talones. Aunque la cadencia con lastre sea más pausada, cada vuelta exige un único apoyo elástico sobre los metatarsos."
+      ],
+      "bullets": [
+        "Despegue mínimo de 2 a 3 centímetros sobre el suelo.",
+        "Rodillas semiflexionadas y tobillos reactivos en cada aterrizaje.",
+        "Series breves de 30 giros contando un solo bote por vuelta."
+      ]
+    },
+    {
+      "id": "errores-longitud-lastre-y-superficie",
+      "heading": "Errores 5 y 6: exceso de lastre, largo erróneo y suelo duro",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de una comba fina directamente a una soga de un kilo suele provocar sobrecargas en muñecas y trapecios. El lastre debe escalarse respetando la adaptación tendinosa.",
+        "A ello se suma usar un cable demasiado largo que rebota delante del pie, o saltar sobre cemento rugoso, lo que castiga la tibia y desgasta rápido la cubierta."
+      ],
+      "bullets": [
+        "Pisa el centro: el cable sin mangos debe llegar bajo la axila.",
+        "Consolida cables de 225–300 g antes de subir a 450 g o 900 g.",
+        "Coloca siempre una esterilla de caucho de 6–8 mm en exterior."
+      ]
+    },
+    {
+      "id": "protocolo-practico-correccion-y-progresion",
+      "heading": "Protocolo paso a paso y tabla práctica de progresión",
+      "level": 2,
+      "paragraphs": [
+        "Para depurar los errores al saltar con cuerda pesada, trabaja en intervalos breves con pausas completas. Grabar 15 segundos de perfil y frente en la primera semana ayuda a detectar hombros encogidos o manos desiguales.",
+        "Sigue esta progresión de cuatro semanas dejando 48 horas entre sesiones pesadas. Avanza de fase solo cuando completes todas las series sin tropiezos."
+      ],
+      "table": {
+        "caption": "Progresión técnica de 4 semanas para cuerda pesada",
+        "headers": [
+          "Semana",
+          "Carga",
+          "Series",
+          "Pausa",
+          "Foco técnico"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "225–250 g",
+            "8 × 25 s",
+            "35 s",
+            "Codos pegados y muñeca"
+          ],
+          [
+            "Semana 2",
+            "225–310 g",
+            "10 × 30 s",
+            "30 s",
+            "Rebote de 2–3 cm"
+          ],
+          [
+            "Semana 3",
+            "310–450 g",
+            "10 × 30 s",
+            "30 s",
+            "Simetría bajo fatiga"
+          ],
+          [
+            "Semana 4",
+            "450 g (1 lb)",
+            "12 × 35 s",
+            "25 s",
+            "Ritmo 80–95 RPM"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me duelen los antebrazos o las muñecas al usar una cuerda pesada?",
+      "answer": "La congestión excesiva en antebrazos y muñecas suele deberse a dos fallos combinados: empezar con cables demasiado pesados (450 g o más sin base previa) y apretar los mangos con toda la fuerza. Si además bloqueas las muñecas y mueves la soga desde los hombros, los tendones flexores absorben tirones constantes. Baja a 225–300 g, recorta las series a 25 segundos y guía el giro relajando los dedos."
+    },
+    {
+      "question": "¿Qué longitud debe tener una cuerda pesada frente a una comba ligera?",
+      "answer": "Una soga lastrada suele requerir entre dos y cuatro centímetros menos que una comba fina si ya dominas el movimiento, aunque para empezar conviene el ajuste clásico: al pisar el centro del cable con un pie, la unión entre cable y mango debe llegar justo debajo de la axila. Si queda demasiado larga, formará una panza amplia delante de las zapatillas y rebotará contra las punteras."
+    },
+    {
+      "question": "¿Cuánto tiempo seguido conviene saltar con una cuerda de 450 g o 1 kg?",
+      "answer": "A diferencia de una comba ligera pensada para bloques continuos largos, las cuerdas con peso rinden mejor en intervalos de 20 a 45 segundos con pausas de 25 a 40 segundos. Superar el minuto seguido con 450 g o 1 kg deteriora la postura, abre los codos y sobrecarga gemelos y tendón de Aquiles. Prioriza series limpias de calidad antes que duración extrema."
+    },
+    {
+      "question": "¿Es obligatorio usar zapatillas con amortiguación y esterilla con soga pesada?",
+      "answer": "No hace falta calzado maximalista, pero sí conviene combinar zapatillas estables de entrenamiento con una esterilla de caucho de al menos 6 milímetros sobre cemento, baldosa o asfalto. La esterilla absorbe parte del impacto repetido en pantorrillas y protege el recubrimiento del cable frente a la abrasión. Evita zapatillas de running muy blandas que deformen la pisada lateral en cada apoyo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-con-peso-lastre",
+    "mejores-sogas-pesadas-battle-jump-rope",
+    "velites-earth-2-0",
+    "crossrope-get-lean-set",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

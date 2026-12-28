@@ -1,0 +1,216 @@
+{
+  "id": 96,
+  "slug": "estrategia-wod-annie-flight-simulator",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Estrategia para WODs con Comba: Annie, Flight Simulator y Open",
+  "metaDescription": "Guía técnica en español sobre estrategia wod annie y flight simulator comba: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "estrategia wod annie y flight simulator comba",
+  "secondaryKeywords": [
+    "cuerdas velocidad crossfit",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver estrategia wod annie y flight simulator comba con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "WODs de CrossFit, Annie, Flight Simulator y competición Open",
+    "cableDiameter": "2,0 mm – 2,5 mm (acero trenzado recubierto de PVC)",
+    "handleMaterial": "Aluminio ligero (14 cm) con doble rodamiento de bolas",
+    "surfaceNote": "Caucho de box o esterilla de PVC para proteger el cable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para optimizar tu estrategia wod annie y flight simulator comba, mantén una cadencia estable de 115 a 125 RPM con rebotes bajos de 8 cm y exhalación cada cuatro saltos. En Annie prioriza bloques unbroken o un corte planificado con transiciones limpias al abdominal. En Flight Simulator descansa de cinco a diez segundos antes de los escalones altos para evitar tropiezos que obliguen a repetir.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de estrategia y progresión por formato de WOD con comba",
+    "headers": [
+      "Formato / Fase",
+      "Estructura",
+      "Cadencia",
+      "Partición clave",
+      "Foco técnico"
+    ],
+    "rows": [
+      [
+        "Annie (For Time)",
+        "50-40-30-20-10 DU + Sit-ups",
+        "120–130 RPM",
+        "Unbroken o 30+20",
+        "Dejar mangos en U para transición veloz"
+      ],
+      [
+        "Flight Simulator",
+        "5-10-...-50-...-5 DU (500 total)",
+        "115–125 RPM",
+        "100% unbroken por escalón",
+        "Pausa de 5–10 s antes de 35-50-35"
+      ],
+      [
+        "Open clásico mixto",
+        "35–50 DU tras barra o burpees",
+        "115–120 RPM",
+        "Unbroken o corte a mitad",
+        "Primer salto alto para fijar el arco"
+      ],
+      [
+        "Open chipper largo",
+        "100–150 DU en bloque único",
+        "115–125 RPM",
+        "Series de 25–35 con 5 s",
+        "Soltar dedos y descargar gemelos"
+      ],
+      [
+        "Progresión previa",
+        "Escalera 10-20-30-40-30-20-10",
+        "115 RPM",
+        "Máximo 1 fallo permitido",
+        "Respiración rítmica en fatiga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picsil Bee Rope",
+      "badge": "Recomendada para WODs",
+      "bestFor": "Atletas de CrossFit que afrontan Annie, Flight Simulator o clasificatorios Open y buscan control sin perder velocidad",
+      "category": "Comba de velocidad Cross Training",
+      "cableMaterial": "Acero trenzado recubierto de PVC (2,5 mm)",
+      "bearingType": "Doble rodamiento de alta velocidad",
+      "priceRange": "29 € – 39 € / $32 – $42 USD",
+      "keySpecs": [
+        "Cable de acero recubierto de 2,5 mm (3,00 m)",
+        "Mangos de aluminio ligero de 14 cm",
+        "Autoajuste interno sin llave Allen",
+        "Doble rodamiento de giro concéntrico"
+      ],
+      "pros": [
+        "Feedback táctil muy claro en rondas de alta fatiga",
+        "Regulación rápida de longitud sin herramientas ni tornillos"
+      ],
+      "cons": [
+        "Menos ligera que un cable desnudo de 1,8 mm para triple salto",
+        "Requiere suelo de goma o esterilla para no pelar el PVC"
+      ],
+      "analysis": "En WODs donde un tropiezo obliga a reiniciar un bloque entero, como ocurre en Flight Simulator, el equilibrio entre velocidad y sensibilidad del cable importa más que buscar una ligereza extrema. La Picsil Bee Rope monta un cable de acero trenzado recubierto de PVC de 2,5 mm que aporta la inercia necesaria para percibir dónde cruza la soga frente a tus punteras cuando los hombros ya acumulan fatiga. Sus mangos de aluminio de 14 cm con doble rodamiento mantienen un giro limpio y concéntrico sin cabeceos laterales ni vibraciones molestas. Además, el sistema de autoajuste interno permite afinar la altura dos o tres centímetros al instante según tu postura o calzado de entrenamiento, facilitando encadenar series largas en Annie y el Open con los antebrazos mucho más relajados.",
+      "queryES": "Picsil Bee Rope comba velocidad",
+      "queryUS": "Picsil Bee Rope speed jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "annie-estrategia-ritmo-y-transiciones",
+      "heading": "Estrategia en Annie: gestionar el 50-40-30-20-10 y las transiciones",
+      "level": 2,
+      "paragraphs": [
+        "Annie mezcla 50, 40, 30, 20 y 10 double unders con sit-ups. Esprintar la primera tanda de 50 dispara el pulso y provoca tropiezos en las rondas de 40 y 30.",
+        "Ahorra segundos dejando la cuerda para saltar en U abierta frente a la colchoneta, con los mangos apuntando hacia tus pies para recogerla de un gesto."
+      ],
+      "bullets": [
+        "Con más de 70 saltos seguidos, completa 50-40-30-20-10 unbroken a ritmo medio.",
+        "Con tope cercano a 35, divide en 30+20 y 25+15 con tres respiraciones.",
+        "Pega los codos en los últimos saltos para evitar enganches al pensar en bajar."
+      ],
+      "callout": {
+        "label": "Regla de transición",
+        "text": "Al completar el último salto doble, suelta los mangos en U abierta y túmbate directo para ahorrar 3 a 5 segundos por ronda."
+      }
+    },
+    {
+      "id": "flight-simulator-protocolo-unbroken",
+      "heading": "Cómo atacar Flight Simulator: escalera de 5 a 50 y regreso",
+      "level": 2,
+      "paragraphs": [
+        "Flight Simulator exige completar 5-10-15-20-25-30-35-40-45-50-45-40-35-30-25-20-15-10-5 double unders unbroken, reiniciando cualquier escalón donde la soga falle. Son 500 repeticiones válidas que premian la paciencia.",
+        "Usa de 5 a 25 como ajuste rítmico, intercala pausas respiratorias entre 30 y 50 y evita acelerar en el descenso."
+      ],
+      "bullets": [
+        "Descansa 5 a 10 segundos antes de cada bloque desde 30 hasta la vuelta en 30.",
+        "Sacude muñecas y gemelos durante la pausa exhalando largo.",
+        "Tras fallar en 45 o 50, espera 15 segundos antes de reintentar."
+      ]
+    },
+    {
+      "id": "gestion-wods-crossfit-open",
+      "heading": "Táctica en WODs del Open: pulso alto, microcortes y agarre",
+      "level": 2,
+      "paragraphs": [
+        "En el Open la comba sigue a thrusters, arrancadas o dominadas que cargan antebrazos y suben el pulso sobre 170 latidos. Girar sin estabilidad provoca enganches rápidos.",
+        "Suelta trapecios dos segundos antes de empezar y ejecuta un primer salto alto para fijar el arco; cortar a la mitad cuesta tres segundos frente a doce tras tropezar."
+      ],
+      "bullets": [
+        "Planifica cortes fijos (25+25 en series de 50) antes de saturar antebrazos.",
+        "Deja la soga paralela a la barra para no pisar el cable.",
+        "Usa tiza mínima para no rigidizar el agarre."
+      ],
+      "callout": {
+        "label": "Dato táctico del Open",
+        "text": "Un tropiezo involuntario cuesta entre 8 y 15 segundos; parar tras 25 repeticiones para respirar consume menos de 4."
+      }
+    },
+    {
+      "id": "eleccion-comba-cable-y-ajuste",
+      "heading": "Elección de cuerda para saltar, diámetro de cable y ajuste",
+      "level": 2,
+      "paragraphs": [
+        "Competir con cables desnudos de 1,5 mm reduce la sensibilidad manual cuando el cansancio aparece en el entrenamiento comba cardio y dificulta calcular el paso.",
+        "Un cable recubierto de 2,0 a 2,5 mm sostiene 120 RPM con feedback nítido. Pisa el centro con un pie y ajusta la medida entre esternón y base pectoral."
+      ],
+      "bullets": [
+        "Sujeta los mangos con pulgar e índice firmes y el meñique suelto.",
+        "Salta sobre goma o esterilla para proteger el recubrimiento de PVC.",
+        "Revisa rodamientos y dobleces del cable antes de competir."
+      ]
+    },
+    {
+      "id": "errores-habituales-bajo-fatiga",
+      "heading": "Errores habituales bajo fatiga y cómo corregirlos",
+      "level": 2,
+      "paragraphs": [
+        "Pasado el minuto cinco muchos atletas separan los codos del torso, acortando la altura útil de la comba y forzando encogimientos de rodilla o patadas.",
+        "Contener la respiración en los primeros quince saltos tensa hombros y gemelos; grábate de frente en fatiga para corregir asimetrías entre muñecas."
+      ],
+      "bullets": [
+        "Codos pegados a costillas con manos ligeramente adelantadas.",
+        "Rebote elástico de metatarso sin flexionar rodillas en exceso.",
+        "Mirada fija al frente y exhalación cada cuatro giros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué tiempo es un buen objetivo en Annie y en Flight Simulator?",
+      "answer": "En Annie RX, bajar de 7 minutos refleja un nivel intermedio sólido y moverse entre 5 y 6 minutos indica transiciones ágiles y tandas casi unbroken; los competidores avanzados suelen bajar de 4:45. En Flight Simulator, cerrar los 500 saltos dobles bajo 12 minutos demuestra gran consistencia técnica, mientras que bajar de 9 minutos exige pausas muy breves sin repetir bloques altos."
+    },
+    {
+      "question": "¿Conviene partir los double unders en el Open si sé hacer 50 seguidos?",
+      "answer": "Sí, especialmente cuando llegan justo después de thrusters, peso muerto o dominadas que cargan los flexores y disparan el pulso cardíaco. Partir una tanda de 50 repeticiones en dos bloques limpios de 25 con tres respiraciones profundas mantiene los hombros sueltos y previene enganches costosos. Solo conviene ir unbroken si superas con margen las 80 repeticiones bajo fatiga muscular intensa."
+    },
+    {
+      "question": "¿Qué grosor de cable rinde mejor en Annie, Flight Simulator y Open?",
+      "answer": "Un cable de acero trenzado recubierto de PVC de entre 2,0 mm y 2,5 mm ofrece el equilibrio óptimo para WODs largos de competición. Permite girar a 115–130 RPM sin exigir fuerza extra en los antebrazos, pero conserva la masa suficiente para percibir con claridad dónde pasa la soga bajo los pies cuando aparecen el lactato y la fatiga en los gemelos."
+    },
+    {
+      "question": "¿Cómo entreno Flight Simulator si siempre fallo en el bloque de 40 o 45?",
+      "answer": "Los fallos repetidos en 40 o 45 suelen deberse a prisa mental y apnea acumulada más que a falta de coordinación. Practica escaleras de 10-20-30-40-30-20-10 dos veces por semana parando diez segundos antes de los bloques largos para exhalar y soltar pantorrillas. Añade además tandas de 35 a 45 saltos tras 250 m de remo para estabilizar el giro con pulso alto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

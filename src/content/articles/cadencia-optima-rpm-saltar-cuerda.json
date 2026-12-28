@@ -1,0 +1,211 @@
+{
+  "id": 144,
+  "slug": "cadencia-optima-rpm-saltar-cuerda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Cadencia Óptima al Saltar (100 a 180 RPM): Guía por Objetivo",
+  "metaDescription": "Guía técnica en español sobre cadencia optima rpm al saltar la cuerda: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "cadencia optima rpm al saltar la cuerda",
+  "secondaryKeywords": [
+    "cuerdas velocidad crossfit",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver cadencia optima rpm al saltar la cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio metabólico, boxeo y cuerdas de velocidad CrossFit",
+    "cableDiameter": "2,0 mm – 4,0 mm según zona de RPM",
+    "handleMaterial": "Polímero ergonómico con sensor Hall o aluminio con doble rodamiento",
+    "surfaceNote": "Caucho de gimnasio, tarima de madera o esterilla de PVC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cadencia optima rpm al saltar la cuerda depende del estímulo que busques: entre 100 y 120 RPM perfeccionas el rebote elástico y sostienes cardio aeróbico continuo; de 125 a 145 RPM maximizas el ritmo de boxeo con paso alterno y gasto calórico sostenido; entre 150 y 165 RPM entrenas intervalos de umbral y double unders controlados; y de 170 a 180 RPM ejecutas sprints anaeróbicos de alta frecuencia.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de cadencias (100 a 180 RPM) por objetivo y tipo de cuerda",
+    "headers": [
+      "Cadencia",
+      "Objetivo",
+      "Zona",
+      "Cable recomendado",
+      "Foco técnico"
+    ],
+    "rows": [
+      [
+        "100 – 115 RPM",
+        "Base técnica y calentamiento",
+        "Aeróbico suave",
+        "PVC 5 mm o segmentada",
+        "Rebote en metatarso"
+      ],
+      [
+        "115 – 130 RPM",
+        "Cardio continuo (20–30 min)",
+        "Aeróbico medio",
+        "Acero 3–4 mm o lastre ligero",
+        "Respiración cada 4 giros"
+      ],
+      [
+        "130 – 150 RPM",
+        "Boxeo y quema calórica",
+        "Umbral mixto",
+        "PVC 5 mm o acero 2,5 mm",
+        "Boxer step fluido"
+      ],
+      [
+        "150 – 165 RPM",
+        "HIIT y ritmo de WOD",
+        "Potencia aeróbica",
+        "Velocidad 2,0–2,5 mm",
+        "Codos junto al torso"
+      ],
+      [
+        "170 – 180+ RPM",
+        "Sprints anaeróbicos",
+        "Anaeróbico",
+        "Cable 1,8–2,0 mm rodamientos",
+        "Rodillas bajas y rápidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RENPHO R-Q008",
+      "badge": "Control preciso de RPM",
+      "bestFor": "Medir la cadencia real mediante sensores magnéticos sin estimaciones del reloj",
+      "category": "Cuerda inteligente LCD y Bluetooth",
+      "cableMaterial": "Acero recubierto PVC de 4 mm + bolas",
+      "bearingType": "Eje 360° con triple sensor Hall",
+      "priceRange": "20 € – 32 €",
+      "keySpecs": [
+        "Triple sensor Hall de 360 grados",
+        "Pantalla LCD en mango derecho",
+        "Cable de 3 m ajustable",
+        "Sincronización Bluetooth Renpho Health"
+      ],
+      "pros": [
+        "Cuenta saltos y RPM con precisión mecánica",
+        "Incluye bolas sin cable para interior",
+        "Mango antideslizante estable"
+      ],
+      "cons": [
+        "El cable de 4 mm frena por encima de 165 RPM",
+        "Usa 2 pilas AAA sin USB-C"
+      ],
+      "analysis": "Medir tu ritmo a ojo suele generar errores de veinte o treinta saltos por minuto en series largas. La RENPHO R-Q008 soluciona este problema integrando tres sensores Hall magnéticos en el cabezal que validan cada vuelta completa de 360 grados, evitando falsos positivos al mover las muñecas sin girar la soga. Su cable de acero recubierto de 4 milímetros ofrece una referencia táctil muy clara entre 100 y 150 RPM, rango idóneo para trabajar resistencia cardiovascular, paso de boxeador e intervalos medios. Además, la pantalla LCD retroiluminada en el mango derecho permite comprobar en directo si sostienes la cadencia objetivo y consultar en la app Renpho Health los picos de velocidad, el tiempo neto, las calorías estimadas y la progresión semanal de tu entrenamiento comba cardio en cualquier superficie.",
+      "queryES": "RENPHO R-Q008 comba inteligente",
+      "queryUS": "RENPHO R-Q008 smart jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "zonas-cadencia-rpm-por-objetivo",
+      "heading": "Qué significan las RPM y cómo elegir tu cadencia según objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Las revoluciones por minuto (RPM) miden cuántas vueltas completas describe el cable cada sesenta segundos. En saltos simples coincide con tus apoyos por minuto; en double unders la soga gira dos veces por salto, de modo que 65 saltos dobles por minuto equivalen a 130 RPM de muñeca.",
+        "Ajustar la cadencia optima rpm al saltar la cuerda evita trabajar lento con una comba demasiado ligera o acelerar sin base elástica hasta fatigar los gemelos. Entre 105 y 125 RPM sostienes cardio prolongado; por encima de 160 RPM predomina el estímulo anaeróbico."
+      ],
+      "bullets": [
+        "100 – 120 RPM: técnica de rebote y calentamiento.",
+        "125 – 145 RPM: entrenamiento comba cardio y boxeo.",
+        "150 – 180 RPM: sprints HIIT y cuerdas velocidad crossfit."
+      ]
+    },
+    {
+      "id": "como-medir-y-calibrar-tu-cadencia",
+      "heading": "Cómo medir tus RPM reales y elegir grosor de cable",
+      "level": 2,
+      "paragraphs": [
+        "Los relojes deportivos suelen subestimar giros cuando mantienes las muñecas compactas. Para medir tus RPM reales, cuenta los apoyos del pie derecho durante treinta segundos en paso alterno y multiplica por cuatro, o utiliza un metrónomo de audio.",
+        "El diámetro de la cuerda para saltar marca tu techo de velocidad. Un cable de PVC de 5 mm aporta inercia entre 100 y 135 RPM, mientras que superar las 155 RPM exige acero recubierto de 2,0 a 2,5 mm con rodamientos."
+      ],
+      "bullets": [
+        "Acorta la cuerda hasta el esternón para superar 150 RPM.",
+        "Entrena sobre caucho o esterilla de PVC para proteger el cable."
+      ]
+    },
+    {
+      "id": "progresion-practica-100-a-180-rpm",
+      "heading": "Progresión paso a paso de 100 a 180 RPM sin perder técnica",
+      "level": 2,
+      "paragraphs": [
+        "Subir de 110 a 180 RPM de golpe rompe la coordinación entre tobillo y muñeca. Automatiza primero un salto de tres a cinco centímetros a ritmo constante durante tres minutos seguidos antes de introducir aceleraciones breves.",
+        "Alterna sesenta segundos a 115 RPM con veinte segundos a 140 RPM en las dos primeras semanas. En las semanas tres y cuatro añade bloques cortos de quince a veinte segundos entre 165 y 180 RPM."
+      ],
+      "bullets": [
+        "Semanas 1-2: 6 × (45 s a 120 RPM + 15 s a 145 RPM).",
+        "Semanas 3-4: 6 × 20 s a 170 – 180 RPM con 40 s de pausa."
+      ],
+      "callout": {
+        "label": "Consejo de técnica",
+        "text": "Si el cable golpea fuerte contra el suelo al acelerar, estás saltando demasiado alto. Baja 10 RPM y recupera un rebote silencioso antes de subir ritmo."
+      }
+    },
+    {
+      "id": "errores-tecnicos-al-subir-velocidad",
+      "heading": "Errores frecuentes en la técnica al saltar rápido",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en la tecnica saltar la cuerda al pasar de 150 RPM es flexionar demasiado las rodillas o llevar los talones atrás. Ese gesto alarga el vuelo y anula el rebote reactivo del tendón de Aquiles.",
+        "También penaliza apretar los mangos y encoger los hombros. La rigidez en antebrazos abre los codos hacia fuera, acorta el arco útil y provoca tropiezos en las punteras."
+      ],
+      "bullets": [
+        "Aterriza en metatarso con rodillas casi extendidas.",
+        "Sujeta los mangos entre pulgar e índice sin tensar trapecios.",
+        "Fija la mirada al frente para estabilizar el tronco."
+      ]
+    },
+    {
+      "id": "protocolos-entrenamiento-comba-cardio",
+      "heading": "Protocolos semanales por cadencia según tu objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Combina un día semanal de volumen aeróbico a 115 – 125 RPM con uno o dos días interválicos por encima de 145 RPM. Así mejoras la capacidad cardiovascular protegiendo tibias y gemelos.",
+        "En boxeo o WOD metabólicos, alterna asaltos de tres minutos a 135 – 145 RPM en paso alterno con ráfagas finales de veinte segundos a 170 – 180 RPM usando cable fino."
+      ],
+      "bullets": [
+        "Base aeróbica: 4 × 4 min a 120 RPM.",
+        "Ritmo boxeo: 6 × 3 min a 140 RPM.",
+        "Sprint HIIT: 8 × 20 s a 175 RPM."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor cadencia para quemar grasa saltando la cuerda?",
+      "answer": "El rango más eficiente para acumular gasto calórico sostenible sin sobrecargar los gemelos se sitúa entre 120 y 140 RPM con paso alterno o de boxeador. A ese ritmo repartes el impacto entre ambas piernas en cada giro, mantienes el pulso en zona aeróbica media-alta y logras sostener bloques continuos de quince a veinticinco minutos con técnica limpia y respiración controlada."
+    },
+    {
+      "question": "¿Qué RPM equivalen a hacer double unders en CrossFit?",
+      "answer": "En saltos dobles, la soga gira el doble que tu frecuencia de salto corporal. Si completas 55 double unders por minuto, tu cable gira a 110 RPM; con 70 repeticiones por minuto alcanzas 140 RPM de muñeca. Por encima de 150 RPM con cuerda de velocidad de 2 mm puedes encadenar series largas de saltos dobles sin romper el ritmo."
+    },
+    {
+      "question": "¿Se puede mantener 180 RPM con una cuerda con peso?",
+      "answer": "No resulta eficiente para la mayoría de practicantes. Un cable lastrado de más de 200 gramos genera una fuerza centrífuga alta que fatiga antebrazos y rotadores del hombro al superar 135 o 140 RPM. Las cuerdas pesadas rinden mejor entre 100 y 130 RPM para fuerza-resistencia; los sprints a 170 – 180 RPM exigen cables finos de 1,8 a 2,5 milímetros."
+    },
+    {
+      "question": "¿Por qué mi reloj deportivo marca menos RPM que una cuerda inteligente?",
+      "answer": "Los relojes deportivos miden aceleraciones en la muñeca con algoritmos pensados para correr o dar brazadas amplias. Cuando mejoras tu técnica y giras la comba con movimientos compactos de muñeca y codos fijos, el desplazamiento vertical del reloj es mínimo y subestima entre un 15 % y un 30 % de las vueltas respecto a una cuerda con sensores Hall magnéticos integrados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

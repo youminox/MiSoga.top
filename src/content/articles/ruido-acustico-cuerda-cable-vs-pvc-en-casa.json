@@ -1,0 +1,237 @@
+{
+  "id": 280,
+  "slug": "ruido-acustico-cuerda-cable-vs-pvc-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombrillas-superficies-salto",
+  "title": "Nivel de Ruido en Casa: Cable de Acero, PVC 5 mm, Cuentas y Sin Cable",
+  "metaDescription": "Guía técnica en español sobre que cuerda hace menos ruido en casa: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "que cuerda hace menos ruido en casa",
+  "secondaryKeywords": [
+    "alfombrillas superficies salto",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver que cuerda hace menos ruido en casa con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio en piso, apartamento y boxeo en interior",
+    "cableDiameter": "2,0 mm – 5,0 mm (acero recubierto, PVC y sin cable)",
+    "handleMaterial": "Polímero con rodamiento sellado silencioso o eje directo",
+    "surfaceNote": "Usar alfombrilla densa de 6 – 7 mm para frenar vibración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1131,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para resolver que cuerda hace menos ruido en casa, la opción más silenciosa es la comba sin cable con bolas cortas, porque anula el golpe del cordón contra el suelo. Si buscas cuerda larga real, el PVC de 5 mm sobre una alfombrilla densa de 6 a 7 mm produce un roce grave y discreto, muy inferior al chasquido del cable de acero o las cuentas segmentadas.",
+  "comparisonTable": {
+    "caption": "Comparativa acústica según tipo de cuerda para saltar y superficie en piso",
+    "headers": [
+      "Tipo de cuerda",
+      "Ruido aéreo",
+      "Vibración",
+      "Superficie ideal"
+    ],
+    "rows": [
+      [
+        "Sin cable (bolas)",
+        "Muy bajo",
+        "Mínima",
+        "Tarima o esterilla"
+      ],
+      [
+        "PVC 5 mm",
+        "Bajo-medio",
+        "Baja con goma",
+        "Alfombrilla 6–7 mm"
+      ],
+      [
+        "Acero recubierto",
+        "Medio-alto",
+        "Media",
+        "Goma densa 7 mm"
+      ],
+      [
+        "Cuentas (beaded)",
+        "Alto",
+        "Media-alta",
+        "Patio o exterior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RENPHO R-Q008",
+      "badge": "Híbrida silenciosa",
+      "bestFor": "Alternar cable diurno sobre esterilla y bolas sin cable de noche",
+      "category": "Comba inteligente dual",
+      "cableMaterial": "Acero recubierto PVC/TPU (4 mm) + bolas cortas",
+      "bearingType": "Eje 360° con triple sensor Hall",
+      "priceRange": "20 € – 32 € / $22 – $35 USD",
+      "keySpecs": [
+        "Modo sin cable incluido",
+        "3 sensores Hall magnéticos",
+        "Cable 3 m sin corte"
+      ],
+      "pros": [
+        "Permite entrenar de noche sin golpear el suelo.",
+        "Contrapeso interno que equilibra ambos mangos."
+      ],
+      "cons": [
+        "Funciona con 2 pilas AAA sin USB-C.",
+        "Las bolas no penalizan errores de cruce."
+      ],
+      "analysis": "La RENPHO R-Q008 responde de forma práctica a que cuerda hace menos ruido en casa porque reúne dos modos en las mismas empuñaduras. Durante el día permite montar su cable de acero recubierto de 3 metros —ajustable sin cortes definitivos— sobre una esterilla densa para entrenar la lectura real del arco y la coordinación. Cuando entrenas de noche o en un piso con tarima muy resonante, sustituyes el cable largo en segundos por dos bolas cortas lastradas de TPE. Ese formato elimina el chasquido perimetral contra el suelo y evita golpear muebles o lámparas en estancias pequeñas. Además, sus tres sensores Hall magnéticos registran cada vuelta en pantalla LCD y en la app Renpho Health, mientras el contrapeso interno mantiene idéntico reparto de masa en ambas manos.",
+      "queryES": "RENPHO Smart Jump Rope R-Q008",
+      "queryUS": "RENPHO Smart Jump Rope R-Q008"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-ruido-en-casa-aereo-vs-estructural",
+      "heading": "Física del ruido en casa: sonido aéreo frente a impacto estructural",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar que cuerda hace menos ruido en casa conviene separar dos fenómenos acústicos distintos. El sonido aéreo proviene del zumbido de la comba y del chasquido al tocar el pavimento.",
+        "La vibración estructural viaja por el forjado cuando aterrizan los pies o azota la soga. En tarima flotante con cámara de aire, un impacto seco resuena directamente en el techo inferior."
+      ],
+      "bullets": [
+        "Ruido aéreo: agudo, típico de acero fino y cuentas.",
+        "Vibración: grave, amplificada por pisos de madera hueca.",
+        "Ejes secos: añaden silbido metálico continuo."
+      ]
+    },
+    {
+      "id": "cable-acero-pvc-5mm-cuentas-y-sin-cable",
+      "heading": "Cable de acero, PVC 5 mm, cuentas y sin cable frente a frente",
+      "level": 2,
+      "paragraphs": [
+        "Las bolas cortas sin cable lideran en silencio porque suprimen el choque contra el suelo; solo percibes tu pisada y un leve giro en el aire.",
+        "En cuerda larga real, el PVC de 5 mm gana en discreción al cable de acero recubierto de 2,5 mm. El polímero blando da un golpe sordo, el acero suena agudo y las cuentas segmentadas multiplican los chasquidos plásticos."
+      ],
+      "bullets": [
+        "Sin cable: apta para madrugadas y pisos sensibles.",
+        "PVC 5 mm: mejor tacto silencioso sobre goma densa.",
+        "Acero y cuentas: requieren base gruesa o exterior."
+      ],
+      "callout": {
+        "label": "Regla de densidad",
+        "text": "Un cordón de PVC 5 mm sobre caucho de 6 mm produce un contacto apagado, mientras que el acero fino sin tapete genera un látigo agudo."
+      }
+    },
+    {
+      "id": "paso-a-paso-reducir-decibelios-en-piso",
+      "heading": "Paso a paso para bajar decibelios en tu entrenamiento comba cardio",
+      "level": 2,
+      "paragraphs": [
+        "El cordón correcto pierde eficacia si saltas sobre baldosa desnuda. Para proteger tu entrenamiento comba cardio de quejas vecinales, aísla el suelo con alfombrillas superficies salto de 6 a 7 mm de espesor denso.",
+        "Descarta esterillas blandas de yoga porque se hunden bajo la puntera y frenan la cuerda para saltar."
+      ],
+      "bullets": [
+        "Coloca la esterilla junto a un muro de carga.",
+        "Usa zapatillas con mediasuela EVA reactiva.",
+        "Ajusta los mangos debajo de las axilas.",
+        "Salta a 2–3 cm sobre metatarsos."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-tecnica-silenciosa",
+      "heading": "Errores habituales en la tecnica saltar la cuerda que suben el ruido",
+      "level": 2,
+      "paragraphs": [
+        "Una deficiente tecnica saltar la cuerda dispara el ruido incluso con PVC blando. Llevar la soga demasiado larga o bajar las manos provoca latigazos fuertes delante de las zapatillas.",
+        "Aterrizar con talones rígidos por fatiga también convierte un rebote elástico en golpes graves repetidos."
+      ],
+      "bullets": [
+        "Acorta la cuerda si golpea fuerte el suelo.",
+        "Mantén codos pegados y muñecas activas."
+      ],
+      "callout": {
+        "label": "Prueba rápida",
+        "text": "Pon un vaso con agua junto al tapete durante 30 segundos: si forma olas fuertes, amortigua más con el tobillo."
+      }
+    },
+    {
+      "id": "tabla-practica-progresion-silenciosa",
+      "heading": "Tabla práctica de progresión según tolerancia acústica",
+      "level": 2,
+      "paragraphs": [
+        "Escala el material de tu cuerda para saltar desde el control de pisada sin cable hasta intervalos diurnos con cable recubierto.",
+        "No cambies de fase si escuchas talones pesados."
+      ],
+      "bullets": [
+        "Calienta sin auriculares para oír tu pisada.",
+        "Corta la serie al perder elasticidad."
+      ],
+      "table": {
+        "caption": "Progresión para entrenar en piso reduciendo ruido aéreo y vibración",
+        "headers": [
+          "Fase",
+          "Cuerda y base",
+          "Volumen",
+          "Meta acústica"
+        ],
+        "rows": [
+          [
+            "1. Pisada",
+            "Sin cable + zapatilla EVA",
+            "6 × 40 s",
+            "Bote de 2 cm sin talón"
+          ],
+          [
+            "2. Roce",
+            "PVC 5 mm + goma 6 mm",
+            "5 × 60 s",
+            "Contacto leve centrado"
+          ],
+          [
+            "3. Ritmo",
+            "PVC 5 mm + goma 7 mm",
+            "4 × 90 s",
+            "Cadencia continua suave"
+          ],
+          [
+            "4. Diurno",
+            "Acero + goma 7 mm",
+            "6 × 30 s",
+            "Mínimo chasquido de día"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué molesta más al vecino de abajo: el cable o las pisadas?",
+      "answer": "En la mayoría de pisos, el impacto repetido de las pisadas genera más vibración que la propia comba, ya que las frecuencias graves viajan con facilidad por las vigas. No obstante, un cable de acero o cuentas golpeando baldosa desnuda produce chasquidos agudos muy notorios. Combinar una alfombrilla densa de 6 a 7 mm con aterrizaje suave sobre metatarsos atenúa ambos ruidos."
+    },
+    {
+      "question": "¿Sirve una esterilla de yoga para silenciar la soga en casa?",
+      "answer": "No resulta recomendable para saltar con cuerda real en apartamentos. Las colchonetas de yoga son blandas, se hunden bajo el metatarso al despegar y frenan el giro cuando el PVC o el acero rozan la superficie, además de rasgarse con rapidez. Una alfombrilla técnica de PVC o caucho compacto de alta densidad absorbe el impacto sin deformar la pisada ni atrapar el cable."
+    },
+    {
+      "question": "¿La comba sin cable quema calorías igual que la tradicional?",
+      "answer": "El gasto calórico por minuto resulta muy similar si mantienes la misma cadencia, altura de salto y postura activa de muñecas. La diferencia práctica es que las bolas cortas eliminan los tropiezos cuando aparece la fatiga. Conviene reservarlas para horarios nocturnos sensibles y alternarlas durante el día con PVC de 5 mm para conservar coordinación real, cruces y lectura precisa del arco bajo los pies."
+    },
+    {
+      "question": "¿Saltar descalzo sobre esterilla reduce el ruido con cable?",
+      "answer": "Entrenar descalzo atenúa levemente el sonido de la suela, pero dispara la tensión sobre el tendón de Aquiles y la fascia plantar en sesiones largas sin reducir el chasquido del cable contra el suelo. Para proteger tus articulaciones y bajar decibelios resulta más seguro y silencioso usar zapatillas ligeras con buena espuma delantera sobre una alfombrilla de alta densidad de 6 a 7 milímetros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombrillas-para-saltar-la-cuerda",
+    "mejores-esterillas-antirruido-saltar-piso",
+    "crossrope-le-jump-rope-mat",
+    "elite-srs-jump-rope-mat",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

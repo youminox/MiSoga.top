@@ -1,0 +1,247 @@
+{
+  "id": 296,
+  "slug": "checklist-revision-mensual-equipo-salto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Checklist Mensual de Revisión para Que tu Cuerda Dure Años",
+  "metaDescription": "Guía técnica en español sobre mantenimiento preventivo cuerda de saltar checklist: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "mantenimiento preventivo cuerda de saltar checklist",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver mantenimiento preventivo cuerda de saltar checklist con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Mantenimiento Preventivo (Speed, Boxeo y Fitness)",
+    "cableDiameter": "2,0 mm – 6,0 mm (acero recubierto, PVC y cable lastrado)",
+    "handleMaterial": "Aluminio anodizado o polímero con rodamiento sellado",
+    "surfaceNote": "Revisa cada 30 días o cada 15 horas de uso en exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un mantenimiento preventivo cuerda de saltar checklist mensual consiste en inspeccionar cinco puntos críticos en diez minutos: desgaste de la funda en el arco central, holgura y ruido de los rodamientos, apriete de los prisioneros, limpieza del sudor en los mangos y enrollado sin pliegues. Detectar microfisuras a tiempo evita roturas en pleno entrenamiento y triplica la vida útil del cable y los ejes.",
+  "comparisonTable": {
+    "caption": "Puntos de inspección mensual y umbral de sustitución",
+    "headers": [
+      "Componente",
+      "Qué revisar",
+      "Señal de alerta",
+      "Acción preventiva",
+      "Vida útil"
+    ],
+    "rows": [
+      [
+        "Funda PVC",
+        "Centro (30 cm)",
+        "Plano o hilo visto",
+        "Mover tope o funda",
+        "3 – 12 meses"
+      ],
+      [
+        "Rodamientos",
+        "Giro sin carga",
+        "Chasquido o freno",
+        "Soplar y lubricar",
+        "12 – 36 meses"
+      ],
+      [
+        "Prisioneros",
+        "Fijación extremo",
+        "Cable desliza",
+        "Reapretar o cambiar",
+        "12 – 24 meses"
+      ],
+      [
+        "Mangos",
+        "Roscas y grip",
+        "Costra u óxido",
+        "Cepillo y paño neutro",
+        "3 – 5 años"
+      ],
+      [
+        "Terminales",
+        "Ojal y tapón",
+        "Punta deshilachada",
+        "Cortar y retapar",
+        "6 – 18 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Modular y reparable",
+      "bestFor": "Atletas que buscan una comba duradera con piezas sustituibles",
+      "category": "Comba modular de aluminio con cables intercambiables",
+      "cableMaterial": "Acero recubierto PVC 4 mm (admite 2,5 mm y 8 mm)",
+      "bearingType": "Doble rodamiento automotriz sellado",
+      "priceRange": "55 € – 99 €",
+      "keySpecs": [
+        "Aluminio aeroespacial con acceso rápido al eje",
+        "Doble rodamiento sellado reemplazable",
+        "Llave Allen integrada y cables modulares"
+      ],
+      "pros": [
+        "Sustituyes cable o rodamiento sin tirar la comba",
+        "Sellado eficaz frente a polvo y magnesio"
+      ],
+      "cons": [
+        "Coste inicial superior a una cuerda básica de PVC",
+        "Conviene secar las roscas tras sesiones húmedas"
+      ],
+      "analysis": "La Velites Earth 2.0 ejemplifica cómo la arquitectura modular facilita cualquier revisión mensual para alargar la vida útil del equipo durante años. Sus empuñaduras de aluminio aeroespacial incorporan un doble rodamiento automotriz sellado que frena la entrada de polvo de caucho y magnesio, mientras la llave Allen integrada permite ajustar la longitud o sustituir el cable recubierto en menos de un minuto. Al pasar los dedos por el centro de su soga de 4 mm durante el chequeo mensual, anticipas el desgaste de la funda y reemplazas únicamente el tramo afectado sin desechar los mangos. Además, sus tapones roscados admiten desmontaje completo para limpiar las roscas internas, secar restos de sudor acumulado, comprobar el giro libre de ambos ejes y mantener fluido y constante tu entrenamiento comba cardio semanal.",
+      "queryES": "Velites Earth 2.0 comba aluminio",
+      "queryUS": "Velites Earth 2.0 jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-degrada-una-cuerda-para-saltar",
+      "heading": "Por qué se degrada antes una cuerda para saltar sin revisión",
+      "level": 2,
+      "paragraphs": [
+        "Cada impacto contra el suelo genera abrasión en los veinte centímetros centrales del cable, mientras el giro continuo expone los rodamientos a polvo fino y sudor. Sin revisiones periódicas, ese desgaste oculto avanza hasta partir el alma de acero en mitad de una serie.",
+        "Un cable pelado pierde peso uniforme y altera el arco, perjudicando la tecnica saltar la cuerda al forzarte a compensar con las muñecas. En esta guia misoga reunimos los controles de repuestos mantenimiento ajuste esenciales para evitar roturas."
+      ],
+      "bullets": [
+        "El asfalto rugoso gasta la funda cuatro veces más rápido que el caucho.",
+        "El magnesio húmedo gripa los rodamientos abiertos en semanas.",
+        "Doblar la soga en ángulo cerrado crea memoria irreversible."
+      ]
+    },
+    {
+      "id": "protocolo-inspeccion-mensual-paso-a-paso",
+      "heading": "Checklist mensual de cinco pasos en menos de diez minutos",
+      "level": 2,
+      "paragraphs": [
+        "Dedica diez minutos el primer domingo de cada mes a revisar tu cuerda para saltar desde el centro hasta los extremos. Trabaja con buena luz y un paño de microfibra seco para detectar grietas incipientes.",
+        "Desliza los dedos por el arco central buscando zonas planas o cambios de grosor. Si asoma el trenzado metálico bajo el PVC, coloca una funda protectora o programa el recambio del cable antes de que se deshilache."
+      ],
+      "bullets": [
+        "Paso 1: Revisa los 30 cm centrales buscando cortes o acero visto.",
+        "Paso 2: Gira cada cabezal comprobando giro fluido sin saltos.",
+        "Paso 3: Tira de ambos extremos para validar que los prisioneros fijan.",
+        "Paso 4: Cepilla el moleteado en seco y limpia con paño neutro.",
+        "Paso 5: Coloca tapones finales y enrolla en bucles de 20 cm."
+      ],
+      "callout": {
+        "label": "Prueba auditiva del eje",
+        "text": "Acerca el cabezal al oído y gira el mango en vacío: un zumbido continuo indica grasa sana; un siseo metálico seco avisa de suciedad o falta de lubricación."
+      }
+    },
+    {
+      "id": "lubricacion-rodamientos-y-ajuste-tornillos",
+      "heading": "Cómo cuidar rodamientos, tornillos prisioneros y terminales",
+      "level": 2,
+      "paragraphs": [
+        "Evita aceites espesos o aerosoles multiusos en rodamientos sellados, porque disuelven la grasa original y atrapan pelusa. Si un eje accesible suena seco, retira el polvo con aire seco y aplica una microgota de aceite ligero PTFE.",
+        "En fijaciones con prisionero, no aprietes hasta aplastar el núcleo de acero. Si notas holgura tras sesiones de entrenamiento comba cardio, desplaza el tornillo cinco milímetros hacia un tramo intacto del PVC."
+      ],
+      "bullets": [
+        "Revisa el hexágono del prisionero antes de darle par.",
+        "Repón tapones finales para evitar pinchazos con hilos sueltos.",
+        "En cierres snap-lock, lava el clip y sécalo bien."
+      ]
+    },
+    {
+      "id": "errores-habituales-almacenamiento-y-uso",
+      "heading": "Errores habituales que acortan la vida de tu soga",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al acabar es enrollar la comba alrededor de los mangos y aplastarla en la mochila. Ese pliegue agudo deforma el acero trenzado y genera latigazos irregulares.",
+        "También reduce la vida útil saltar sobre hormigón poroso sin esterilla ni funda, o guardar la cuerda húmeda en un bolso cerrado. Colgarla estirada o usar funda circular rígida conserva el arco natural."
+      ],
+      "callout": {
+        "label": "Regla de transporte",
+        "text": "Enrolla la cuerda en tres o cuatro lazos amplios sin cruzar los mangos en el centro y sujétala con velcro suave."
+      }
+    },
+    {
+      "id": "tabla-progresion-mantenimiento-anual",
+      "heading": "Tabla práctica de mantenimiento según frecuencia de uso",
+      "level": 2,
+      "paragraphs": [
+        "No sufre igual quien salta diez minutos tres días por semana en tarima que quien acumula cinco sesiones semanales de dobles en patio exterior. Ajustar las revisiones a tu volumen evita gastos innecesarios y roturas imprevistas.",
+        "Utiliza esta tabla progresiva para planificar tu calendario de repuestos mantenimiento ajuste durante todo el año."
+      ],
+      "table": {
+        "caption": "Calendario preventivo según volumen y superficie",
+        "headers": [
+          "Perfil",
+          "Revisión visual",
+          "Limpieza",
+          "Cambio de cable",
+          "Ejes"
+        ],
+        "rows": [
+          [
+            "Ocasional (1–2 días/sem)",
+            "Mensual",
+            "Bimestral",
+            "12 – 18 meses",
+            "Semestral"
+          ],
+          [
+            "Cardio interior (3–4 días)",
+            "Quincenal",
+            "Mensual",
+            "8 – 12 meses",
+            "Trimestral"
+          ],
+          [
+            "Cross Training / dobles",
+            "Semanal",
+            "Quincenal",
+            "3 – 6 meses",
+            "Mensual"
+          ],
+          [
+            "Asfalto exterior",
+            "Cada 3 sesiones",
+            "Mensual",
+            "6 – 10 semanas",
+            "Mensual"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo debo cambiar el cable de acero recubierto?",
+      "answer": "Depende de la superficie y el volumen semanal. En tarima o esterilla de goma, un cable recubierto de 2,5 a 4 mm dura entre seis y doce meses con cuatro sesiones semanales. Sobre asfalto sin protección, la funda puede gastarse en cuatro u ocho semanas. Sustitúyelo en cuanto asome el alma metálica brillante o notes rigidez irregular en el centro."
+    },
+    {
+      "question": "¿Puedo usar WD-40 tradicional en los rodamientos de la comba?",
+      "answer": "No conviene aplicar WD-40 limpiador estándar en rodamientos sellados de velocidad, porque actúa como disolvente y arrastra la grasa interna de fábrica dejando las bolas metálicas secas en pocos días. Si el eje gira áspero por polvo acumulado, limpia primero el exterior con un paño seco, aplica aire comprimido suave y añade una sola gota de aceite fino sintético o lubricante seco PTFE."
+    },
+    {
+      "question": "¿Cómo quito las dobleces de un cable mal guardado?",
+      "answer": "En cuerdas de PVC de 4 o 5 mm, cuelga la comba estirada con un peso ligero abajo o aplica calor suave con secador durante diez segundos mientras tensas con ambas manos hasta recuperar la caída natural del arco. En cables de acero trenzado, las curvas suaves ceden colgándola 48 horas; en cambio, un pellizco en ángulo agudo no tiene arreglo y exige recambio."
+    },
+    {
+      "question": "¿Qué repuestos básicos conviene llevar en la mochila?",
+      "answer": "Un kit preventivo básico pesa menos de ochenta gramos y salva cualquier sesión imprevista. Incluye un cable de repuesto ya cortado a tu medida habitual, un par de tornillos prisioneros con sus topes de goma, la llave Allen compatible con tus mangos y, si entrenas en exterior, un protector plástico deslizable para el punto de impacto o una esterilla enrollable ligera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

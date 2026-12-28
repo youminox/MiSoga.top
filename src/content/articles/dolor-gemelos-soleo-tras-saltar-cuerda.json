@@ -1,0 +1,252 @@
+{
+  "id": 90,
+  "slug": "dolor-gemelos-soleo-tras-saltar-cuerda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temporizadores-calzado-proteccion",
+  "title": "Dolor de Gemelos y Sóleo al Saltar: Agujetas vs Sobrecarga Tendinosa",
+  "metaDescription": "Guía técnica en español sobre dolor gemelos despues de saltar la cuerda solucion: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "dolor gemelos despues de saltar la cuerda solucion",
+  "secondaryKeywords": [
+    "temporizadores calzado proteccion",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver dolor gemelos despues de saltar la cuerda solucion con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio de impacto controlado, acondicionamiento del tríceps sural y boxeo",
+    "cableDiameter": "4,0 mm – 5,0 mm (PVC ligero o acero recubierto de 2,5 mm)",
+    "handleMaterial": "Polímero antideslizante o aluminio ligero con rodamientos sellados",
+    "surfaceNote": "Tapete denso de goma/PVC de 6–8 mm o madera flotante; evita hormigón desnudo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para el dolor de gemelos después de saltar la cuerda, la solución depende de distinguir agujetas de sobrecarga tendinosa. Las agujetas duelen de forma difusa en el músculo y ceden tras cinco minutos de calentamiento suave. Si notas rigidez matinal o pinchazo en el sóleo y tendón de Aquiles, para el impacto 48 horas, aplica isométricos, fortalece con rodilla flexionada y retoma por intervalos breves.",
+  "comparisonTable": {
+    "caption": "Agujetas frente a sobrecarga de sóleo y tendón",
+    "headers": [
+      "Cuadro",
+      "Inicio",
+      "Zona",
+      "Al calentar",
+      "Acción"
+    ],
+    "rows": [
+      [
+        "Agujetas (DOMS)",
+        "24–48 h",
+        "Gemelo difuso",
+        "Cede en 3–5 min",
+        "Bajar volumen 30 %"
+      ],
+      [
+        "Sobrecarga sóleo",
+        "Gradual",
+        "Tercio bajo",
+        "Persiste tirantez",
+        "48 h pausa + isométricos"
+      ],
+      [
+        "Tendinopatía aquílea",
+        "Matinal",
+        "2–6 cm sobre talón",
+        "Duele al enfriar",
+        "Parar saltos y cargar"
+      ],
+      [
+        "Contractura focal",
+        "En sesión",
+        "Banda unilateral",
+        "Pincha al despegar",
+        "Descarga y reposo"
+      ],
+      [
+        "Microrrotura",
+        "Súbita",
+        "Punto exacto",
+        "Empeora al apoyar",
+        "Valoración médica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gorilla Mats 6x4",
+      "badge": "Amortiguación amplia en casa",
+      "bestFor": "Proteger gemelos y Aquiles sobre baldosa u hormigón",
+      "category": "Alfombrilla densa (183 × 122 cm)",
+      "cableMaterial": "Polímero compacto (7 mm)",
+      "bearingType": "Base texturizada fija",
+      "priceRange": "110 € – 145 € / $109 – $139 USD",
+      "keySpecs": [
+        "183 × 122 cm",
+        "7 mm grosor",
+        "Uso con zapatillas",
+        "6,5 kg fija"
+      ],
+      "pros": [
+        "Atenúa impactos secos sin hundir el metatarso.",
+        "Espacio amplio para paso alterno y fuerza.",
+        "Protege cables de PVC o acero."
+      ],
+      "cons": [
+        "Voluminosa para transportarla al parque.",
+        "Coste superior a esterillas básicas."
+      ],
+      "analysis": "Saltar la soga directamente sobre cerámica, tarima rígida o garaje de hormigón dispara la carga excéntrica que frena el sóleo y el tendón de Aquiles en cada rebote. La Gorilla Mats 6x4 resuelve ese problema creando una superficie estable de 183 × 122 cm con siete milímetros de polímero denso que absorbe la vibración inicial sin deformarse bajo el antepié. A diferencia de las colchonetas blandas de yoga —que obligan a estabilizar el tobillo en exceso y fatigan antes la pantorrilla—, su firmeza elástica mantiene un retorno rápido y predecible para trabajar con comba. Además, su amplitud permite ejecutar en el mismo espacio el calentamiento articular, los saltos por intervalos y la rutina posterior de elevaciones de talón con calzado deportivo, convirtiéndose en una base fija muy fiable para prevenir recaídas en casa.",
+      "queryES": "Gorilla Mats 6x4 alfombrilla entrenamiento",
+      "queryUS": "Gorilla Mats 6x4 exercise mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "agujetas-vs-sobrecarga-tendinosa",
+      "heading": "Diferenciar agujetas en los gemelos de una sobrecarga tendinosa",
+      "level": 2,
+      "paragraphs": [
+        "Cada minuto de cuerda para saltar implica entre 100 y 120 rebotes donde el tríceps sural —gastrocnemios y sóleo— absorbe hasta tres veces tu peso. Sentir fatiga inicial es normal, pero confundir agujetas con irritación tendinosa provoca lesiones.",
+        "Las agujetas aparecen en el vientre alto del gemelo a las 24–48 horas y mejoran tras cinco minutos de movilidad. La sobrecarga del sóleo o del Aquiles se concentra abajo, genera rigidez matinal al dar los primeros pasos y reaparece al enfriar."
+      ],
+      "bullets": [
+        "Agujetas: dolor difuso muscular que cede al entrar en calor.",
+        "Sóleo sobrecargado: dureza profunda cerca del tobillo al doblar la rodilla.",
+        "Aquiles irritado: rigidez matinal de dos a seis centímetros sobre el calcáneo."
+      ],
+      "callout": {
+        "label": "Prueba del primer paso matinal",
+        "text": "Si al levantarte el tendón tarda más de cinco minutos en soltarse o pincha al bajar escaleras, para 48 horas."
+      }
+    },
+    {
+      "id": "causas-biomecanicas-dolor-comba",
+      "heading": "Causas biomecánicas del dolor de gemelos y sóleo con la comba",
+      "level": 2,
+      "paragraphs": [
+        "El problema suele combinar saltos altos con subidas bruscas de volumen. Despegar cinco centímetros en lugar de dos o tres multiplica la energía que frena el sóleo al aterrizar, especialmente si bloqueas rodillas o saltas rígido en puntas.",
+        "El material influye igual: una soga corta obliga a encoger piernas, las zapatillas planas gastadas cargan el Aquiles y el hormigón acelera la fatiga elástica."
+      ],
+      "bullets": [
+        "Pasar de cinco minutos ocasionales a veinte diarios sin adaptación.",
+        "Rebotar continuo a dos pies sin alternar apoyos.",
+        "Usar cables lastrados antes de dominar una cuerda de PVC ligera."
+      ]
+    },
+    {
+      "id": "dolor-gemelos-despues-saltar-solucion",
+      "heading": "Dolor de gemelos después de saltar la cuerda: solución y carga progresiva",
+      "level": 2,
+      "paragraphs": [
+        "Para aplicar en el dolor gemelos despues de saltar la cuerda solucion eficaz, evita el reposo total prolongado y el estiramiento agresivo agudo. Estirar fuerte un tendón irritado lo comprime contra el hueso; durante 48 horas cambia el impacto por bicicleta suave.",
+        "Reconstruye la tolerancia tendinosa en dos pasos: inicia con isométricos de punteras para calmar la sensibilidad y progresa a elevaciones lentas. Con rodilla recta fortaleces el gemelo; flexionándola a 35–45 grados reclutas el sóleo."
+      ],
+      "bullets": [
+        "Fase aguda: isométricos en suelo plano, 4 × 40 s cada 48 h.",
+        "Sóleo: elevaciones con rodilla doblada, 3 × 12 bajando en 3 s.",
+        "Gemelo: elevaciones en escalón con rodilla recta, 3 × 12 lentas."
+      ]
+    },
+    {
+      "id": "tecnica-calzado-y-superficie",
+      "heading": "Técnica saltar la cuerda, calzado y superficie protectora",
+      "level": 2,
+      "paragraphs": [
+        "Una buena técnica saltar la cuerda reduce la carga sural. Mide el cable bajo un pie hasta debajo de las axilas, gira con las muñecas y aterriza suave con rodillas flexionadas 10–15 grados. Alternar el paso del boxeador reparte el impacto entre piernas.",
+        "En tu entrenamiento comba cardio combina calzado con amortiguación delantera y drop de 4–8 mm sobre tapete de 6–8 mm. Usar temporizador evita saltar con el sóleo fatigado."
+      ],
+      "bullets": [
+        "Alterna paso del boxeador en bloques sobre 45 segundos.",
+        "Corta la serie con temporizador antes de talonear.",
+        "Evita saltar descalzo o con suelas planas en pisos duros."
+      ]
+    },
+    {
+      "id": "tabla-progresion-retorno-seguro",
+      "heading": "Progresión para volver a saltar sin recaídas",
+      "level": 2,
+      "paragraphs": [
+        "El músculo recupera en días, pero el tendón requiere estímulos espaciados para remodelar colágeno sin inflamarse. Entrenar en días alternos cuatro semanas consolida el rebote elástico.",
+        "Avanza de semana solo si completas los bloques sin dolor agudo ni mayor rigidez al despertar al día siguiente."
+      ],
+      "table": {
+        "caption": "Progresión de 4 semanas para gemelos y sóleo",
+        "headers": [
+          "Semana",
+          "Días",
+          "Intervalos",
+          "Estilo",
+          "Fuerza"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "2–3 alternos",
+            "6 × (20 s / 40 s)",
+            "Alterno bajo",
+            "Isométricos 4 × 40 s"
+          ],
+          [
+            "Semana 2",
+            "3 alternos",
+            "8 × (30 s / 30 s)",
+            "Básico + boxeador",
+            "Sóleo 3 × 12"
+          ],
+          [
+            "Semana 3",
+            "3 alternos",
+            "10 × (45 s / 30 s)",
+            "Boxeador fluido",
+            "Escalón 3 × 12"
+          ],
+          [
+            "Semana 4",
+            "3–4/sem",
+            "10 × (60 s / 30 s)",
+            "110–120 RPM",
+            "2 días/sem"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla de las 24 horas",
+        "text": "Evalúa el tendón a la mañana siguiente: si la rigidez supera 3 sobre 10 respecto al día previo, repite la semana."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo saltar la cuerda si tengo agujetas en los gemelos?",
+      "answer": "Sí puedes entrenar si las agujetas son leves, simétricas y localizadas en la zona carnosa del gemelo sin afectar al tendón de Aquiles. Realiza cinco minutos de movilidad de tobillo y elevaciones suaves antes de empezar; si la molestia baja al entrar en calor, completa una sesión corta al 60 % de tu volumen habitual. Si el dolor aumenta en cada rebote, sustituye ese día por bici."
+    },
+    {
+      "question": "¿Cuánto tarda en curarse una sobrecarga de sóleo por saltar la comba?",
+      "answer": "Una sobrecarga leve de sóleo detectada a tiempo suele remitir entre siete y catorce días reduciendo el impacto y añadiendo ejercicios isométricos y excéntricos con la rodilla flexionada. Cuando se ignora la rigidez matinal durante semanas y deriva en tendinopatía aquílea establecida, la readaptación progresiva puede requerir de cuatro a ocho semanas controlando estrictamente la superficie de salto, el calzado y el volumen por intervalos."
+    },
+    {
+      "question": "¿Conviene estirar fuerte los gemelos nada más terminar de saltar la soga?",
+      "answer": "Si notas tirantez muscular normal, un estiramiento suave de veinte segundos sin rebotes aporta alivio, pero estirar con fuerza tras notar pinchazo en el tendón o en el sóleo suele agravar la irritación tisular. Resulta mucho más seguro caminar tres minutos para normalizar el pulso, descargar suavemente las pantorrillas con rodillo de espuma evitando presionar el tendón y aplicar trabajo de fuerza lenta."
+    },
+    {
+      "question": "¿Qué zapatillas y cuerda reducen más la carga en gemelos y Aquiles?",
+      "answer": "Para cuidar las pantorrillas elige zapatillas de entrenamiento funcional o running ligero con amortiguación delantera vigente y drop de cuatro a ocho milímetros, ya que elevan ligeramente el talón y descargan el tendón de Aquiles frente a suelas completamente planas. En cuanto a la cuerda para saltar, prioriza un cable ligero de PVC de cuatro o cinco milímetros bien medido sobre tapete denso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-temporizadores-intervalos-boxeo-hiit",
+    "mejores-plantillas-proteccion-articular-saltar",
+    "gymboss-classic-interval-timer",
+    "cuantas-calorias-se-queman-saltando-la-cuerda",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

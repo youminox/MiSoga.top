@@ -1,0 +1,248 @@
+{
+  "id": 51,
+  "slug": "rutina-cuerda-boxeo-3-asaltos-calentamiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-boxeo-combate",
+  "title": "Rutina de Cuerda de 3 Asaltos de Boxeo para Calentamiento Completo",
+  "metaDescription": "Guía técnica en español sobre rutina saltar cuerda boxeo 3 rounds calentamiento: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "rutina saltar cuerda boxeo 3 rounds calentamiento",
+  "secondaryKeywords": [
+    "cuerdas boxeo combate",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver rutina saltar cuerda boxeo 3 rounds calentamiento con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Boxeo, Muay Thai y Combate",
+    "cableDiameter": "4,5 mm – 5,5 mm (PVC o cuero)",
+    "handleMaterial": "Polímero largo (20 cm) o madera",
+    "surfaceNote": "Tatami, caucho de 6 mm o tarima; evitar asfalto"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1217,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una rutina saltar cuerda boxeo 3 rounds calentamiento eficaz dura 11 minutos en total: tres asaltos de 3 minutos con 1 minuto de pausa activa entre bloques. El primer round activa tobillos y ritmo base a 105 RPM con paso de boxeador; el segundo integra desplazamientos laterales y cruces frontales; y el tercero añade intervalos breves de rodillas altas sin agotar las piernas antes del entrenamiento principal.",
+  "comparisonTable": {
+    "caption": "Estructura de los 3 asaltos de calentamiento en boxeo",
+    "headers": [
+      "Bloque",
+      "Tiempo",
+      "Patrón técnico",
+      "Cadencia",
+      "Esfuerzo"
+    ],
+    "rows": [
+      [
+        "Asalto 1",
+        "3 min",
+        "Rebote y paso del boxeador",
+        "100–115 RPM",
+        "55–65 % FCmáx"
+      ],
+      [
+        "Pausa 1",
+        "1 min",
+        "Movilidad de hombros y gemelos",
+        "Activo",
+        "Recuperación"
+      ],
+      [
+        "Asalto 2",
+        "3 min",
+        "Paso alterno, lateral y cruces",
+        "115–130 RPM",
+        "65–75 % FCmáx"
+      ],
+      [
+        "Pausa 2",
+        "1 min",
+        "Sombra suave en guardia",
+        "Activo",
+        "70 % FCmáx"
+      ],
+      [
+        "Asalto 3",
+        "3 min",
+        "Boxer step + 3 sprints 20 s",
+        "130–150 RPM",
+        "75–85 % FCmáx"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Boxer 5mm",
+      "badge": "Estándar de gimnasio",
+      "bestFor": "Boxeadores que buscan tacto nítido en el paso del boxeador y mangos largos para cruces",
+      "category": "Comba PVC Boxeo 5 mm",
+      "cableMaterial": "PVC sólido de 5,0 mm con núcleo antiestiramiento",
+      "bearingType": "Casquillo de giro directo de baja fricción",
+      "priceRange": "18 € – 26 € / $18 – $24 USD",
+      "keySpecs": [
+        "Cordón PVC 5 mm",
+        "Mangos de 20 cm",
+        "Longitud 3,05 m",
+        "Tope snap-lock"
+      ],
+      "pros": [
+        "Feedback inmediato para sentir el paso bajo los pies",
+        "Mangos largos que facilitan los cruces del segundo round",
+        "Resiste uso diario sobre goma o tarima"
+      ],
+      "cons": [
+        "Menos rápida que un acero de 2 mm en dobles",
+        "PVC algo rígido en salas muy frías"
+      ],
+      "analysis": "La Elite SRS Boxer 5mm responde exactamente a lo que exige una rutina de tres asaltos de calentamiento en boxeo: control del ritmo sin sobrecargar deltoides ni muñecas antes de ponerte los guantes. Su cordón de PVC de 5 milímetros con hilo interior antiestiramiento ofrece la masa justa para percibir la trayectoria del arco en el primer round de activación y mantener el paso del boxeador sin tropiezos innecesarios. Durante el segundo asalto, sus mangos de polímero de 20 centímetros acercan el punto de salida hacia el centro del torso, lo que simplifica los cruces de brazos y los giros laterales respecto a una soga de mango corto. Además, su sistema de giro por casquillo evita mantenimiento por polvo o sudor y permite adaptar la altura en segundos mediante topes snap-lock.",
+      "queryES": "Elite SRS Boxer 5mm comba boxeo",
+      "queryUS": "Elite SRS Boxer 5mm PVC jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisiologia-calentamiento-boxeo-3-asaltos",
+      "heading": "Por qué 3 asaltos de cuerda preparan mejor que el trote",
+      "level": 2,
+      "paragraphs": [
+        "Saltar la comba nueve minutos divididos en tres rounds reproduce la cadencia del boxeo mejor que trotar en línea recta. Desde el inicio elevas la temperatura del tendón de Aquiles, lubricas tobillos y sincronizas respiración con guardia.",
+        "Al repartir el esfuerzo en tres bloques con pausas de sesenta segundos, alcanzas el 70–85 % de tu frecuencia cardíaca máxima sin vaciar la fuerza necesaria para saco, manoplas o sparring, activando la coordinación sobre metatarsos."
+      ],
+      "bullets": [
+        "Activa pantorrillas, arco plantar y hombros de forma simultánea.",
+        "Entrena el ritmo 3:1 idéntico al reloj reglamentario.",
+        "Evita la pesadez en cuádriceps de la carrera larga."
+      ]
+    },
+    {
+      "id": "desglose-paso-a-paso-tres-rounds",
+      "heading": "Paso a paso: qué hacer en cada uno de los 3 asaltos",
+      "level": 2,
+      "paragraphs": [
+        "El primer asalto suelta articulaciones sin prisa. Arranca sesenta segundos con salto básico para leer la cuerda para saltar y pasa luego al paso del boxeador cada dos giros cerca de 105 RPM.",
+        "En el segundo round alterna paso alterno, desplazamientos cortos y cruces frontales sencillos. En el tercero mantén el paso del boxeador e intercala tres picos de veinte segundos con rodillas altas."
+      ],
+      "bullets": [
+        "Round 1: rebote básico y paso del boxeador continuo.",
+        "Round 2: paso alterno, desplazamientos y cruces de muñeca.",
+        "Round 3: ritmo estable con tres aceleraciones de 20 s."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si tropiezas en medio de un asalto, no pares el reloj: recoge la soga, reanuda en dos segundos con rebote básico y vuelve al paso del boxeador al estabilizar la muñeca."
+      }
+    },
+    {
+      "id": "tecnica-boxer-step-y-munecas",
+      "heading": "Técnica del paso del boxeador, postura y muñecas",
+      "level": 2,
+      "paragraphs": [
+        "Economizar el salto sostiene cualquier entrenamiento comba cardio sin agotar los gemelos. Despega apenas dos o tres centímetros sobre los metatarsos, con rodillas semiflexionadas y tronco erguido, evitando caer con los talones.",
+        "El giro nace solo de las muñecas, manteniendo los codos junto a las costillas. En el paso del boxeador, apoya el 65 % del peso en una pierna dos giros mientras la otra roza suave la tarima."
+      ],
+      "bullets": [
+        "Medida exacta: pisando el cable, los topes llegan a la axila.",
+        "Hombros relajados: si arden, estás abriendo demasiado los codos.",
+        "Mirada horizontal para equilibrar el arco sobre la cabeza."
+      ]
+    },
+    {
+      "id": "errores-habituales-calentamiento-cuerda",
+      "heading": "Errores habituales que arruinan tu calentamiento",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es convertir los tres rounds en una prueba máxima desde el arranque. Salir a tope en el asalto inicial fatiga antebrazos y sóleos antes de ponerte las vendas.",
+        "También perjudica usar acero ultrafino sin ritmo estable o dejar la soga demasiado larga, pues rebota fuerte contra el suelo y obliga a patear los talones hacia atrás."
+      ],
+      "bullets": [
+        "Patear hacia atrás: agota isquiotibiales y rompe la postura.",
+        "Sentarse en la pausa: enfría la transición hacia la sombra.",
+        "Saltar sobre cemento sin tapete: sobrecarga tibias y cable."
+      ]
+    },
+    {
+      "id": "tabla-progresion-cuatro-semanas",
+      "heading": "Tabla de progresión en 4 semanas según tu nivel",
+      "level": 2,
+      "paragraphs": [
+        "Si llevas meses sin saltar, encadenar nueve minutos el primer día sobrecarga los sóleos. Progresar semanalmente adapta tendones mientras automatizas la muñeca.",
+        "Empieza con asaltos de dos minutos hasta completar los tres rounds reglamentarios con sprints al cerrar el mes."
+      ],
+      "table": {
+        "caption": "Progresión de 4 semanas para los 3 asaltos",
+        "headers": [
+          "Semana",
+          "Asaltos",
+          "Pausa",
+          "Enfoque",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "3 × 2 min",
+            "60 s",
+            "Rebote básico",
+            "Salto bajo"
+          ],
+          [
+            "Semana 2",
+            "3 × 2:30 min",
+            "60 s",
+            "Básico + boxer step",
+            "Alternancia"
+          ],
+          [
+            "Semana 3",
+            "3 × 3 min",
+            "60 s",
+            "Alterno + cruces",
+            "Continuidad"
+          ],
+          [
+            "Semana 4",
+            "3 × 3 min",
+            "45–60 s",
+            "Boxer + 3 sprints 20 s",
+            "Pre-guantes"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto debe durar una rutina de cuerda para calentar antes de boxear?",
+      "answer": "La duración ideal son tres asaltos de 3 minutos con 1 minuto de pausa activa entre ellos, sumando 11 minutos en total. Ese tiempo eleva la temperatura muscular, activa el sistema cardiovascular y despierta el juego de pies sin provocar fatiga previa al trabajo técnico de sombra, saco o sparring. Si empiezas desde cero, arranca con tres rounds de 2 minutos y sube progresivamente."
+    },
+    {
+      "question": "¿Qué tipo de cuerda es mejor para los 3 asaltos de calentamiento en boxeo?",
+      "answer": "Para calentar con fluidez y dominar el paso del boxeador conviene una comba de PVC macizo de 4,5 a 5 milímetros o una cuerda clásica de cuero de grosor similar. Aportan la resistencia justa en el aire para sentir dónde pasa el cable bajo los pies y facilitan los cruces en el segundo round. Los cables ultrafinos de acero resultan mejores para velocidad pura o saltos dobles."
+    },
+    {
+      "question": "¿Qué conviene hacer durante el minuto de descanso entre rounds?",
+      "answer": "Evita quedarte quieto o sentarte en el banco durante ese minuto de pausa. Aprovecha los primeros treinta segundos para soltar antebrazos, rotar hombros y hacer elevaciones suaves de gemelos mientras regulas la respiración por la nariz. En los últimos veinte segundos adopta tu guardia habitual y ejecuta desplazamientos cortos con algunos golpes suaves al aire para enlazar el ritmo de piernas con el siguiente asalto."
+    },
+    {
+      "question": "¿Sirve esta rutina de 3 asaltos si todavía tropiezo cada diez segundos?",
+      "answer": "Sí sirve, siempre que priorices mantener activo el bloque de tiempo por encima de encadenar cien saltos seguidos sin fallos. Durante las dos primeras semanas divide mentalmente cada asalto en mini series de veinte segundos continuos y diez segundos de ajuste, bajando la altura del salto a dos centímetros. En pocas sesiones tu muñeca ganará regularidad y los tropiezos bajarán de forma notable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-boxeo-mma",
+    "mejores-cuerdas-de-cuero-boxeo",
+    "everlast-classic-leather-jump-rope",
+    "everlast-evergrip-pvc-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

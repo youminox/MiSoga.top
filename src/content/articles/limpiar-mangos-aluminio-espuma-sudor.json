@@ -1,0 +1,227 @@
+{
+  "id": 172,
+  "slug": "limpiar-mangos-aluminio-espuma-sudor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Cómo Limpiar el Sudor y Magnesio de Mangos de Aluminio y Espuma",
+  "metaDescription": "Guía técnica en español sobre como limpiar mangos de espuma y aluminio comba: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "como limpiar mangos de espuma y aluminio comba",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como limpiar mangos de espuma y aluminio comba con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Mantenimiento de mangos de aluminio moleteado y espuma EVA",
+    "cableDiameter": "1,8 mm – 5,0 mm (proteger cabezal y rodamientos durante el lavado)",
+    "handleMaterial": "Aluminio anodizado moleteado, aluminio liso y espuma EVA o neopreno",
+    "surfaceNote": "Limpia en seco o húmedo controlado y deja airear 24 h fuera de la bolsa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1216,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber como limpiar mangos de espuma y aluminio comba sin dañar rodamientos ni acabados, actúa según el material: en aluminio moleteado con magnesio, cepilla en seco con cerdas de nailon medias, aplica jabón neutro en un paño húmedo y seca de inmediato. En espuma EVA con sudor, limpia presionando con microfibra, agua tibia y bicarbonato suave, sin sumergir nunca el mango ni usar lejía o disolventes.",
+  "comparisonTable": {
+    "caption": "Protocolo técnico de limpieza según material del mango y suciedad",
+    "headers": [
+      "Material",
+      "Limpiador seguro",
+      "Utensilio",
+      "Qué evitar",
+      "Secado"
+    ],
+    "rows": [
+      [
+        "Aluminio moleteado",
+        "Agua tibia + jabón neutro",
+        "Cepillo nailon medio",
+        "Lejía o sosa",
+        "10 min con paño"
+      ],
+      [
+        "Aluminio liso",
+        "Paño con jabón neutro",
+        "Bayeta microfibra",
+        "Estropajos o acetona",
+        "5 min al aire"
+      ],
+      [
+        "Espuma EVA / neopreno",
+        "Agua tibia + bicarbonato",
+        "Microfibra prensada",
+        "Sumergir o retorcer",
+        "12 – 24 h vertical"
+      ],
+      [
+        "Mango con LCD",
+        "Alcohol 70 % en paño",
+        "Microfibra casi seca",
+        "Agua bajo grifo",
+        "15 min al aire"
+      ],
+      [
+        "Rodamiento abierto",
+        "Aire comprimido seco",
+        "Brocha antiestática",
+        "Humedad en pistas",
+        "Inmediato"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Aluminio aeroespacial y sellado",
+      "bestFor": "Atletas de Cross Training que entrenan con magnesio y necesitan agarre duradero sin corrosión",
+      "category": "Comba modular con cables intercambiables",
+      "cableMaterial": "Acero trenzado con PVC de 4 mm (admite cables propios de 2,5 mm y 8 mm)",
+      "bearingType": "Doble rodamiento automotriz sellado",
+      "priceRange": "55 € – 99 €",
+      "keySpecs": [
+        "Mangos de aluminio aeroespacial con moleteado profundo",
+        "Doble rodamiento sellado protegido frente a polvo fino",
+        "Llave Allen integrada y tapón roscado de acceso rápido"
+      ],
+      "pros": [
+        "El sellado automotriz frena la entrada de magnesio al eje",
+        "El anodizado resiste lavados frecuentes con jabón neutro"
+      ],
+      "cons": [
+        "El moleteado profundo acumula carbonato si no se cepilla",
+        "Exige desmontar los lastrados internos antes de humedecer"
+      ],
+      "analysis": "La Velites Earth 2.0 muestra con claridad por qué la geometría del mango condiciona la rutina de limpieza. Sus empuñaduras de aluminio aeroespacial anodizado incorporan un moleteado profundo pensado para sostener la tracción cuando sudan las palmas durante sesiones exigentes de entrenamiento comba cardio. Sin embargo, esa textura diamantada atrapa el magnesio en polvo mezclado con sales del sudor hasta formar una costra blanquecina que vuelve resbaladiza la cuerda para saltar. Gracias a sus rodamientos automotrices sellados, basta cepillar en seco las estrías tras cada entrenamiento y repasar el cuerpo con un paño humedecido en jabón neutro evitando el eje superior. Si instalas pesos internos roscables dentro de los mangos, retíralos una vez al mes, limpia las roscas con papel seco y verifica que no quede humedad atrapada.",
+      "queryES": "Velites Earth 2.0 comba",
+      "queryUS": "Velites Earth 2.0 jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-afectan-sudor-y-magnesio-a-los-mangos",
+      "heading": "Cómo degradan el sudor y el magnesio al aluminio y la espuma",
+      "level": 2,
+      "paragraphs": [
+        "Durante sesiones intensas de saltos dobles o cardio, el sudor libera agua, cloruro sódico y grasa sobre la empuñadura. Con carbonato de magnesio, esa mezcla forma una pasta que retiene humedad pegada al metal.",
+        "En aluminio anodizado, la sal incrustada en el moleteado debilita el acabado y deja zonas mates. En espuma EVA o neopreno, la humedad penetra en las celdas abiertas generando mal olor y menor agarre."
+      ],
+      "bullets": [
+        "El magnesio compacto rellena el moleteado y anula la tracción.",
+        "Las bacterias del sudor proliferan dentro de la espuma húmeda.",
+        "El polvo fino que entra al cabezal frena los rodamientos."
+      ]
+    },
+    {
+      "id": "limpieza-paso-a-paso-mangos-aluminio",
+      "heading": "Limpieza paso a paso para mangos de aluminio moleteado y liso",
+      "level": 2,
+      "paragraphs": [
+        "Empieza retirando el cable o cubriendo el cabezal con un paño para aislar los rodamientos del agua. En aluminio moleteado, cepilla primero en seco siguiendo las diagonales del diamante con cerdas de nailon medio.",
+        "Después, humedece una microfibra en agua tibia con dos gotas de jabón neutro, escúrrela bien y limpia girando el mango sin mojar los extremos. Aclara con paño húmedo y seca de inmediato con toalla."
+      ],
+      "bullets": [
+        "Usa cepillo de uñas o dental plástico, nunca cerdas metálicas.",
+        "Si el magnesio está endurecido, pulveriza agua sobre el paño, jamás en el eje.",
+        "En aluminio liso basta repasar con microfibra y alcohol isopropílico al 70 %."
+      ],
+      "callout": {
+        "label": "Advertencia química",
+        "text": "Evita desengrasantes alcalinos, amoniaco, lejía o vinagre concentrado sobre aluminio anodizado. Estos agentes atacan la capa protectora en segundos, decoloran el tinte y dejan el metal mate y poroso."
+      }
+    },
+    {
+      "id": "limpieza-desodorizacion-mangos-espuma",
+      "heading": "Cómo limpiar y desodorizar mangos de espuma EVA sin despegarlos",
+      "level": 2,
+      "paragraphs": [
+        "Las empuñaduras de espuma nunca deben meterse bajo el grifo ni sumergirse. El agua alcanza el tubo interior y disuelve el adhesivo, haciendo que el revestimiento gire suelto al acelerar la comba.",
+        "Para limpiarlas, moja una microfibra en agua tibia con jabón neutro, escúrrela y presiona la espuma por tramos sin retorcerla. Para el olor, aplica pasta suave de bicarbonato y retírala con paño húmedo."
+      ],
+      "bullets": [
+        "Seca presionando con papel absorbente antes de dejar la cuerda al aire.",
+        "Coloca los mangos en vertical lejos de radiadores y del sol directo.",
+        "No guardes la soga en bolsa cerrada hasta que seque por completo."
+      ]
+    },
+    {
+      "id": "progresion-mantenimiento-y-errores-frecuentes",
+      "heading": "Progresión de mantenimiento y errores que arruinan los rodamientos",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar la frecuencia de cuidado según el volumen semanal evita acumulaciones difíciles de quitar y protege la suavidad de giro. Quien salta tres veces por semana en casa solo necesita repasar tras sudar fuerte, mientras quien usa magnesio en box requiere una pauta escalonada.",
+        "El fallo más caro es lubricar en exceso después de lavar usando aceites espesos o sprays multiusos sin evaporación rápida. Esos residuos atrapan polvo del suelo y carbonato de magnesio, convirtiendo el rodamiento en una pasta abrasiva que gripa el giro en pocas semanas."
+      ],
+      "table": {
+        "caption": "Progresión recomendada de limpieza según frecuencia de uso",
+        "headers": [
+          "Fase",
+          "Frecuencia",
+          "Acción en mango",
+          "Revisión del cabezal"
+        ],
+        "rows": [
+          [
+            "Nivel 1: Post-sesión",
+            "Tras cada uso",
+            "Paño seco en espuma; cepillo en seco si hubo magnesio",
+            "Sacudir polvo exterior"
+          ],
+          [
+            "Nivel 2: Higienización",
+            "Cada 7 – 10 días",
+            "Microfibra con agua tibia y jabón neutro",
+            "Verificar giro suave"
+          ],
+          [
+            "Nivel 3: Profunda",
+            "Mensual",
+            "Cepillado diagonal o bicarbonato en EVA",
+            "Limpiar tope y tapón"
+          ],
+          [
+            "Nivel 4: Revisión",
+            "Trimestral",
+            "Comprobar grietas o espuma despegada",
+            "Aire seco y microgota lubricante"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar alcohol isopropílico o vinagre para limpiar mangos de aluminio anodizado?",
+      "answer": "El alcohol isopropílico al 70 % aplicado en un paño es seguro para eliminar grasa cutánea y restos rápidos de sudor sin atacar el anodizado del aluminio, siempre que evites que gotee dentro de los rodamientos. En cambio, conviene evitar el vinagre repetido y cualquier desengrasante alcalino fuerte, porque alteran la película protectora del color y pueden corroer piezas internas de acero."
+    },
+    {
+      "question": "¿Cómo quitar el mal olor de los mangos de espuma EVA sin despegarlos del tubo?",
+      "answer": "Envuelve la espuma con una toalla húmeda en agua tibia y una cucharadita de bicarbonato sódico, presiona suavemente durante treinta segundos para que absorba los ácidos del sudor y retira luego con un paño limpio apenas humedecido. No sumerjas el mango ni retuerzas la funda acolchada, y déjala secar en vertical durante veinticuatro horas en un lugar ventilado antes de guardarla."
+    },
+    {
+      "question": "¿Qué pasa si entra agua en los rodamientos al lavar la cuerda para saltar?",
+      "answer": "Si entra agua en un rodamiento metálico semicerrado o abierto, desplaza la grasa lubricante original y favorece la aparición de óxido en las bolas de acero en menos de cuarenta y ocho horas. Notarás un zumbido áspero o frenazos al girar la comba. Si ocurre por accidente, seca de inmediato con aire comprimido, aplica una gota de lubricante seco para rodamientos y haz girar el cabezal."
+    },
+    {
+      "question": "¿Cada cuánto conviene limpiar el magnesio incrustado en el moleteado de la comba?",
+      "answer": "Si entrenas con magnesio en las manos, dedica treinta segundos a cepillar en seco el moleteado de aluminio justo al terminar la sesión, antes de que la humedad del sudor solidifique el polvo en las estrías. Realiza además una limpieza húmeda controlada con jabón neutro cada siete a diez días si entrenas cuatro o más veces por semana, o una vez al mes con uso moderado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

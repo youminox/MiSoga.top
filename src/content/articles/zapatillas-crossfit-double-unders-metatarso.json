@@ -1,0 +1,267 @@
+{
+  "id": 213,
+  "slug": "zapatillas-crossfit-double-unders-metatarso",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "temporizadores-calzado-proteccion",
+  "title": "Zapatillas de CrossFit con Rebote Metatarsal para Double Unders",
+  "metaDescription": "Ranking actualizado de mejores zapatillas crossfit para double unders: comparamos Reebok Nano X4 y Nike Metcon 9 en Amazon España y USA/Latam con.",
+  "primaryKeyword": "mejores zapatillas crossfit para double unders",
+  "secondaryKeywords": [
+    "reebok nano x4",
+    "nike metcon 9",
+    "nobull outwork",
+    "amazon espana",
+    "cuerda para saltar comba"
+  ],
+  "searchIntentSummary": "product-type comercial enfocado en mejores zapatillas crossfit para double unders con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Reebok Nano X4",
+    "Nike Metcon 9",
+    "NOBULL Outwork",
+    "TYR CXT-2"
+  ],
+  "ropeSpecBadge": {
+    "discipline": "CrossFit, WODs metabólicos y series de double unders",
+    "cableDiameter": "Calibres rápidos de 1,5 – 2,5 mm bajo el antepié",
+    "handleMaterial": "Compatible con mangos de aluminio CNC y rodamientos sellados",
+    "surfaceNote": "Diseñadas para loseta de caucho o tarima; suela firme y antepié reactivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1824,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores zapatillas crossfit para double unders combinan un antepié reactivo bajo el metatarso con talón estable para levantamientos. En Amazon destacan las Reebok Nano X4 por su espuma Floatride Energy en la puntera y las TYR CXT-2 con horma ancha y espuma SURGENRG. Si priorizas cargas máximas o tacto plano al girar la cuerda, completan el podio Nike Metcon 9 y NOBULL Outwork.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de zapatillas CrossFit para double unders en Amazon",
+    "headers": [
+      "Modelo",
+      "Drop",
+      "Espuma antepié",
+      "Horma",
+      "Perfil WOD",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Reebok Nano X4",
+        "7 mm",
+        "Floatride Energy",
+        "Media-amplia",
+        "Comba + carrera",
+        "110 € – 145 €"
+      ],
+      [
+        "Nike Metcon 9",
+        "4 mm",
+        "Doble densidad",
+        "Estándar",
+        "Barra + trepa",
+        "120 € – 150 €"
+      ],
+      [
+        "NOBULL Outwork",
+        "4 mm",
+        "EVA firme baja",
+        "Ceñida",
+        "Tacto directo",
+        "125 € – 155 €"
+      ],
+      [
+        "TYR CXT-2",
+        "7 mm",
+        "SURGENRG reactiva",
+        "Ancha",
+        "Series largas",
+        "125 € – 155 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reebok Nano X4",
+      "badge": "Mejor rebote metatarsal",
+      "bestFor": "Atletas que buscan fluidez en tandas de 50+ double unders y saltos al cajón",
+      "category": "Zapatilla Cross-Training Reactiva",
+      "priceRange": "110 € – 145 € / $130 – $150 USD",
+      "keySpecs": [
+        "Drop de 7 mm",
+        "Espuma Floatride Energy",
+        "Chasis Lift and Run",
+        "Tejido Flexweave"
+      ],
+      "pros": [
+        "Transición muy viva en el metatarso al enlazar dobles seguidos.",
+        "Panel lateral transpirable que alivia el calor en WODs largos.",
+        "Estabilidad firme atrás sin perder agilidad delantera."
+      ],
+      "cons": [
+        "Menos rigidez en sentadillas máximas que la Metcon 9.",
+        "Menor refuerzo lateral de goma para trepas intensas."
+      ],
+      "analysis": "La Reebok Nano X4 resuelve con acierto el equilibrio entre estabilidad con barra y elasticidad bajo la bola del pie cuando toca encadenar series largas de double unders. Su clave está en el sistema Lift and Run, que combina una cúpula de TPU en el talón para asentar cargadas o sentadillas con espuma Floatride Energy en el antepié. Al despegar sobre la punta de los dedos con una cuerda para saltar de acero rápido, esa cámara delantera devuelve energía de forma limpia sin generar efecto colchón ni retrasar el contacto con la loseta de caucho. El tejido superior Flexweave suma un panel de ventilación en el mediopié muy útil cuando enlazas bloques metabólicos de quince minutos entre comba, remo y burpees. Además, su drop de 7 milímetros descarga parte de la tensión continua del tendón de Aquiles y del sóleo frente a suelas completamente planas, permitiéndote sostener la cadencia vertical sin fatigarte antes de tiempo en la parte final de cualquier entrenamiento intenso, técnico y exigente siempre en el box.",
+      "queryES": "Reebok Nano X4 zapatillas crossfit",
+      "queryUS": "Reebok Nano X4 training shoes"
+    },
+    {
+      "name": "Nike Metcon 9",
+      "badge": "Referencia en estabilidad y trepa",
+      "bestFor": "Quienes combinan halterofilia pesada, trepa de cuerda y series medias de comba",
+      "category": "Zapatilla Cross-Training Firme",
+      "priceRange": "120 € – 150 € / $140 – $160 USD",
+      "keySpecs": [
+        "Drop de 4 mm",
+        "Placa Hyperlift ampliada",
+        "Mediasuela doble densidad",
+        "Refuerzo Rope Wrap"
+      ],
+      "pros": [
+        "Plataforma muy sólida bajo cargas altas de halterofilia.",
+        "Envoltura lateral de goma duradera frente a trepas y roces.",
+        "Pestaña Lace Lock que fija los cordones al saltar."
+      ],
+      "cons": [
+        "Tacto delantero algo seco en sesiones largas solo de comba.",
+        "Peso superior al de zapatillas híbridas de atletismo."
+      ],
+      "analysis": "La Nike Metcon 9 mantiene su estatus en los boxes cuando la programación mezcla kilos exigentes en la barra con trabajo de soga y trepa vertical. Frente a la versión anterior, amplía la placa Hyperlift en el talón para asegurar una base pétrea en arrancadas y cargadas, mientras emplea una mediasuela de doble densidad con núcleo algo más amable bajo el metatarso. En la práctica, al ejecutar double unders sobre goma de gimnasio, la Metcon 9 ofrece una respuesta directa, seca y muy predecible: percibes a qué altura exacta rebota el pie y reduces enganches del cable contra la puntera. Su detalle más práctico para el salto continuo es la pestaña Lace Lock de velcro en la lengüeta, que bloquea los cordones para que ningún lazo suelto intercepte el cable de 1,8 milímetros en mitad de una serie cronometrada. Aunque su antepié resulta más firme y pesado que el de la Nano X4 cuando acumulas cientos de saltos seguidos, compensa con creces en durabilidad estructural, agarre lateral y estabilidad general.",
+      "queryES": "Nike Metcon 9 zapatillas entrenamiento",
+      "queryUS": "Nike Metcon 9 training shoes"
+    },
+    {
+      "name": "NOBULL Outwork",
+      "badge": "Máxima durabilidad y tacto plano",
+      "bestFor": "Saltadores técnicos que prefieren suela baja sin rebote blando ni desgaste",
+      "category": "Zapatilla Minimalista Cross-Training",
+      "priceRange": "125 € – 155 € / $139 – $159 USD",
+      "keySpecs": [
+        "Drop de 4 mm",
+        "Empeine SuperFabric",
+        "Suela carbono perfil bajo",
+        "Diseño sin costuras"
+      ],
+      "pros": [
+        "Empeine muy resistente ante rozaduras y latigazos de cable.",
+        "Contacto inmediato con el suelo para sincronizar muñeca y tobillo.",
+        "Construcción limpia sin piezas voluminosas en el talón."
+      ],
+      "cons": [
+        "Amortiguación escasa para atletas pesados o suelo de hormigón.",
+        "Menor ventilación que las mallas abiertas de Reebok o TYR."
+      ],
+      "analysis": "La NOBULL Outwork representa la escuela clásica del cross-training minimalista: prescindir de espumas blandas intermedias para dejarte a escasos milímetros del suelo. Su mediasuela firme y su suela de perfil bajo ofrecen cero compresión parásita cuando impulsas con los gemelos, de modo que la cadencia de tus double unders depende de tu reactividad muscular real y no de un rebote elástico externo. El empeine en SuperFabric integra microplacas protectoras sobre una base textil robusta, resistiendo sin deshilacharse tanto las subidas por la soga gruesa como los inevitables latigazos del cable de acero desnudo sobre la puntera tras un tropiezo técnico. La contrapartida resulta evidente para cualquier atleta: si acumulas volúmenes altos superiores a doscientos dobles por sesión o saltas sobre cemento duro sin loseta de caucho, los metatarsianos notarán pronto la falta de amortiguación delantera. Funciona de maravilla para deportistas con aterrizaje silencioso que buscan precisión rítmica, contacto directo y constante con la superficie de trabajo y un calzado resistente capaz de soportar varios años de uso diario intenso en gimnasio.",
+      "queryES": "NOBULL Outwork zapatillas crossfit",
+      "queryUS": "NOBULL Outwork training shoes"
+    },
+    {
+      "name": "TYR CXT-2",
+      "badge": "Mejor horma ancha metatarsal",
+      "bestFor": "Pies anchos que necesitan abrir los dedos para estabilizar el rebote continuo",
+      "category": "Zapatilla Anatómica de Competición",
+      "priceRange": "125 € – 155 € / $140 – $155 USD",
+      "keySpecs": [
+        "Drop de 7 mm",
+        "Espuma reactiva SURGENRG",
+        "Puntera anatómica ancha",
+        "Contrafuerte TPU envolvente"
+      ],
+      "pros": [
+        "Permite expandir los metatarsianos sin compresión lateral.",
+        "Espuma SURGENRG ágil en saltos rápidos y cambios de ritmo.",
+        "Sujeción trasera firme que evita deslizamientos internos."
+      ],
+      "cons": [
+        "Estética algo voluminosa en números grandes.",
+        "Menor variedad de tallas en oferta según tienda en Amazon."
+      ],
+      "analysis": "La TYR CXT-2 ha escalado posiciones en competición gracias a dos ajustes clave para la biomecánica del salto doble: ampliar la caja de dedos y rebajar el perfil frente a la primera generación hasta un drop equilibrado de 7 milímetros. Al aterrizar repetidamente sobre las cabezas metatarsianas con una comba de velocidad, el pie necesita expandirse para repartir la carga entre el primer y el quinto dedo. En hormas estrechas, esa compresión lateral genera hormigueo o sobrecarga plantar a partir de la repetición cuarenta; en la TYR CXT-2, el antepié apoya amplio, estable y relajado. Su mediasuela con espuma SURGENRG aporta un retorno vivo y controlado, más reactivo que la Metcon 9 y con un contrafuerte trasero de TPU envolvente que estabiliza muy bien las transiciones hacia thrusters o levantamientos olímpicos exigentes. Además, el protector frontal reforzado en la puntera y el collarín acolchado mantienen el talón bloqueado en su sitio sin restar libertad al tobillo durante la flexión plantar continua de cada tanda cronometrada de alta intensidad en entrenamiento.",
+      "queryES": "TYR CXT-2 zapatillas entrenamiento",
+      "queryUS": "TYR CXT-2 trainer shoes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-metatarso-en-double-unders",
+      "heading": "Por qué el antepié decide tus double unders",
+      "level": 2,
+      "paragraphs": [
+        "En double unders rápidos, el talón apenas apoya y toda la fuerza pasa por el metatarso. Una puntera de running blanda se hunde y frena la cuerda para saltar.",
+        "Una suela demasiado rígida tampoco ayuda en series largas: el equilibrio ideal combina talón firme para barras con antepié reactivo."
+      ],
+      "bullets": [
+        "Evita espumas blandas de maratón en comba rápida.",
+        "Prioriza punteras bajas para no enganchar el cable."
+      ]
+    },
+    {
+      "id": "drop-flexibilidad-y-horma-anatomica",
+      "heading": "Drop, flexión metatarsal y ancho de puntera",
+      "level": 2,
+      "paragraphs": [
+        "Un drop de 4 mm en Metcon 9 o NOBULL acerca el pie al suelo, mientras 7 mm en Nano X4 o TYR CXT-2 descargan el Aquiles.",
+        "Revisa también que la suela flexione justo bajo los nudillos sin ceder en el arco plantar."
+      ],
+      "callout": {
+        "label": "Prueba rápida",
+        "text": "Flexiona la zapatilla entre talón y puntera: debe doblar en el metatarso y mantenerse firme bajo el puente."
+      }
+    },
+    {
+      "id": "como-afecta-el-calzado-al-largo-de-la-cuerda",
+      "heading": "Ajuste de tu comba según la suela",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar de 4 mm a una mediasuela más alta modifica la altura de giro en cables de 1,5 o 1,8 mm.",
+        "Antes de iniciar un WOD cronometrado, haz veinte saltos de prueba y ajusta el prisionero de tu soga."
+      ],
+      "bullets": [
+        "Fija los cordones con doble nudo o Lace Lock.",
+        "Mide la caída del cable antes de cortarlo."
+      ]
+    },
+    {
+      "id": "superficies-y-fatiga-plantar",
+      "heading": "Superficie de salto y fatiga en el metatarso",
+      "level": 2,
+      "paragraphs": [
+        "Hasta las mejores zapatillas crossfit para double unders sufren sobre hormigón desnudo. Las losetas de caucho amortiguan la vibración seca.",
+        "En garaje o terraza, salta sobre alfombrilla de 6 mm y alterna drops de 4 y 7 mm cada semana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: 4 criterios para acertar con tus zapatillas en Amazon",
+    "paragraphs": [
+      "Antes de elegir modelo en Amazon España o Amazon USA, analiza qué peso real tienen la comba y el trabajo metabólico frente a la halterofilia pesada dentro de tu programación semanal. Si tu prioridad es encadenar tandas largas de cincuenta a cien double unders sin sobrecargar los gemelos y combinar saltos al cajón o carreras cortas de doscientos metros, Reebok Nano X4 y TYR CXT-2 ofrecen el mejor retorno elástico en el antepié sin comprometer la estabilidad trasera. En cambio, si buscas máxima rigidez bajo sentadillas pesadas por encima del noventa por ciento y trepas la cuerda gruesa cada semana, Nike Metcon 9 sigue siendo la plataforma más sólida.",
+      "El segundo filtro decisivo es la anchura de tu antepié, la altura de tu empeine y el tipo de suelo donde entrenas habitualmente durante la semana. Quienes tienen dedos anchos agradecen la puntera espaciosa de la TYR CXT-2 para evitar hormigueo plantar en bloques largos de comba, mientras que los saltadores técnicos sobre loseta gruesa de caucho disfrutan del tacto plano y la durabilidad extrema del empeine SuperFabric en la NOBULL Outwork. Consulta siempre la tabla de tallas en centímetros de cada fabricante, deja medio dedo libre delante de los dedos tras atar los cordones y confirma la política de devolución gratuita antes de estrenarlas en tu próximo WOD exigente y competitivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor un drop de 4 mm o de 7 mm para hacer double unders?",
+      "answer": "Depende de la fuerza de tus gemelos y del volumen total de saltos. Un drop de 4 mm como en Nike Metcon 9 o NOBULL Outwork proporciona contacto más directo con la loseta y gran precisión técnica, aunque fatiga antes el sóleo y el tendón de Aquiles. Un drop de 7 mm como en Reebok Nano X4 o TYR CXT-2 reparte mejor la tensión en series largas."
+    },
+    {
+      "question": "¿Por qué no conviene saltar la cuerda en CrossFit con zapatillas de running?",
+      "answer": "Las zapatillas de running actuales incorporan espumas gruesas y demasiado blandas bajo el antepié que absorben mucha energía vertical en cada rebote, restan estabilidad lateral al mover una barra cargada y elevan la puntera respecto al suelo. Esa combinación vuelve irregular la altura del bote, sobrecarga los músculos estabilizadores del tobillo y multiplica los enganches del cable contra la suela."
+    },
+    {
+      "question": "¿Qué zapatilla elegir si tengo el pie ancho y sufro molestia metatarsal?",
+      "answer": "Dentro de esta comparativa, la TYR CXT-2 es la alternativa más cómoda para pies anchos gracias a su puntera anatómica espaciosa y su espuma reactiva SURGENRG. Al permitir que los dedos se separen con total libertad en cada aterrizaje sobre el metatarso, la presión se distribuye mejor por toda la almohadilla plantar y disminuye el adormecimiento en tandas largas de comba."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-temporizadores-intervalos-boxeo-hiit",
+    "mejores-plantillas-proteccion-articular-saltar",
+    "gymboss-classic-interval-timer",
+    "cuantas-calorias-se-queman-saltando-la-cuerda",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

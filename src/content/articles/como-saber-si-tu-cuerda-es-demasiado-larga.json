@@ -1,0 +1,242 @@
+{
+  "id": 250,
+  "slug": "como-saber-si-tu-cuerda-es-demasiado-larga",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Señales Claras de que tu Cuerda Es Demasiado Larga o Demasiado Corta",
+  "metaDescription": "Guía técnica en español sobre senales cuerda para saltar demasiado larga o corta: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "senales cuerda para saltar demasiado larga o corta",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver senales cuerda para saltar demasiado larga o corta con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Diagnóstico de longitud (Cardio, Boxeo y Velocidad)",
+    "cableDiameter": "2,0 mm – 6,0 mm (acero recubierto, PVC o cuentas)",
+    "handleMaterial": "Ajuste por nudo interno, snap-lock o tornillo prisionero",
+    "surfaceNote": "Evalúa siempre con tu calzado habitual y 25–30 cm de contacto frontal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1210,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las señales de que una cuerda para saltar es demasiado larga o corta se detectan al observar el punto de impacto en el suelo y la posición de tus brazos. Si la comba es larga, golpea el piso más de 35 cm delante de los pies, rebota hacia las espinillas y obliga a abrir los codos. Si es corta, roza la cabeza o engancha las punteras.",
+  "comparisonTable": {
+    "caption": "Diagnóstico visual y biomecánico según la longitud del cable",
+    "headers": [
+      "Estado",
+      "Impacto en suelo",
+      "Postura brazos",
+      "Fallo típico",
+      "Ajuste"
+    ],
+    "rows": [
+      [
+        "Muy larga (+8 cm)",
+        "Golpe a 45–60 cm",
+        "Codos abiertos",
+        "Rebote en pies",
+        "-4 cm/lado"
+      ],
+      [
+        "Algo larga (+3 cm)",
+        "Arrastre frontal",
+        "Hombros abiertos",
+        "Frena cadencia",
+        "-1,5 cm/lado"
+      ],
+      [
+        "Óptima (0 cm)",
+        "Roce a 20–30 cm",
+        "Codos pegados",
+        "Giro fluido",
+        "3 cm reserva"
+      ],
+      [
+        "Algo corta (-3 cm)",
+        "Sin roce / 10 cm",
+        "Manos altas",
+        "Doblar rodillas",
+        "+1,5 cm/lado"
+      ],
+      [
+        "Muy corta (-6 cm)",
+        "Roza coronilla",
+        "Tensión arriba",
+        "Enganche dedos",
+        "Cable nuevo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Core Beaded",
+      "badge": "Ajuste reversible sin cortar acero",
+      "bestFor": "Validar la medida exacta mediante cuentas simétricas antes de cortar cables definitivos",
+      "category": "Cuerda segmentada de entrenamiento técnico",
+      "cableMaterial": "Cuentas de polímero de 1\" sobre cordón de nailon",
+      "bearingType": "Giro directo con arandela interna sin rodamientos",
+      "priceRange": "20 € – 29 €",
+      "keySpecs": [
+        "Longitud base de 3,05 m regulable cuenta a cuenta",
+        "Cuentas de polímero irrompible de 2,54 cm",
+        "Mangos cortos de 12,7 cm para muñecas cercanas al cuerpo"
+      ],
+      "pros": [
+        "Permite acortar y alargar en pasos exactos de 2,5 cm",
+        "Feedback sonoro inmediato para detectar si arrastra en exceso"
+      ],
+      "cons": [
+        "Menor velocidad máxima que un cable fino de 2 mm",
+        "Exige retirar el mismo número de cuentas por lado"
+      ],
+      "analysis": "Cuando dudas entre recortar centímetros o mantener margen, ajustar a ciegas un cable de acero te expone a dejarlo inservible si te pasas de corte. La Elite SRS Core Beaded ofrece una referencia didáctica muy precisa para detectar al instante si tu cuerda para saltar peca de larga o corta. Cada cuenta de polímero mide exactamente 2,54 cm, lo que te permite acortar o recuperar longitud de forma simétrica deshaciendo un nudo interno dentro de sus mangos de 12,7 cm. Además, el chasquido nítido de las cuentas al tocar el piso delata enseguida un arco demasiado largo que arrastra en exceso o uno corto que pasa por encima de la superficie. Es una aliada excelente para estabilizar tu técnica antes de trasladar esa medida exacta a tu soga de velocidad habitual.",
+      "queryES": "Elite SRS Core Beaded comba cuentas",
+      "queryUS": "Elite SRS Core Beaded jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "senales-cuerda-demasiado-larga",
+      "heading": "Cinco señales inequívocas de que tu cuerda es demasiado larga",
+      "level": 2,
+      "paragraphs": [
+        "Una soga larga traza un arco ovalado que pierde energía en cada giro. El cable cae con fuerza varios decímetros delante de tus zapatillas y rebota hacia arriba justo al aterrizar.",
+        "Para compensar ese sobrante, separas los codos del tronco y atrasas las manos sin notarlo. Aunque encadenes saltos simples lentos, el entrenamiento comba cardio se vuelve torpe al subir el ritmo."
+      ],
+      "bullets": [
+        "Golpea el suelo más de 35 cm delante de las punteras y rebota.",
+        "Los codos se abren lejos de las costillas para crear espacio.",
+        "El tramo inferior arrastra sobre la esterilla frenando la inercia.",
+        "El PVC se desgasta en una franja ancha en vez de un punto central."
+      ]
+    },
+    {
+      "id": "senales-cuerda-demasiado-corta",
+      "heading": "Cómo identificar una comba demasiado corta antes de lesionarte",
+      "level": 2,
+      "paragraphs": [
+        "Recortar en exceso deja la cuerda sin margen vertical. La pista más clara surge en el punto alto del giro, cuando el cable roza el pelo o golpea la coronilla al pasar.",
+        "Abajo, una soga corta te obliga a encoger los talones o flexionar las rodillas en cada salto para evitar tropiezos, sobrecargando gemelos, tendón de Aquiles y trapecios."
+      ],
+      "callout": {
+        "label": "Señal postural clave",
+        "text": "Si subes las manos sobre el ombligo o inclinas el torso hacia delante para librar los pies, el cable es demasiado corto."
+      }
+    },
+    {
+      "id": "prueba-practica-paso-a-paso",
+      "heading": "Prueba práctica paso a paso para comprobar la medida en 60 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Para confirmar las senales cuerda para saltar demasiado larga o corta, combina la prueba estática con un vídeo lateral corto. Calza tus zapatillas de sesión y pisa el centro con un pie.",
+        "Lleva los mangos arriba con codos pegados al cuerpo: el tope debe llegar bajo la axila al empezar, o al esternón cuando domines la tecnica saltar la cuerda con muñecas compactas."
+      ],
+      "bullets": [
+        "Graba diez segundos de perfil mirando siempre al frente.",
+        "Verifica que el arco supera tu cabeza entre 10 y 15 cm.",
+        "Comprueba que el cable roza el piso 20–30 cm delante de ti.",
+        "Confirma manos simétricas ligeramente adelantadas a la cadera."
+      ]
+    },
+    {
+      "id": "errores-habituales-que-enganan-diagnostico",
+      "heading": "Errores habituales que simulan una cuerda mal medida",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cortar, descarta fallos de postura que imitan un largo erróneo. Saltar con brazos atrás acorta el arco frente al cuerpo y genera enganches constantes aunque la longitud sea correcta.",
+        "También confunde la asimetría entre manos: si el brazo no dominante sube cinco centímetros más, el plano se inclina y traba siempre el mismo pie. Corregirlo evita cortes innecesarios."
+      ],
+      "callout": {
+        "label": "Cuidado con el corte prematuro",
+        "text": "Nunca cortes un cable nuevo tras cinco minutos de prueba. Recoge la holgura detrás del tope hasta completar tres sesiones limpias."
+      }
+    },
+    {
+      "id": "tabla-progresion-ajuste-fino",
+      "heading": "Tabla práctica de progresión para ajustar sin pasarte de corte",
+      "level": 2,
+      "paragraphs": [
+        "Al ganar coordinación, el radio necesario baja porque las manos giran más cerca de la cadera. Forzar desde el principio una medida corta multiplica los tropiezos en las punteras.",
+        "Usa esta progresión escalonada para adaptar tu soga sin perder margen ni desperdiciar repuestos."
+      ],
+      "table": {
+        "caption": "Progresión técnica para acortar la cuerda según el nivel de control",
+        "headers": [
+          "Fase",
+          "Referencia",
+          "Ajuste",
+          "Reserva",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "Inicio (0–4 sem)",
+            "Base de axila",
+            "Sin recorte",
+            "5 cm",
+            "Arco amplio estable"
+          ],
+          [
+            "Intermedio (1–3 m)",
+            "Pectoral medio",
+            "-1,5 cm/lado",
+            "4 cm",
+            "Codos junto al torso"
+          ],
+          [
+            "Fluido (+3 m)",
+            "Esternón alto",
+            "-1 cm/lado",
+            "3 cm",
+            "Paso rasante limpio"
+          ],
+          [
+            "Dobles / Speed",
+            "Esternón bajo",
+            "±0,5 cm",
+            "2,5–3 cm",
+            "Cadencia en muñecas"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si salto con una cuerda 5 centímetros más larga de lo ideal?",
+      "answer": "Un exceso de cinco centímetros totales hace que el cable choque con demasiada superficie delante de tus pies y rebote hacia arriba justo al aterrizar. Para evitar ese golpe, tenderás a abrir los codos, bajar la velocidad de giro y fatigarte antes en antebrazos y hombros. Además, el rozamiento extra acelera el desgaste de la funda de PVC sobre cemento o goma."
+    },
+    {
+      "question": "¿Cómo saber si necesito acortar la cuerda o corregir mi postura?",
+      "answer": "Observa primero dónde están tus codos y manos durante diez saltos continuos. Si tus brazos permanecen pegados al cuerpo con las muñecas a la altura de la cadera y el cable aun así golpea el suelo muy adelantado o rebota contra las puntas, el problema es longitud sobrante. En cambio, si tus manos se van hacia atrás o una sube más que la otra, corrige la postura antes de recortar."
+    },
+    {
+      "question": "¿Puedo recuperar una cuerda de acero que corté demasiado corta?",
+      "answer": "Una vez cortado el cable de acero por debajo de tu medida mínima, no es posible volver a alargarlo de forma segura ni empalmarlo sin comprometer el giro. La única solución parcial es usar zapatillas con suela más fina para bajar un par de centímetros tu altura efectiva, o sustituir el cable por un repuesto nuevo dejando al menos tres centímetros de reserva tras el prisionero."
+    },
+    {
+      "question": "¿Por qué mi comba parece más corta cuando hago saltos dobles?",
+      "answer": "Durante los saltos dobles la aceleración de muñeca tensa más el cable y eleva ligeramente el plano de giro, mientras que el salto vertical más alto cambia el ángulo de ataque. Si tu cuerda iba muy justa en saltos simples, ese margen desaparece y el cable roza los dedos al descender. Procura comprobar la medida con una serie mixta de simples y dobles antes de fijar el corte definitivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

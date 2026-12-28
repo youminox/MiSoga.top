@@ -1,0 +1,211 @@
+{
+  "id": 192,
+  "slug": "asimetria-mano-dominante-al-girar-comba",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Asimetría de Manos al Girar la Comba: Cómo Nivelar el Arco",
+  "metaDescription": "Guía técnica en español sobre corregir asimetria manos al girar cuerda: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "corregir asimetria manos al girar cuerda",
+  "secondaryKeywords": [
+    "cuerdas velocidad crossfit",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver corregir asimetria manos al girar cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cross Training y simetría bilateral de muñeca",
+    "cableDiameter": "2,5 mm – 4,0 mm (cable con feedback táctil)",
+    "handleMaterial": "Aluminio moleteado con doble rodamiento simétrico",
+    "surfaceNote": "Caucho de box o esterilla lisa para oír el centro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1181,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para corregir asimetria manos al girar cuerda, grábate de frente a la altura de la cadera e identifica qué muñeca sube o se abre más. Iguala la posición de ambos pulgares sobre el mango, pega los codos a las costillas y practica cinco minutos de giros unilaterales con la mano no dominante usando un cable de 4 mm antes de volver a tu soga rápida.",
+  "comparisonTable": {
+    "caption": "Diagnóstico técnico de la asimetría manual al girar la comba",
+    "headers": [
+      "Desajuste habitual",
+      "Qué ocurre en el arco",
+      "Efecto en el salto",
+      "Corrección directa"
+    ],
+    "rows": [
+      [
+        "Mano débil elevada",
+        "El vértice sube por un lado",
+        "Enganches en el pie opuesto",
+        "Saltos frente a espejo nivelado"
+      ],
+      [
+        "Codo separado del torso",
+        "Mayor palanca acorta un lado",
+        "El cable golpea descentrado",
+        "Toalla bajo la axila en simples"
+      ],
+      [
+        "Cadencia desigual",
+        "La mano hábil tuerce el cable",
+        "Ondulación y latigazos en dobles",
+        "Giros unilaterales a 70 RPM"
+      ],
+      [
+        "Agarre asimétrico",
+        "Longitud útil distinta por mano",
+        "Sobrecarga en un antebrazo",
+        "Pulgares en la misma marca"
+      ],
+      [
+        "Cable ultrafino precoz",
+        "La muñeca débil pierde peso guía",
+        "Desincronía al acelerar",
+        "Bloques previos con cable 4 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Simetría y Feedback",
+      "bestFor": "Nivelar ambas muñecas con cable de 4 mm y rodamientos gemelos",
+      "category": "Comba modular de Cross Training",
+      "cableMaterial": "Acero recubierto de PVC (4 mm base; 2,5 mm opcional)",
+      "bearingType": "Doble rodamiento de bolas de grado automotriz",
+      "priceRange": "55 € – 99 € / $60 – $110 USD",
+      "keySpecs": [
+        "Aluminio aeroespacial",
+        "Cable base 4 mm",
+        "Moleteado de 1,5 cm",
+        "Llave Allen integrada"
+      ],
+      "pros": [
+        "Cable de 4 mm que delata cualquier desnivel de muñeca",
+        "Moleteado simétrico para alinear ambos pulgares"
+      ],
+      "cons": [
+        "Cable de 2,5 mm opcional se vende aparte",
+        "Evitar impactos contra cemento rugoso"
+      ],
+      "analysis": "Corregir una rotación desigual exige descartar fallos mecánicos y usar una cuerda para saltar que devuelva señal táctil clara en cada giro. La Velites Earth 2.0 monta doble rodamiento sellado de grado automotriz en dos mangos idénticos de aluminio aeroespacial, garantizando exactamente la misma fluidez en ambas manos sin rozamientos ocultos. Su anillo moleteado de 1,5 centímetros sirve como referencia física inmediata para apoyar ambos pulgares a igual distancia del cabezal y evitar longitudes desiguales al agarrar rápido. Además, el cable base de 4 mm aporta el peso justo para que la muñeca no dominante perciba por dónde viaja el arco y ajuste su radio en tiempo real, permitiendo cambiar después al cable rápido de 2,5 mm cuando el movimiento ya esté nivelado y estable durante tus series.",
+      "queryES": "Velites Earth 2.0 comba",
+      "queryUS": "Velites Earth 2.0 jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-mano-dominante-desnivela-el-arco",
+      "heading": "Por qué la mano dominante desnivela el arco de la comba",
+      "level": 2,
+      "paragraphs": [
+        "Para corregir asimetria manos al girar cuerda, el origen suele estar en la coordinación bilateral y no en el cable. La mano hábil traza círculos compactos desde la muñeca, mientras el lado débil compensa abriendo el codo o elevando el hombro.",
+        "Esa desviación inclina la parábola. Al caer de lado, la soga roza el suelo descentrada y recorta el margen bajo el pie contrario."
+      ],
+      "bullets": [
+        "El brazo débil suele separarse buscando estabilidad.",
+        "La mano hábil anticipa los dobles y tuerce el eje.",
+        "La fatiga de tracción agrava el desnivel."
+      ],
+      "callout": {
+        "label": "Prueba acústica",
+        "text": "Salta diez veces sobre caucho limpio: si el roce suena hacia un pie, la mano opuesta gira más alta."
+      }
+    },
+    {
+      "id": "autodiagnostico-visual-y-puntos-de-referencia",
+      "heading": "Cómo detectar tu asimetría exacta en menos de dos minutos",
+      "level": 2,
+      "paragraphs": [
+        "Graba de frente veinte simples y diez dobles a la altura del ombligo. En cámara lenta verás si un mango apunta a 45 grados hacia el suelo mientras el otro queda horizontal.",
+        "Revisa también la comba: un rodamiento sucio con magnesio o un cable doblado crean resistencia desigual que imita mala técnica."
+      ],
+      "bullets": [
+        "Compara el hueco entre cada codo y las costillas.",
+        "Comprueba ambas muñecas respecto a la cresta ilíaca.",
+        "Gira ambos cabezales en vacío para verificar fricción."
+      ]
+    },
+    {
+      "id": "ejercicios-unilaterales-y-sincronizacion",
+      "heading": "Ejercicios prácticos para nivelar ambas muñecas y sincronizar el giro",
+      "level": 2,
+      "paragraphs": [
+        "Para afinar la técnica saltar la cuerda, aísla la muñeca rezagada. Toma ambos mangos con la mano no dominante y haz giros laterales sin saltar, copiando el radio pequeño de tu lado hábil.",
+        "Coloca después una cinta a igual altura en ambos mangos para fijar ambos pulgares sin variar el brazo de palanca.",
+        "Para frenar el codo abierto en entrenamiento comba cardio, sujeta una toalla bajo esa axila durante simples lentos."
+      ],
+      "bullets": [
+        "Haz 3 × 20 giros laterales con la mano débil al calentar.",
+        "Pulgares al frente y codos recogidos atrás.",
+        "Usa cable de 4 mm hasta sentir el bucle centrado."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-corregir-asimetria",
+      "heading": "Errores frecuentes que empeoran el desequilibrio de manos",
+      "level": 2,
+      "paragraphs": [
+        "Inclinar el torso o bajar un hombro para tapar un arco torcido sobrecarga la espalda baja y descoordina el rebote de los tobillos.",
+        "Apretar con fuerza el mango débil tampoco ayuda: bloquea el antebrazo y traslada el giro al hombro en las cuerdas velocidad crossfit."
+      ],
+      "bullets": [
+        "No acortes la cuerda para tapar un brazo abierto.",
+        "Evita cables desnudos de 1,8 mm mientras reconstruyes simetría.",
+        "Mira al frente sin seguir una mano con la vista."
+      ],
+      "callout": {
+        "label": "Ajuste inmediato",
+        "text": "Relaja meñique y anular de la mano atrasada y adelanta medio centímetro ese codo hacia tu vista periférica para igualar alturas sin tensar el trapecio."
+      }
+    },
+    {
+      "id": "progresion-tres-semanas-arco-simetrico",
+      "heading": "Progresión técnica en tres semanas para fijar un arco simétrico",
+      "level": 2,
+      "paragraphs": [
+        "Asentar un giro bilateral limpio requiere seis minutos al comenzar tres sesiones por semana, antes de acumular fatiga metabólica que reactive vicios antiguos.",
+        "Desde la segunda semana añade un estímulo breve previo, como balanceos ligeros, para verificar que la muñeca débil mantiene su sitio cuando suben las pulsaciones."
+      ],
+      "bullets": [
+        "Semana 1: 4 × 30 simples lentos con cable de 4 mm y agarre marcado.",
+        "Semana 2: 5 × (12 simples + 4 dobles) con toalla bajo el brazo abierto.",
+        "Semana 3: 4 × 25 dobles con cable de 2,5 mm grabando la serie final."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo lleva corregir la asimetría de manos al girar la cuerda?",
+      "answer": "La mayoría de atletas nota una mejora clara en diez a catorce días dedicando seis minutos de calentamiento tres veces por semana. El ajuste avanza rápido porque tu lado dominante ya domina el patrón correcto y solo debes transferir ese radio de muñeca y cadencia constante a la mano contraria mediante repeticiones lentas, grabaciones frontales y referencias táctiles iguales en ambos mangos."
+    },
+    {
+      "question": "¿Es normal que la mano no dominante se fatigue antes en los double unders?",
+      "answer": "Sí, ocurre con mucha frecuencia al encadenar series largas de saltos dobles intensos. Al tener menor control fino en alta velocidad, la muñeca débil compensa apretando el mango o tirando desde el antebrazo y el deltoides anterior. Cuando relajas meñique y anular, pegas el codo al costado y trabajas giros unilaterales previos, la carga muscular entre ambos brazos se equilibra."
+    },
+    {
+      "question": "¿Conviene usar una comba más pesada para nivelar el arco?",
+      "answer": "Emplear temporalmente un cable de 4 a 5 milímetros o una soga de cuentas ligeras acelera mucho la corrección del arco. Frente a los cables ultrafinos de competición, ese peso adicional genera mayor fuerza centrífuga, aporta retorno táctil a la mano rezagada y obliga a ambas muñecas a trazar exactamente la misma trayectoria antes de volver a la máxima velocidad."
+    },
+    {
+      "question": "¿Puede un rodamiento defectuoso provocar la misma sensación que una mala técnica?",
+      "answer": "Sí, un rodamiento sucio por polvo de magnesio, humedad o golpes secos sobre cemento frena un extremo del cable y te obliga a tirar más fuerte con ese brazo para sostener el ritmo. Antes de cambiar tu postura al saltar, limpia los dos cabezales y comprueba si giran exactamente los mismos segundos tras darles un impulso idéntico con los dedos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

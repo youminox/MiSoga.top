@@ -1,0 +1,243 @@
+{
+  "id": 247,
+  "slug": "xiaomi-mijia-vs-yunmai-smart-rope",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cuerdas-inteligentes-sin-cable",
+  "title": "Xiaomi Mijia vs Yunmai Smart Jump Rope: Comparativa Ecosistema",
+  "metaDescription": "Comparativa cara a cara Xiaomi Mijia Smart Jump Rope y Yunmai Smart Rope SE: diferencias técnicas en cable, rodamientos, durabilidad y cuál comprar en.",
+  "primaryKeyword": "xiaomi mijia vs yunmai smart jump rope",
+  "secondaryKeywords": [
+    "xiaomi mijia smart jump rope",
+    "yunmai smart rope se",
+    "amazon espana",
+    "cuerda para saltar comba"
+  ],
+  "searchIntentSummary": "vs-comparison comercial enfocado en xiaomi mijia vs yunmai smart jump rope con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Xiaomi Mijia Smart Jump Rope",
+    "Yunmai Smart Rope SE"
+  ],
+  "ropeSpecBadge": {
+    "discipline": "Cardio conectado en casa, HIIT e integración con app móvil",
+    "cableDiameter": "3,5 mm – 4,0 mm (cable de acero recubierto 3 m; Xiaomi suma bolas de aire)",
+    "handleMaterial": "Policarbonato mate (162 × 25 mm) vs policarbonato liso (161,7 × 25,6 mm)",
+    "surfaceNote": "Xiaomi rinde sin cable en pisos pequeños; ambas requieren esterilla sobre asfalto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1734,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el duelo xiaomi mijia vs yunmai smart jump rope, la Xiaomi Mijia Smart Jump Rope gana por versatilidad doméstica: suma triple sensor Hall, memoria interna para 90 sesiones, Bluetooth 5.0 con Mi Fitness y kit híbrido con bolas de aire para saltar sin cable. La Yunmai Smart Rope SE destaca por su doble rodamiento fluido, mayor autonomía por carga USB-C y precio ligeramente inferior si entrenas solo con cable tradicional.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Xiaomi Mijia Smart Jump Rope vs Yunmai Smart Rope SE",
+    "headers": [
+      "Parámetro técnico",
+      "Xiaomi Mijia Smart Jump Rope",
+      "Yunmai Smart Rope SE"
+    ],
+    "rows": [
+      [
+        "Sensores de conteo",
+        "Triple sensor Hall 360° + algoritmo",
+        "Doble sensor Hall 360°"
+      ],
+      [
+        "Cable y kit incluido",
+        "Cable 3,0 m en V + 2 bolas de aire",
+        "Cable acero PU/PVC 3,0 m (sin bolas)"
+      ],
+      [
+        "Rodamientos y mango",
+        "360° / Policarbonato mate 162 × 25 mm",
+        "Doble rodamiento 360° / 161,7 × 25,6 mm"
+      ],
+      [
+        "Pantalla integrada",
+        "Matriz LED oculta sin bordes",
+        "Pantalla LED HD incrustada"
+      ],
+      [
+        "Batería y puerto",
+        "Litio 200 mAh USB-C (~20 días)",
+        "Litio USB-C (hasta 150 días espera)"
+      ],
+      [
+        "App y memoria offline",
+        "Mi Fitness (BT 5.0) + 90 registros",
+        "App Yunmai (BT 4.0) sin gran buffer"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Mijia Smart Jump Rope",
+      "badge": "Más Versátil y Precisa",
+      "bestFor": "Quienes entrenan en apartamentos, alternan modo sin cable y buscan ecosistema Mi Fitness con 90 registros offline",
+      "category": "Comba inteligente híbrida 2 en 1",
+      "cableMaterial": "Cable deportivo de 3 m ajustable en V + bolas de aire lastradas",
+      "bearingType": "Rodamientos 360° con triple conjunto Hall",
+      "priceRange": "28 € – 42 € / $29 – $45 USD",
+      "keySpecs": [
+        "Triple sensor Hall",
+        "Matriz LED oculta",
+        "Batería USB-C 200 mAh",
+        "90 sesiones offline"
+      ],
+      "pros": [
+        "Triple sensor Hall de 360° que filtra amagos y giros incompletos",
+        "Incluye cable de 3 m y bolas de aire para entrenar en techos bajos",
+        "Guarda 90 sesiones en memoria interna para sincronizar luego"
+      ],
+      "cons": [
+        "Empuñadura fina de 25 mm sin recubrimiento de silicona",
+        "La versión china exige cambiar la región de Mi Fitness"
+      ],
+      "analysis": "La Xiaomi Mijia Smart Jump Rope parte con ventaja cuando buscas una cuerda para saltar polivalente para apartamento y exterior. Su mango derecho en policarbonato mate de 162 × 25 mm aloja rodamientos de 360 grados flanqueados por tres conjuntos de sensores magnéticos Hall y un algoritmo de filtrado que verifica el arco completo antes de sumar cada repetición. En la práctica, reduce errores cuando tropiezas o frenas en seco durante series HIIT exigentes. Al encenderla, su pantalla de matriz de puntos LED oculta sin marcos visibles muestra saltos, tiempo y calorías con nitidez tanto en sala oscura como a pleno sol. Frente a su rival directa, ofrece dos argumentos decisivos: un kit híbrido con cable deportivo de 3 metros regulable en V más dos bolas de aire equilibradas para saltar sin cable en salones estrechos, y una memoria interna capaz de almacenar 90 sesiones sin depender del teléfono. Su batería de 200 mAh recargable por USB-C ronda los veinte días de uso diario y enlaza por Bluetooth 5.0 con la app Mi Fitness o Xiaomi Home para centralizar tu historial deportivo. Como contrapartida, el acabado mate de 25 mm carece de goma antideslizante y conviene verificar que el anuncio corresponda a la edición Global.",
+      "queryES": "Xiaomi Mijia Smart Jump Rope",
+      "queryUS": "Xiaomi Mijia Smart Jump Rope"
+    },
+    {
+      "name": "Yunmai Smart Rope SE",
+      "badge": "Mejor Autonomía con Cable",
+      "bestFor": "Deportistas que saltan siempre con cable tradicional, priorizan máxima duración de batería USB-C y menor precio",
+      "category": "Comba inteligente USB-C",
+      "cableMaterial": "Cable de acero recubierto de PU/PVC (3,0 m ajustable)",
+      "bearingType": "Doble rodamiento 360° con doble sensor Hall",
+      "priceRange": "25 € – 35 € / $27 – $39 USD",
+      "keySpecs": [
+        "Doble sensor Hall 360°",
+        "Pantalla LED HD",
+        "Carga USB-C larga vida",
+        "App Yunmai (BT 4.0)"
+      ],
+      "pros": [
+        "Doble rodamiento metálico de 360° muy fluido con cable largo",
+        "Autonomía sobresaliente por carga USB-C (meses en uso moderado)",
+        "Cable de acero recubierto en PU resistente con topes rápidos"
+      ],
+      "cons": [
+        "No incluye bolas cortas sin cable en el paquete estándar",
+        "Aplicación Yunmai con traducción al español más básica"
+      ],
+      "analysis": "La Yunmai Smart Rope SE compite dentro del mismo ecosistema de diseño minimalista apostando por la sencillez mecánica y una autonomía difícil de igualar. Sus mangos de 161,7 × 25,6 mm y unos 140 gramos totales integran un sistema de doble rodamiento de acero de 360 grados asistido por dos sensores magnéticos Hall sin contacto. Aunque utiliza un sensor menos que la propuesta de Xiaomi, mantiene un conteo fiable en cadencias medias de cardio, paso alterno y boxer step siempre que mantengas un giro regular con cable largo. Su punto fuerte frente a la Xiaomi Mijia está en la gestión energética de la batería recargable por USB-C: una carga completa de unas dos horas cubre varias semanas de rutinas continuas y hasta 150 días en espera, ahorrándote recargas frecuentes entre entrenamientos diarios. Monta una pantalla LED HD discreta incrustada en el cuerpo del mango y un cable de acero con recubrimiento de poliuretano de 3 metros regulable sin alicates mediante trabas internas para compartir la soga fácilmente en casa. A cambio, prescinde de bolas inalámbricas de serie, su Bluetooth 4.0 ofrece un historial menos integrado si ya usas relojes Xiaomi y su policarbonato liso pide sobregrip deportivo si sudas con facilidad.",
+      "queryES": "Yunmai Smart Rope SE",
+      "queryUS": "Yunmai Smart Rope SE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-cable-y-kit-hibrido-xiaomi-vs-yunmai",
+      "heading": "Cable de acero vs kit híbrido con bolas de aire",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia más tangible al abrir ambas cajas está en el tipo de soga. La Yunmai Smart Rope SE incluye solo un cable de acero recubierto en PU/PVC de 3 metros, estable frente al aire al saltar fuera.",
+        "La Xiaomi Mijia Smart Jump Rope añade dos bolas de aire cortas al cable regulable en V, permitiendo entrenar bajo techos bajos sin golpear el suelo."
+      ],
+      "bullets": [
+        "Xiaomi Mijia: formato híbrido 2 en 1 con cable y bolas.",
+        "Yunmai SE: cable de acero PU resistente al roce."
+      ],
+      "callout": {
+        "label": "Impacto en exteriores",
+        "text": "Sobre cemento o asfalto, usa siempre esterilla de 6 mm para proteger el recubrimiento del cable."
+      }
+    },
+    {
+      "id": "rodamientos-360-y-sensores-hall-comparativa",
+      "heading": "Rodamientos de 360 grados y precisión de sensores Hall",
+      "level": 2,
+      "paragraphs": [
+        "Xiaomi monta rodamientos de 360° con triple sensor Hall y filtrado algorítmico; Yunmai SE combina doble rodamiento metálico con doble sensor Hall.",
+        "Entre 105 y 145 rpm ambas cuentan con exactitud; al frenar en seco, el tercer sensor de Xiaomi filtra mejor medios giros falsos."
+      ],
+      "bullets": [
+        "Xiaomi Mijia: triple lectura Hall más inmune a amagos.",
+        "Yunmai SE: doble rodamiento fluido en tandas con cable."
+      ]
+    },
+    {
+      "id": "agarre-ergonomia-y-pantalla-led-en-mano",
+      "heading": "Agarre, dimensiones del mango y visibilidad LED",
+      "level": 2,
+      "paragraphs": [
+        "Sus proporciones son casi idénticas: 162 × 25 mm en Xiaomi Mijia frente a 161,7 × 25,6 mm en Yunmai SE. En manos grandes conviene añadir cinta grip.",
+        "La matriz LED oculta de Xiaomi ofrece mejor contraste bajo sol directo; el panel LED HD de Yunmai rinde bien en interiores."
+      ],
+      "bullets": [
+        "Diámetro fino (~25 mm) pensado para agarre ligero.",
+        "Sin funda de silicona de serie en ambos modelos."
+      ],
+      "callout": {
+        "label": "Truco de agarre",
+        "text": "Un sobregrip de tenis de 0,6 mm mejora el control en sesiones de más de 20 minutos."
+      }
+    },
+    {
+      "id": "durabilidad-bateria-usbc-y-ecosistema-app",
+      "heading": "Durabilidad, batería USB-C y ecosistema Mi Fitness vs Yunmai",
+      "level": 2,
+      "paragraphs": [
+        "Ambas prescinden de pilas gracias a la carga USB-C, aunque Yunmai SE exprime más semanas por ciclo. Al no usar levas mecánicas, evitan desgaste interno.",
+        "En software, Xiaomi destaca si usas Mi Fitness y guardas 90 sesiones offline; la app Yunmai resulta más básica."
+      ],
+      "bullets": [
+        "Xiaomi Mijia: BT 5.0, Mi Fitness y 90 sesiones offline.",
+        "Yunmai SE: BT 4.0 con autonomía líder entre cargas."
+      ]
+    },
+    {
+      "id": "cual-comprar-segun-tu-entrenamiento",
+      "heading": "Perfil de compra: cuál elegir según tu rutina",
+      "level": 2,
+      "paragraphs": [
+        "Elige Xiaomi Mijia Smart Jump Rope si alternas salón pequeño y parque, valoras el triple sensor Hall y ya usas Mi Fitness.",
+        "Opta por Yunmai Smart Rope SE si entrenas siempre con cable largo, buscas menor precio y quieres recargar solo cada varios meses."
+      ],
+      "bullets": [
+        "Apartamento y ecosistema Xiaomi: Xiaomi Mijia.",
+        "Cable tradicional y máxima batería: Yunmai SE."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra en Amazon: qué comprobar antes de decidir entre Xiaomi Mijia y Yunmai SE",
+    "paragraphs": [
+      "Antes de añadir cualquiera de estas dos cuerdas para saltar al carrito en Amazon España o Amazon Estados Unidos, revisa dos detalles clave de edición que evitan devoluciones. En la Xiaomi Mijia Smart Jump Rope comprueba si el vendedor especifica versión Global o versión china: aunque el hardware es idéntico, la variante importada exige seleccionar China continental dentro de Mi Fitness o Xiaomi Home para emparejar por Bluetooth, algo incómodo si sincronizas otro reloj en servidor europeo.",
+      "En la Yunmai Smart Rope SE, verifica en las imágenes del producto que monte puerto de carga USB-C y no el conector micro-USB presente en lotes antiguos de la serie YMSR-P701. Confirma también tu espacio real disponible: al no traer bolas cortas sin cable en el kit básico, necesitarás al menos 2,40 metros de altura libre y dos metros despejados alrededor para girar el cable de acero sin golpear muebles o lámparas.",
+      "Por último, ten en cuenta tu nivel técnico y el suelo habitual. Ambas son sobresalientes para cardio continuo, HIIT y control de calorías entre 100 y 150 rpm; si en cambio buscas competir en double unders por encima de 180 rpm, una speed rope de aluminio con cable desnudo seguirá siendo más rápida. Y si saltas en terraza o cemento, protege siempre el cable con una esterilla fina de goma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál cuenta con mayor precisión los saltos: Xiaomi Mijia Smart Jump Rope o Yunmai Smart Rope SE?",
+      "answer": "La Xiaomi Mijia Smart Jump Rope tiene ligera ventaja en precisión porque combina tres sensores magnéticos Hall alrededor del eje con un algoritmo de filtrado que verifica la vuelta completa y descarta amagos involuntarios. La Yunmai Smart Rope SE emplea un doble sensor Hall muy fiable en tandas constantes con cable largo, aunque puede mostrarse algo menos tolerante ante frenazos bruscos o cambios de ritmo."
+    },
+    {
+      "question": "¿Se puede entrenar sin cable en casa con la Yunmai Smart Rope SE?",
+      "answer": "No de serie. El paquete estándar de la Yunmai Smart Rope SE incluye únicamente el cable largo de acero recubierto de 3 metros regulable, pensado para entrenar en sala amplia o exterior. Si necesitas saltar sin cable en un dormitorio estrecho o con techos bajos para evitar ruidos e impactos, la Xiaomi Mijia Smart Jump Rope es mejor compra porque trae dos bolas de aire en la caja."
+    },
+    {
+      "question": "¿Cuánto dura la batería USB-C de la Xiaomi Mijia frente a la Yunmai SE?",
+      "answer": "La Yunmai Smart Rope SE ofrece mayor autonomía entre cargas gracias a una gestión energética muy conservadora, cubriendo varias semanas de sesiones diarias y hasta 150 días en espera tras una carga completa de unas dos horas. La Xiaomi Mijia Smart Jump Rope monta una batería de 200 mAh con carga USB-C pensada para unos 20 días de entrenamiento habitual antes de volver a enchufarla."
+    },
+    {
+      "question": "¿Puedo usar ambas combas conectadas sin tener el móvil al lado mientras salto?",
+      "answer": "Sí, las dos incorporan pantalla LED en el mango principal para ver repeticiones, tiempo y modo activo sin mirar el teléfono. Sin embargo, la Xiaomi Mijia Smart Jump Rope destaca en autonomía offline porque almacena hasta 90 sesiones completas en su memoria interna antes de sincronizarlas por Bluetooth con Mi Fitness, mientras que en la Yunmai SE conviene enlazar la app con mayor frecuencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-inteligentes-app",
+    "mejores-cuerdas-para-saltar-sin-cable-casa",
+    "renpho-smart-jump-rope-r-q008",
+    "renpho-smart-jump-rope-2",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

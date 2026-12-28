@@ -1,0 +1,193 @@
+{
+  "id": 234,
+  "slug": "longitud-ideal-para-personas-bajas-o-altas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Guía de Ajuste Extremo: Cuerdas para Personas de 1,50 m y de +1,95 m",
+  "metaDescription": "Guía técnica en español sobre tabla tallas cuerda saltar por altura: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "tabla tallas cuerda saltar por altura",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver tabla tallas cuerda saltar por altura con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Ajuste extremo en estaturas bajas y altas (Cardio, Boxeo y Speed)",
+    "cableDiameter": "2,5 mm – 5,0 mm (cables estándar y XL de 335 cm)",
+    "handleMaterial": "Polímero largo (20 cm) o aluminio compacto (13 cm)",
+    "surfaceNote": "Calibrar con calzado habitual sobre superficie lisa o tapete fino"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1212,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En toda tabla tallas cuerda saltar por altura, las estaturas extremas exigen ajustar tanto el cable como el mango. Para 1,50 m conviene cortar la soga entre 230 y 240 cm y usar mangos compactos de 12 a 14 cm. Para más de 1,95 m hacen falta cables XL de 315 a 335 cm junto a mangos de 18 a 20 cm que amplíen la holgura superior.",
+  "comparisonTable": {
+    "caption": "Tabla de tallas de cuerda para saltar por estatura, nivel y largo de mango",
+    "headers": [
+      "Estatura",
+      "Cable iniciación",
+      "Cable avanzado",
+      "Largo de mango",
+      "Configuración sugerida"
+    ],
+    "rows": [
+      [
+        "1,45 – 1,54 m",
+        "235 – 245 cm",
+        "225 – 235 cm",
+        "12 – 14 cm",
+        "PVC 4,5–5 mm o acero 2,5 mm"
+      ],
+      [
+        "1,55 – 1,68 m",
+        "250 – 260 cm",
+        "240 – 250 cm",
+        "13,5 – 15 cm",
+        "Acero 2,5 mm o PVC 5 mm"
+      ],
+      [
+        "1,69 – 1,82 m",
+        "265 – 280 cm",
+        "255 – 270 cm",
+        "14 – 16 cm",
+        "Cable estándar 300 cm"
+      ],
+      [
+        "1,83 – 1,94 m",
+        "285 – 300 cm",
+        "275 – 290 cm",
+        "16 – 18 cm",
+        "Cable largo 305–315 cm"
+      ],
+      [
+        "1,95 – 2,10 m",
+        "310 – 335 cm",
+        "300 – 320 cm",
+        "18 – 20 cm",
+        "Cable XL + mango largo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Boxer 5mm",
+      "badge": "Ajuste rápido de 3,05 m sin corte",
+      "bestFor": "Atletas bajos y altos que prueban su medida real con cierre snap-lock antes de recortar",
+      "category": "Comba de PVC sólido y ajuste progresivo",
+      "cableMaterial": "PVC macizo de 5,0 mm con núcleo anti-estiramiento",
+      "bearingType": "Eje de giro directo de baja fricción",
+      "priceRange": "18 € – 26 € / $18 – $24 USD",
+      "keySpecs": [
+        "Cordón de 305 cm (10 pies) con sistema snap-lock interno",
+        "Mangos largos de 20 cm en polímero de alta resistencia",
+        "Compatible con repuestos XL para superar los 1,98 m"
+      ],
+      "pros": [
+        "Se acorta a 230 cm en segundos sin arruinar el cordón",
+        "Sus mangos de 20 cm añaden alcance real a personas de +1,95 m"
+      ],
+      "cons": [
+        "Más lenta que el acero de 2,0 mm en saltos dobles",
+        "El PVC se vuelve rígido en exteriores muy fríos"
+      ],
+      "analysis": "Para resolver con precisión los dos extremos de una tabla tallas cuerda saltar por altura, la Elite SRS Boxer 5mm ofrece una versatilidad difícil de igualar frente a las speed ropes rígidas. Si mides alrededor de 1,50 m, su mecanismo snap-lock permite desplazar el tope interior hasta los 230 o 240 cm y entrenar varias sesiones antes de realizar el corte definitivo con tijera de electricista o cortacables. En el polo opuesto, quienes superan 1,95 m aprovechan al máximo sus 305 cm de fábrica combinados con mangos de 20 cm, cuyo brazo de giro amplía la altura libre sobre la coronilla sin forzar las muñecas. Además, el cordón de PVC macizo de 5 mm aporta un retorno táctil claro que evita latigazos erráticos durante el entrenamiento comba cardio en interior o sobre tapete.",
+      "queryES": "Elite SRS Boxer 5mm comba",
+      "queryUS": "Elite SRS Boxer 5mm jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-cuerdas-estandar-en-extremos",
+      "heading": "Por qué fallan las cuerdas comerciales en estaturas extremas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de marcas fabrica cables de 300 cm pensados para alturas entre 1,68 y 1,85 m. Fuera de ese rango, la relación entre radio de giro, peso del cable y posición de manos se descompensa.",
+        "Con 1,50 m, un cable sin recortar golpea lejos de las punteras y rebota contra las espinillas. Desde 1,98 m, esos 300 cm dejan poco margen superior y obligan a encoger rodillas o abrir codos."
+      ],
+      "bullets": [
+        "En talla baja, cada centímetro sobrante suma peso inútil y frena la muñeca.",
+        "Desde 1,95 m, un cable justo recorta la holgura sobre la coronilla."
+      ]
+    },
+    {
+      "id": "ajuste-preciso-personas-150-m",
+      "heading": "Calibración exacta para personas de 1,50 m o menos",
+      "level": 2,
+      "paragraphs": [
+        "Entre 1,45 y 1,54 m, al pisar el cable con un pie, el tope debe llegar entre 235 y 245 cm en iniciación. Al afianzar la tecnica saltar la cuerda con codos pegados, bajar a 225–235 cm agiliza el giro.",
+        "Conviene elegir mangos compactos de 12 a 14 cm en vez de empuñaduras de 20 cm, que acercan demasiado las manos al torso. Un cable de acero de 2,0 mm tan corto pierde masa y tacto."
+      ],
+      "bullets": [
+        "Usa PVC de 4,5–5 mm o acero de 2,5–3 mm para mantener buena inercia.",
+        "Pisa la comba con un pie y zapatillas puestas antes de marcar el recorte."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "En 1,50 m, cortar 70 cm de golpe te deja sin margen si cambias de suela. Prueba la medida cuatro sesiones fijando el sobrante con tapón."
+      }
+    },
+    {
+      "id": "soluciones-atletas-mas-195-m",
+      "heading": "Soluciones técnicas para atletas de más de 1,95 m",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de 1,95 m exige replantear la compra, pues una cuerda de 280 o 300 cm queda justa incluso con buena postura. Conviene instalar repuestos XL de 315 a 335 cm y mangos de 18 a 20 cm que desplacen el giro hacia fuera.",
+        "Ayuda bajar las manos hacia la cadera, adelantar las muñecas y limitar el salto a 3 o 4 cm. Así, un deportista de 2,02 m encadena series fluidas de entrenamiento comba cardio sin agacharse."
+      ],
+      "bullets": [
+        "Comprueba el largo real del cable sin incluir la longitud del mango.",
+        "Mantén codos cerrados: abrirlos consume hasta 8 cm de altura útil."
+      ]
+    },
+    {
+      "id": "envergadura-corte-y-mantenimiento",
+      "heading": "Envergadura, errores de corte y mantenimiento del cable",
+      "level": 2,
+      "paragraphs": [
+        "Una tabla tallas cuerda saltar por altura sirve de base, aunque la envergadura cambia el ajuste hasta 10 cm. Si tu envergadura supera en 5 cm tu estatura, conserva 3 o 5 cm extra; si tus brazos son cortos, puedes ceñir algo más el arco.",
+        "En repuestos mantenimiento ajuste, nunca cortes cable de acero con alicates romos porque deshilachan los hilos. Emplea un cortacables afilado, protege la punta con capuchón y entrena sobre tapete en cemento u hormigón para evitar roturas centrales."
+      ],
+      "bullets": [
+        "En cables XL revisa cada dos semanas prisioneros, arandelas y desgaste central.",
+        "Sustituye topes gastados si el cable desliza bajo tensión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto debe medir una cuerda para saltar si mido 1,50 m?",
+      "answer": "Para una estatura de 1,50 m, la medida de partida recomendada oscila entre 235 y 245 cm de cable (sin sumar el largo de los mangos) si estás empezando o priorizas saltos básicos relajados. Una vez que domines el giro compacto desde las muñecas con los codos pegados al tronco, puedes afinarla entre 225 y 235 cm para ganar velocidad sin que el cable rebote fuerte contra el pavimento."
+    },
+    {
+      "question": "¿Qué longitud de cable necesito si mido más de 1,95 m o 2 metros?",
+      "answer": "Si superas 1,95 m conviene buscar cables XL de entre 310 y 335 cm de longitud real, acompañados idealmente de mangos largos de 18 a 20 cm. En atletas de 2,00 a 2,08 m, un cable estándar de 300 cm suele quedarse justo sobre la cabeza salvo que cuenten con una técnica muy compacta, empuñaduras largas y salto mínimo de pocos centímetros sobre el suelo."
+    },
+    {
+      "question": "¿Por qué me tropiezo aunque use la medida exacta de la tabla de tallas?",
+      "answer": "La tabla ofrece un punto de partida estadístico, pero el tropiezo suele venir de dos factores: diferencia entre tu envergadura y tu estatura, o apertura progresiva de los brazos conforme aparece la fatiga. Si separas las manos del cuerpo mientras saltas, acortas el bucle vertical varios centímetros y el cable termina enganchándose en tus punteras aunque la talla inicial sobre el papel fuera correcta."
+    },
+    {
+      "question": "¿Puedo adaptar una comba estándar de 3 metros si mido más de 1,95 m?",
+      "answer": "Solo en parte. Si compras una comba de 300 o 305 cm con mangos muy largos de 20 cm, como ciertos modelos de boxeo, ganarás unos centímetros efectivos respecto a una speed rope corta de 13 cm y podrás entrenar si mantienes manos bajas y codos cerrados. Sin embargo, para saltos dobles, cruces o atletas de más de 2,02 m resulta mucho más cómodo instalar un cable de repuesto XL."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

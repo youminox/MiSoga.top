@@ -1,0 +1,231 @@
+{
+  "id": 298,
+  "slug": "hidratacion-electrolitos-sesiones-intensas-comba",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temporizadores-calzado-proteccion",
+  "title": "Hidratación y Reposición de Electrolitos en Sesiones Intensas de Cardio",
+  "metaDescription": "Guía técnica en español sobre hidratacion y electrolitos cardio intenso cuerda: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "hidratacion y electrolitos cardio intenso cuerda",
+  "secondaryKeywords": [
+    "temporizadores calzado proteccion",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver hidratacion y electrolitos cardio intenso cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "HIIT, asaltos de boxeo y cardio metabólico de alta sudoración",
+    "cableDiameter": "2,5 mm – 5,0 mm (velocidad o PVC) en bloques de 15–45 min",
+    "handleMaterial": "Aluminio moleteado o polímero texturizado resistente al sudor",
+    "surfaceNote": "Tapete antideslizante; secar gotas de sudor en suelo liso entre asaltos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1173,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La hidratacion y electrolitos cardio intenso cuerda exige reponer entre 400 y 750 ml de agua por hora junto a 300–600 mg de sodio cuando superas los 30 minutos o sudas en exceso. Bebe 350 ml dos horas antes, realiza microingestas de 100–150 ml cada 10–15 minutos entre asaltos y repón el 150 % del peso perdido tras terminar.",
+  "comparisonTable": {
+    "caption": "Protocolo técnico de hidratación y sodio según duración y calor",
+    "headers": [
+      "Duración y entorno",
+      "Previo",
+      "Durante",
+      "Sodio/hora",
+      "Post-entreno"
+    ],
+    "rows": [
+      [
+        "15–25 min (< 22 °C)",
+        "300 ml",
+        "100 ml al final",
+        "Dieta habitual",
+        "300 ml agua"
+      ],
+      [
+        "30–45 min · HIIT",
+        "400 ml",
+        "125 ml / 12 min",
+        "300–450 mg",
+        "500 ml + sal"
+      ],
+      [
+        "45–60 min (> 26 °C)",
+        "500 ml",
+        "175 ml / 10 min",
+        "500–750 mg",
+        "1,5 L / kg perdido"
+      ],
+      [
+        "Doble sesión o alta sal",
+        "500 ml + Na",
+        "180 ml / 10 min",
+        "700–900 mg",
+        "Isotónica 150 %"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gymboss Classic Interval Timer",
+      "badge": "Control de pausas e ingesta",
+      "bestFor": "Pautar asaltos de comba e hidratación en pausas sin tocar el móvil",
+      "category": "Temporizador con vibración y clip",
+      "cableMaterial": "Carcasa polimérica compacta (55 × 44 × 14 mm)",
+      "bearingType": "Vibración interna y zumbador acústico",
+      "priceRange": "20 € – 32 €",
+      "keySpecs": [
+        "1 o 2 intervalos (2 s – 99 min)",
+        "Hasta 99 repeticiones",
+        "Vibración y pitido",
+        "Clip de cinturón"
+      ],
+      "pros": [
+        "Marca pausas fijas para beber 120 ml sin cortar el ritmo.",
+        "Evita tocar el móvil con manos sudadas.",
+        "Pesa 35 g con una pila AAA."
+      ],
+      "cons": [
+        "Almacena una sola secuencia activa.",
+        "Sin retroiluminación nocturna."
+      ],
+      "analysis": "En sesiones exigentes de entrenamiento comba cardio, la deshidratación suele aparecer porque pierdes la noción del tiempo entre series y olvidas beber hasta que llega la fatiga. El Gymboss Classic Interval Timer resuelve ese problema de raíz mediante su doble intervalo programable y su alerta por vibración en la cintura. Al configurar bloques de tres minutos de salto por un minuto de descanso, cada señal acústica funciona como recordatorio automático para dar tres o cuatro sorbos medidos de solución electrolítica y secar los mangos. Con apenas 35 gramos y clip desmontable, evita que dependas de la pantalla del móvil con los dedos empapados en sudor. Dentro del bloque de temporizadores calzado proteccion, resulta una herramienta práctica para sostener la cadencia, proteger la concentración y ordenar la reposición hídrica asalto tras asalto.",
+      "queryES": "Gymboss Classic Interval Timer temporizador intervalos",
+      "queryUS": "Gymboss Classic Interval Timer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisiologia-sudoracion-saltando-la-cuerda",
+      "heading": "Por qué deshidrata tanto el cardio intenso con cuerda para saltar",
+      "level": 2,
+      "paragraphs": [
+        "Saltar la comba eleva el pulso por encima del 80 % de tu máximo en dos minutos y genera mucho calor con poco flujo de aire en interior. Esa mezcla dispara la sudoración entre 0,8 y 1,8 litros por hora, arrastrando sodio, cloruro y potasio.",
+        "Al perder el 2 % de tu peso en agua cae el volumen plasmático, sube la frecuencia cardíaca y la técnica saltar la cuerda pierde precisión. Antes que sed intensa, notarás tropiezos repetidos con la soga por fatiga en gemelos y muñecas."
+      ],
+      "bullets": [
+        "Sodio (Na+): retiene agua plasmática y previene calambres.",
+        "Potasio (K+) y magnesio (Mg2+): sostienen la contracción de sóleo y gemelos.",
+        "Poca ventilación interior: duplica la sudoración frente al exterior."
+      ],
+      "callout": {
+        "label": "Dato fisiológico clave",
+        "text": "Un atleta de 75 kg que pierde 1,1 kg en 45 minutos de comba pierde unos 900 mg de sodio; beber solo agua diluye el plasma y frena la recuperación."
+      }
+    },
+    {
+      "id": "paso-a-paso-protocolo-antes-durante-despues",
+      "heading": "Paso a paso: cómo hidratarte antes, durante y después de saltar",
+      "level": 2,
+      "paragraphs": [
+        "La reposición eficaz empieza antes de coger los mangos de la cuerda para saltar. Llegar al primer asalto con orina amarillo claro garantiza una buena termorregulación desde el inicio.",
+        "En bloques largos, evita tragos grandes porque el rebote vertical provoca flato. Programa descansos breves para tomar sorbos medidos de bebida isotónica suave y completa la reposición al terminar."
+      ],
+      "bullets": [
+        "Previo (2 h antes): 5–7 ml por kg de peso con comida ligera.",
+        "Durante (> 30 min): 120–150 ml cada 10–12 min en sorbos cortos.",
+        "Posterior (0–60 min): 1,5 L por kilo perdido en báscula más sodio."
+      ]
+    },
+    {
+      "id": "errores-habituales-hidratacion-comba",
+      "heading": "Errores habituales que arruinan tu rendimiento y seguridad",
+      "level": 2,
+      "paragraphs": [
+        "El error más común es hidratarse solo con agua del grifo en sesiones calurosas de más de cuarenta minutos. Sin sodio suficiente, el líquido se elimina rápido y aparecen boca seca y calambres nocturnos.",
+        "Tampoco descuides el suelo: el sudor sobre tarima o goma lisa crea resbalones peligrosos. Seca el tapete en las pausas, revisa tus zapatillas y usa mangos antideslizantes para controlar la soga."
+      ],
+      "bullets": [
+        "Beber 500 ml justo antes: genera reflujo en cada salto.",
+        "Usar bebidas hipertónicas (> 8 % azúcar): ralentizan la absorción.",
+        "No pesarte tras entrenar: impide calcular el déficit hídrico real."
+      ]
+    },
+    {
+      "id": "tabla-progresion-hidratacion-y-volumen",
+      "heading": "Tabla práctica de progresión: volumen de comba y electrolitos",
+      "level": 2,
+      "paragraphs": [
+        "Al ampliar tu entrenamiento comba cardio de quince a cuarenta y cinco minutos, la demanda mineral sube rápido. Ajustar la bebida junto al volumen evita caídas de cadencia al final.",
+        "Sigue esta progresión de cuatro semanas para coordinar intervalos, líquido y sodio. Con humedad superior al 70 %, adelanta un nivel la dosis mineral."
+      ],
+      "table": {
+        "caption": "Progresión semanal de carga con soga y reposición hidroelectrolítica",
+        "headers": [
+          "Semana",
+          "Bloque",
+          "Cadencia",
+          "Líquido",
+          "Sodio total"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "15 min · 10 × (45 s / 45 s)",
+            "95–105 RPM",
+            "150 ml final",
+            "Dieta normal"
+          ],
+          [
+            "Semana 2",
+            "25 min · 10 × (90 s / 60 s)",
+            "105–115 RPM",
+            "250 ml (2 tomas)",
+            "200 mg"
+          ],
+          [
+            "Semana 3",
+            "35 min · 8 × (3 min / 60 s)",
+            "110–125 RPM",
+            "400 ml (3 tomas)",
+            "350–450 mg"
+          ],
+          [
+            "Semana 4",
+            "45 min · 10 × (3 min / 60 s)",
+            "115–130 RPM",
+            "600 ml (4 tomas)",
+            "500–650 mg"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Fórmula casera isotónica",
+        "text": "Mezcla 500 ml de agua, 1,2 g de sal fina (470 mg de sodio), medio limón y 15 g de miel o azúcar para una absorción rápida."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta agua y electrolitos necesito si salto la cuerda 20 minutos al día?",
+      "answer": "En sesiones de hasta veinte minutos en clima templado basta con llegar bien hidratado bebiendo unos 300 ml una hora antes y tomar otros 300 ml de agua al finalizar. No necesitas suplementos comerciales de electrolitos para bloques tan breves, salvo que entrenes a más de 28 °C, en una habitación sin ventilación o tengas una sudoración muy salada que deje cercos blancos en la camiseta."
+    },
+    {
+      "question": "¿Cómo calculo mi tasa de sudoración exacta al entrenar con comba?",
+      "answer": "Pésate sin ropa y con la vejiga vacía justo antes de empezar la sesión, anota exactamente cuánto líquido bebes durante el entrenamiento y vuelve a pesarte seco al terminar. Cada 100 gramos de diferencia equivalen aproximadamente a 100 ml de sudor perdido. Si en 45 minutos pierdes 900 gramos tras haber bebido 300 ml, tu tasa real de sudoración alcanza 1,6 litros por hora."
+    },
+    {
+      "question": "¿Es mejor tomar agua sola o bebida isotónica durante intervalos HIIT con soga?",
+      "answer": "Cuando el entrenamiento HIIT supera los treinta minutos o acumula alta humedad ambiental, una bebida hipotónica o isotónica con 300 a 600 mg de sodio por litro supera claramente al agua sola. El sodio acelera la absorción intestinal del líquido y mantiene el volumen plasmático estable, mientras que pequeñas dosis de carbohidratos (3–5 %) sostienen la coordinación de muñecas y evitan bajones de ritmo en los últimos asaltos."
+    },
+    {
+      "question": "¿Qué hago si beber agua mientras salto la cuerda me produce flato o molestias?",
+      "answer": "El rebote vertical continuo agita el estómago si ingieres volúmenes superiores a 200 ml de una sola vez. Reduce cada toma a 80 o 100 ml repartidos cada diez minutos durante las pausas programadas, evita bebidas frías por debajo de 8 °C o con gas y mantén la concentración de azúcares por debajo del 6 % para acelerar el vaciado gástrico sin comprometer tu técnica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-temporizadores-intervalos-boxeo-hiit",
+    "mejores-plantillas-proteccion-articular-saltar",
+    "gymboss-classic-interval-timer",
+    "cuantas-calorias-se-queman-saltando-la-cuerda",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

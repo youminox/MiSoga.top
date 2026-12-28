@@ -1,0 +1,238 @@
+{
+  "id": 58,
+  "slug": "rutina-cuerda-pesada-hipertrofia-hombros-brazos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-con-peso-lastre",
+  "title": "Rutina con Cuerda Pesada para Fortalecer Hombros, Dorsal y Agarre",
+  "metaDescription": "Guía técnica en español sobre rutina cuerda pesada para hombros y brazos: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "rutina cuerda pesada para hombros y brazos",
+  "secondaryKeywords": [
+    "cuerdas con peso lastre",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver rutina cuerda pesada para hombros y brazos con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Fuerza-resistencia de tren superior y cardio metabólico",
+    "cableDiameter": "6 mm a 12,7 mm (cables de ½ lb, 1 lb y 2 lb)",
+    "handleMaterial": "Aluminio moleteado o polímero con doble rodamiento",
+    "surfaceNote": "Esterilla de caucho de 6 mm o tarima; evitar cemento sin protección"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1266,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una rutina cuerda pesada para hombros y brazos eficaz combina intervalos breves de 20 a 45 segundos con cables de 450 g a 900 g (1 a 2 lb) y pausas completas de 30 a 45 segundos. Mantener los codos pegados al costado, las escápulas deprimidas y el giro dirigido desde muñecas y antebrazos transforma la fuerza centrífuga del cable en resistencia muscular real para deltoides, dorsal ancho y agarre.",
+  "comparisonTable": {
+    "caption": "Demanda sobre hombros, dorsal y agarre según el tipo de cuerda pesada",
+    "headers": [
+      "Configuración",
+      "Cable",
+      "Cadencia",
+      "Serie óptima",
+      "Estímulo principal"
+    ],
+    "rows": [
+      [
+        "Lastrada ½ lb",
+        "227 g (6,4 mm)",
+        "95–115 RPM",
+        "45–90 s",
+        "Deltoides anterior y antebrazo"
+      ],
+      [
+        "Modular 8 mm",
+        "320–400 g",
+        "80–100 RPM",
+        "35–60 s",
+        "Manguito rotador y agarre"
+      ],
+      [
+        "Pesada 1 lb",
+        "454 g (9 mm)",
+        "70–90 RPM",
+        "30–45 s",
+        "Hombros, dorsal y bíceps"
+      ],
+      [
+        "Muy pesada 2 lb",
+        "907 g (12,7 mm)",
+        "45–65 RPM",
+        "15–30 s",
+        "Prensión y espalda alta"
+      ],
+      [
+        "Battle jump rope",
+        "1,4–2,0 kg",
+        "35–55 RPM",
+        "15–25 s",
+        "Potencia láctica y dorsal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Modular para progresión",
+      "bestFor": "Escalar la carga de hombros y antebrazos de forma gradual",
+      "category": "Cuerdas con peso y lastre",
+      "cableMaterial": "Acero recubierto de 4 mm (opcionales 2,5 mm y 8 mm)",
+      "bearingType": "Doble rodamiento sellado en aluminio CNC",
+      "priceRange": "55–85 € / USD",
+      "keySpecs": [
+        "310 g en montaje estándar",
+        "Cables de 2,5 mm, 4 mm y 8 mm",
+        "Mangos moleteados con lastres roscables",
+        "Giro suave bajo carga pesada"
+      ],
+      "pros": [
+        "Agarre moleteado firme con sudor.",
+        "Alterna ritmo veloz y cable de 8 mm.",
+        "Aluminio aeroespacial muy duradero."
+      ],
+      "cons": [
+        "Lastres internos no igualan cable de 1 lb.",
+        "Requiere llave al cambiar cable."
+      ],
+      "analysis": "La Velites Earth 2.0 encaja con precisión en una rutina cuerda pesada para hombros y brazos porque evita saltos bruscos de carga que suelen irritar muñecas y epicóndilos. Su montaje base ronda los 310 gramos gracias a unos mangos largos de aluminio moleteado y un cable de acero recubierto de 4 mm que ya ofrece más resistencia que una soga convencional de velocidad. Cuando tu agarre y tus deltoides asimilan ese estímulo, el cable opcional de 8 mm eleva notablemente la fuerza centrífuga del arco, obligando al dorsal ancho y al manguito rotador a estabilizar cada vuelta sin perder fluidez en el rodamiento. Además, el moleteado profundo asegura la prensión durante bloques de entrenamiento comba cardio con alta sudoración, mientras puedes añadir lastres roscables en el mango para ajustar la demanda en antebrazos.",
+      "queryES": "Velites Earth 2.0 cuerda saltar lastre",
+      "queryUS": "Velites Earth 2.0 weighted jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-hombros-dorsal-agarre-cuerda-pesada",
+      "heading": "Cómo activa la cuerda pesada hombros, dorsal ancho y agarre",
+      "level": 2,
+      "paragraphs": [
+        "Las cuerdas con peso lastre distribuyen la masa por todo el cable. Al girar entre 50 y 95 RPM, esa masa crea una tracción centrífuga continua hacia delante que tus brazos deben contener en cada vuelta.",
+        "Para evitar que los mangos se abran, el dorsal ancho y el redondo mayor anclan los codos junto a las costillas. Deltoides y manguito rotador estabilizan el hombro bajo tensión constante, mientras antebrazos, bíceps y flexores de los dedos controlan el arco."
+      ],
+      "bullets": [
+        "Deltoides y trapecio medio: trabajan por tiempo bajo tensión continua.",
+        "Dorsal ancho: impide la abertura lateral de los brazos bajo carga.",
+        "Antebrazos y prensión: primer límite de fatiga con 1 lb y 2 lb."
+      ]
+    },
+    {
+      "id": "rutina-estructurada-hombros-brazos-paso-a-paso",
+      "heading": "Rutina paso a paso con cuerda pesada para hombros y brazos",
+      "level": 2,
+      "paragraphs": [
+        "Esta sesión dura entre 20 y 25 minutos y equilibra carga muscular con técnica limpia. Empieza con 4 minutos de rotaciones de muñeca, retracciones escapulares y dos series suaves con comba ligera.",
+        "En el bloque principal alterna intervalos cortos con pausas completas para sostener la postura. Si combinas dos calibres, usa 1 lb (454 g) para acumular volumen en hombros y ráfagas de 2 lb (907 g) para antebrazos."
+      ],
+      "bullets": [
+        "Bloque A (Hombros y dorsal): 6 × 35 s con 1 lb / 25 s de pausa.",
+        "Bloque B (Agarre y brazos): 5 × 20 s con 2 lb / 40 s de pausa.",
+        "Bloque C (Finisher metabólico): 4 × 45 s paso boxeador con ½ lb / 20 s pausa."
+      ],
+      "callout": {
+        "label": "Regla de calidad técnica",
+        "text": "Corta la serie si tus hombros suben hacia las orejas o los codos se separan del torso; la fatiga postural traslada la carga al cuello."
+      }
+    },
+    {
+      "id": "errores-tecnicos-postura-y-prension",
+      "heading": "Errores habituales que frenan el progreso y sobrecargan muñecas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en una rutina cuerda pesada para hombros y brazos es apretar los mangos al máximo desde el principio. Estrangular la empuñadura bloquea la muñeca, sobrecarga el codo y fuerza círculos amplios desde el hombro.",
+        "Ajustar mal la longitud también arruina la tecnica saltar la cuerda. Una soga larga obliga a subir las manos sobre la cintura; una corta te encorva al saltar."
+      ],
+      "bullets": [
+        "Largo exacto: pisando el centro, los mangos llegan bajo la axila.",
+        "Agarre firme pero móvil: dirige el giro con muñeca y antebrazo.",
+        "Rebote bajo: despega 2–3 cm sobre metatarsos sin encoger rodillas."
+      ],
+      "callout": {
+        "label": "Complemento de hipertrofia",
+        "text": "La cuerda pesada aporta tono y gran resistencia local, pero para máxima masa muscular combínala con dominadas, remos y presses."
+      }
+    },
+    {
+      "id": "tabla-progresion-cuatro-semanas-tren-superior",
+      "heading": "Tabla de progresión de 4 semanas y cuidado de tendones",
+      "level": 2,
+      "paragraphs": [
+        "Los tendones flexores del codo y el Aquiles se adaptan más despacio que el pulso. Entrena 2 o 3 días por semana con 48 horas de margen sobre esterilla de caucho de 6 mm, y ubica la soga pesada tras tus ejercicios de fuerza o en días alternos de entrenamiento comba cardio.",
+        "En semanas intermedias o si percibes rigidez en antebrazos, baja al cable de ½ lb o alterna con una cuerda para saltar ligera hasta recuperar la fluidez del agarre."
+      ],
+      "table": {
+        "caption": "Progresión semanal para hombros, dorsal y agarre (2–3 días/sem)",
+        "headers": [
+          "Semana",
+          "Cable",
+          "Series",
+          "Descanso",
+          "Foco de la fase"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "½ lb (227 g)",
+            "8 × 40 s",
+            "30 s",
+            "Codos pegados y muñeca fluida"
+          ],
+          [
+            "Semana 2",
+            "½ lb + 1 lb",
+            "5 × 40 s + 4 × 25 s",
+            "30–35 s",
+            "Anclaje escapular sin encoger"
+          ],
+          [
+            "Semana 3",
+            "1 lb (454 g)",
+            "8 × 35 s",
+            "30 s",
+            "Resistencia en deltoides y dorsal"
+          ],
+          [
+            "Semana 4",
+            "1 lb + 2 lb",
+            "6 × 35 s + 4 × 20 s",
+            "30–45 s",
+            "Potencia de agarre y brazos"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede ganar músculo en hombros y brazos solo saltando la cuerda pesada?",
+      "answer": "La cuerda pesada genera una mejora notable en fuerza-resistencia, tono muscular, vascularización y densidad en deltoides, antebrazos y espalda alta gracias al alto número de contracciones continuas. Sin embargo, al no ofrecer sobrecarga mecánica máxima como una barra o unas anillas, su estímulo de hipertrofia miofibrilar es limitado. Funciona mejor como complemento metabólico y de agarre junto a ejercicios básicos de tracción y empuje."
+    },
+    {
+      "question": "¿Qué peso de cuerda es mejor para fortalecer hombros y dorsal sin lesionarse?",
+      "answer": "Si ya dominas saltos continuos de dos minutos con una comba convencional, el peso más equilibrado para trabajar hombros y dorsal con seguridad es 1 lb (454 gramos) en el cable. Permite mantener una técnica limpia durante series de 30 a 45 segundos sin deformar la postura cervical. Si todavía tropiezas a menudo o tienes poca fuerza previa en muñecas, comienza cuatro semanas con ½ lb (227 gramos)."
+    },
+    {
+      "question": "¿Conviene usar cuerdas con pesas dentro de los mangos para trabajar brazos?",
+      "answer": "No es la opción más recomendable. Cuando el lastre va dentro de los mangos, el peso muerto recae casi por completo sobre la articulación de la muñeca mientras el cable sigue siendo fino y ligero, sin crear fuerza centrífuga real en el arco. Una soga con la masa distribuida en el cable obliga a trabajar coordinadamente a hombros, dorsal ancho, bíceps y agarre con un patrón mucho más natural."
+    },
+    {
+      "question": "¿Cuántos días a la semana debo hacer esta rutina de cuerda pesada?",
+      "answer": "Para progresar en fuerza de agarre y resistencia de hombros sin irritar los tendones del codo ni el tendón de Aquiles, realiza la rutina de dos a tres días por semana en días no consecutivos. Ese margen de 48 horas garantiza la recuperación neuromuscular necesaria. Los días intermedios puedes caminar, trabajar fuerza en gimnasio o realizar sesiones suaves de agilidad con una cuerda ligera de velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-con-peso-lastre",
+    "mejores-sogas-pesadas-battle-jump-rope",
+    "velites-earth-2-0",
+    "crossrope-get-lean-set",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

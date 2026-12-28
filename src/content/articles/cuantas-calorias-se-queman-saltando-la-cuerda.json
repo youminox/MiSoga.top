@@ -1,0 +1,252 @@
+{
+  "id": 32,
+  "slug": "cuantas-calorias-se-queman-saltando-la-cuerda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temporizadores-calzado-proteccion",
+  "title": "Cuántas Calorías Se Queman Saltando la Cuerda en 10, 15 y 30 Minutos",
+  "metaDescription": "Guía técnica en español sobre cuantas calorias se queman saltando la cuerda: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "cuantas calorias se queman saltando la cuerda",
+  "secondaryKeywords": [
+    "temporizadores calzado proteccion",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver cuantas calorias se queman saltando la cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio metabólico, HIIT y boxeo por intervalos",
+    "cableDiameter": "2,5 mm – 5,0 mm (acero recubierto o PVC)",
+    "handleMaterial": "Polímero antideslizante o aluminio con rodamiento sellado",
+    "surfaceNote": "Tapete de goma de 6–8 mm o madera; evitar cemento abrasivo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1265,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una persona de 70 kg quema entre 110 y 145 kcal en 10 minutos, de 165 a 220 kcal en 15 minutos y entre 330 y 440 kcal en 30 minutos de trabajo efectivo saltando la cuerda. El gasto depende del peso corporal, la cadencia (100 a 130 RPM), el tipo de soga y la proporción real entre tiempo de salto y pausas.",
+  "comparisonTable": {
+    "caption": "Gasto calórico estimado según peso corporal e intensidad (trabajo efectivo)",
+    "headers": [
+      "Perfil e intensidad",
+      "Cadencia",
+      "10 min",
+      "15 min",
+      "30 min"
+    ],
+    "rows": [
+      [
+        "60 kg · Moderado (9,8 MET)",
+        "95–110 RPM",
+        "103 kcal",
+        "154 kcal",
+        "309 kcal"
+      ],
+      [
+        "70 kg · Moderado (9,8 MET)",
+        "95–110 RPM",
+        "120 kcal",
+        "180 kcal",
+        "360 kcal"
+      ],
+      [
+        "70 kg · Vigoroso (12,3 MET)",
+        "120–140 RPM",
+        "150 kcal",
+        "226 kcal",
+        "451 kcal"
+      ],
+      [
+        "80 kg · Moderado (9,8 MET)",
+        "95–110 RPM",
+        "137 kcal",
+        "206 kcal",
+        "412 kcal"
+      ],
+      [
+        "90 kg · Vigoroso (11,8 MET)",
+        "110–125 RPM",
+        "186 kcal",
+        "279 kcal",
+        "558 kcal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RENPHO Smart Jump Rope R-Q008",
+      "badge": "Control de ritmo y saltos",
+      "bestFor": "Medir tiempo efectivo y calorías en bloques de 10 a 30 minutos",
+      "category": "Comba Inteligente con Pantalla LCD",
+      "cableMaterial": "Acero trenzado recubierto de PVC (3 m ajustable)",
+      "bearingType": "Rodamientos de bolas con doble sensor magnético Hall",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Doble sensor Hall 360°",
+        "Pantalla LCD en mango",
+        "Modos de tiempo y cuenta regresiva",
+        "App Renpho Health por Bluetooth"
+      ],
+      "pros": [
+        "Descarta giros incompletos al tropezar.",
+        "Cuenta regresiva exacta sin mirar el móvil.",
+        "Cable ajustable sin herramientas."
+      ],
+      "cons": [
+        "Usa dos pilas AAA en vez de USB-C.",
+        "El cálculo calórico requiere peso actualizado."
+      ],
+      "analysis": "La RENPHO Smart Jump Rope R-Q008 encaja directamente cuando buscas controlar cuantas calorias se queman saltando la cuerda con datos objetivos de duración y cadencia. Al integrar un doble sensor magnético Hall junto a sus rodamientos de bolas, distingue los giros completos de las detenciones bruscas cuando tropiezas, evitando inflar el conteo final. En el mango incorpora una pantalla LCD retroiluminada donde visualizas tiempo transcurrido, saltos acumulados y estimación energética sin interrumpir la serie para consultar el teléfono. Además, sus modos de cuenta regresiva permiten programar bloques cerrados de diez o quince minutos antes de pasar a la aplicación Renpho Health por Bluetooth. Con un cable de acero recubierto en PVC de tres metros, mantiene un equilibrio sólido para trabajar a cien o ciento veinte revoluciones por minuto sobre tapete de caucho o madera.",
+      "queryES": "RENPHO Smart Jump Rope R-Q008 cuerda saltar",
+      "queryUS": "RENPHO Smart Jump Rope R-Q008 jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-calorias-por-peso-e-intensidad",
+      "heading": "Cómo se calculan las calorías según peso y cadencia",
+      "level": 2,
+      "paragraphs": [
+        "El dato de cuantas calorias se queman saltando la cuerda parte de la fórmula metabólica estándar: gasto por minuto = MET × peso (kg) × 0,0175. Según el Compendio de Actividades Físicas, saltar la comba oscila entre 8,8 MET a ritmo suave y 12,3 MET por encima de 120 RPM.",
+        "Por eso dos personas en quince minutos obtienen cifras distintas: un atleta de 80 kg a 125 RPM ronda las 250 kcal netas, frente a 135 kcal en alguien de 60 kg a ritmo pausado."
+      ],
+      "bullets": [
+        "Suave (80–95 RPM, 8,8 MET): calentamiento y coordinación.",
+        "Moderado (100–115 RPM, 9,8 MET): bloques continuos de cardio.",
+        "Vigoroso (120–140 RPM, 12,3 MET): paso de boxeador y saltos dobles."
+      ],
+      "callout": {
+        "label": "Dato fisiológico clave",
+        "text": "Solo cuentan como trabajo de 10–12 MET los minutos con el cable girando. Si una sesión de 30 minutos suma 12 minutos en pausa, el gasto efectivo equivale a 18 minutos netos."
+      }
+    },
+    {
+      "id": "paso-a-paso-sesion-10-15-30-minutos",
+      "heading": "Paso a paso: sesiones de 10, 15 y 30 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Cada duración cumple una función distinta en tu entrenamiento comba cardio. Diez minutos seguidos a pulso alto equivalen a veinte minutos de trote suave y funcionan bien como cierre metabólico tras fuerza.",
+        "Para quince o treinta minutos, dosifica los descansos con un temporizador de intervalos. Dividir media hora en asaltos breves mantiene la técnica limpia y retrasa la fatiga en gemelos."
+      ],
+      "bullets": [
+        "10 min: 10 × (45 s / 15 s pausa) · ~90–120 kcal.",
+        "15 min: 10 × (60 s / 30 s pausa) · ~130–165 kcal.",
+        "30 min: 8 × (3 min / 45 s pausa) · ~280–390 kcal."
+      ]
+    },
+    {
+      "id": "tecnica-eficiente-y-cuidado-articular",
+      "heading": "Técnica saltar la cuerda y protección articular",
+      "level": 2,
+      "paragraphs": [
+        "Quemar más energía no requiere saltar alto. Una técnica saltar la cuerda eficiente limita el despegue a 2–3 cm, aterrizando sobre los metatarsos con rodillas semiflexionadas para aprovechar el tendón de Aquiles.",
+        "Al entrenar quince o treinta minutos semanales, protege tus articulaciones. Zapatillas con buena amortiguación delantera y un tapete de goma de 6–8 mm reducen el impacto tibial y cuidan el cable."
+      ],
+      "bullets": [
+        "Codos junto al torso y giro desde las muñecas.",
+        "Evita talonear o encoger los talones atrás.",
+        "Usa tarima, caucho o tapete antes que cemento."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-medir-el-gasto",
+      "heading": "Errores habituales que distorsionan el gasto calórico",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común con la soga es confiar sin filtro en el reloj deportivo. Muchos sensores de muñeca sobrestiman hasta un 25 % el gasto al confundir el giro continuo con zancadas pese a las pausas.",
+        "También frena tus series una cuerda mal medida o muy fina. Un cable largo rebota en el suelo y corta la cadencia; uno ultrafino sin rodaje multiplica tropiezos."
+      ],
+      "bullets": [
+        "Pisa el centro hasta que el tope llegue bajo la axila.",
+        "Mide el tiempo neto con temporizador de vibración.",
+        "Alterna paso de boxeador para descargar gemelos."
+      ]
+    },
+    {
+      "id": "tabla-progresion-de-10-a-30-minutos",
+      "heading": "Tabla práctica de progresión de 10 a 30 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de cero a treinta minutos seguidos dispara la sobrecarga tibial y en el sóleo. Esta progresión de cuatro semanas amplía primero cada intervalo y luego la duración total.",
+        "Entrena tres días alternos dejando descanso articular entre sesiones. Si aparece rigidez matinal en el tendón de Aquiles, repite la semana antes de subir volumen."
+      ],
+      "table": {
+        "caption": "Progresión recomendada de 10 a 30 minutos (referencia 70 kg)",
+        "headers": [
+          "Semana",
+          "Duración",
+          "Intervalos",
+          "Cadencia",
+          "Kcal netas"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "10 min",
+            "10 × (30 s / 30 s)",
+            "90–100 RPM",
+            "70–90 kcal"
+          ],
+          [
+            "Semana 2",
+            "15 min",
+            "15 × (40 s / 20 s)",
+            "100–110 RPM",
+            "130–160 kcal"
+          ],
+          [
+            "Semana 3",
+            "20 min",
+            "10 × (90 s / 30 s)",
+            "105–120 RPM",
+            "200–245 kcal"
+          ],
+          [
+            "Semana 4",
+            "30 min",
+            "10 × (2 min / 1 min)",
+            "110–125 RPM",
+            "270–330 kcal"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Para elevar el gasto en 15 minutos sin alargar la sesión, añade 15 segundos de paso rápido alterno dentro de cada minuto."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas calorías se queman saltando la cuerda 10 minutos al día?",
+      "answer": "En diez minutos continuos de salto se queman entre 100 y 155 kcal en adultos de 60 a 80 kg, dependiendo del ritmo de giro. Si entrenas por intervalos con pausas breves de quince segundos, el gasto neto suele situarse entre 85 y 125 kcal, manteniendo elevada la frecuencia cardíaca y facilitando el hábito diario sin fatigar en exceso los tendones."
+    },
+    {
+      "question": "¿Es mejor saltar 15 minutos a alta intensidad o 30 minutos a ritmo suave?",
+      "answer": "Depende de tu tolerancia articular y de tu objetivo semanal. Quince minutos en formato HIIT generan mayor densidad metabólica y consumo de oxígeno posterior, quemando unas 180–230 kcal en poco tiempo. En cambio, treinta minutos por bloques estilo boxeo acumulan entre 320 y 430 kcal totales con menor estrés puntual si alternas el apoyo de pies sobre un tapete amortiguado."
+    },
+    {
+      "question": "¿Saltar la cuerda quema más calorías que correr o hacer bicicleta estática?",
+      "answer": "A igual tiempo de trabajo efectivo, saltar la comba a 110–125 RPM iguala o supera a correr a 9–10 km/h (alrededor de 10 a 12 MET) y supera claramente a la bicicleta estática moderada (6,5 a 8,5 MET). La ventaja práctica radica en que puedes alcanzar ese gasto en casa en quince minutos, aunque exige mayor adaptación previa de gemelos y pies."
+    },
+    {
+      "question": "¿Cómo influye el peso corporal y el tipo de comba en el gasto calórico?",
+      "answer": "Cada salto desplaza tu propia masa corporal contra la gravedad, por lo que una persona de 85 kg gasta alrededor de un 30 % más por minuto que una de 65 kg a idéntica cadencia. Además, cambiar una soga ligera de velocidad por una cuerda lastrada en el cable de 225 a 450 gramos eleva el esfuerzo de hombros, antebrazos y abdomen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-temporizadores-intervalos-boxeo-hiit",
+    "mejores-plantillas-proteccion-articular-saltar",
+    "gymboss-classic-interval-timer",
+    "saltar-la-cuerda-vs-correr-comparativa",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

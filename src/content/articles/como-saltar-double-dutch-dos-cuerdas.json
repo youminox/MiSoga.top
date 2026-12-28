@@ -1,0 +1,215 @@
+{
+  "id": 168,
+  "slug": "como-saltar-double-dutch-dos-cuerdas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-cuentas-freestyle",
+  "title": "Cómo Entrar, Girar y Saltar en Double Dutch (Dos Cuerdas Largas)",
+  "metaDescription": "Guía técnica en español sobre como entrar y saltar en double dutch: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "como entrar y saltar en double dutch",
+  "secondaryKeywords": [
+    "cuerdas cuentas freestyle",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como entrar y saltar en double dutch con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Double Dutch, coordinación grupal y freestyle con dos cuerdas",
+    "cableDiameter": "4,5 – 5,5 mm en PVC o cuentas de 1\" (4,2 a 4,9 m por cuerda)",
+    "handleMaterial": "Polímero resistente o sin mangos (agarre directo en cuerda larga)",
+    "surfaceNote": "Tarima de madera, caucho liso o patio asfaltado evitando bordes abrasivos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aprender cómo entrar y saltar en double dutch, los dos giradores deben rotar las cuerdas hacia adentro de forma alterna (desfase de 180 grados) manteniendo círculos compactos. Sitúate a 45 grados junto al hombro de un girador, fija la vista en la cuerda más cercana a ti y da un paso firme hacia el centro justo cuando esa soga toque el suelo y empiece a subir.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de progresión para girar, entrar y saltar en Double Dutch",
+    "headers": [
+      "Fase",
+      "Rol",
+      "Referencia técnica",
+      "Cadencia",
+      "Objetivo"
+    ],
+    "rows": [
+      [
+        "1. Sincronía",
+        "Giradores",
+        "Giro interno desfasado 180°",
+        "110–120 rpm",
+        "30 s de toque alterno estable"
+      ],
+      [
+        "2. Entrada",
+        "Saltador",
+        "Ángulo 45° mirando cuerda cercana",
+        "115–125 rpm",
+        "Entrar limpio tras 3 ciclos"
+      ],
+      [
+        "3. Rebote",
+        "Saltador",
+        "Paso alterno de 4–6 cm",
+        "120–135 rpm",
+        "25 apoyos sin desplazarse"
+      ],
+      [
+        "4. Velocidad",
+        "Equipo",
+        "Rodillas altas y giros 180°",
+        "140–160 rpm",
+        "20 s en cadencia alta"
+      ],
+      [
+        "5. Salida",
+        "Saltador",
+        "Seguir cuerda lejana en diagonal",
+        "120–135 rpm",
+        "Salir sin frenar el arco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Core Beaded",
+      "badge": "Referencia para Ritmo y Freestyle",
+      "bestFor": "Quienes entrenan ritmo acústico, paso alterno y freestyle entre sesiones de Double Dutch",
+      "category": "Cuerda de cuentas segmentadas de 1\"",
+      "cableMaterial": "Cuentas de polietileno de 1\" sobre nailon trenzado",
+      "bearingType": "Giro directo con arandela interna sin rodamientos",
+      "priceRange": "20 € – 29 € / $20 – $25 USD",
+      "keySpecs": [
+        "Cuentas 1\" (2,54 cm)",
+        "Longitud 3,05 m ajustable",
+        "Mangos 12,7 cm (~105 g)"
+      ],
+      "pros": [
+        "Chasquido nítido en el suelo para entrenar la cadencia auditiva",
+        "Arco estable a baja velocidad sin enredos"
+      ],
+      "cons": [
+        "Longitud individual de 3,05 m (no es juego doble largo)",
+        "Sin rodamientos metálicos de velocidad pura"
+      ],
+      "analysis": "Aunque el Double Dutch exige dos cuerdas largas de entre 4,2 y 4,9 metros para los giradores, gran parte del progreso real del saltador se construye entrenando en solitario la reactividad de tobillo y la lectura sonora del impacto contra el piso. La Elite SRS Core Beaded cumple ese papel dentro del entrenamiento de comba cardio y freestyle. Sus cuentas segmentadas de polímero de 1 pulgada generan un clic seco y constante al tocar el suelo, ayudando a interiorizar el compás de 120 a 150 apoyos por minuto que luego escucharás dentro de las dos sogas largas. Además, su cordón de nailon trenzado resiste el roce con pavimento exterior sin deformarse y sus mangos cortos de 12,7 cm aguantan caídas al ensayar giros de 180 grados antes de llevarlos al grupo.",
+      "queryES": "Elite SRS Core Beaded Jump Rope",
+      "queryUS": "Elite SRS Core Beaded Jump Rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-giro-alterno-de-los-turners",
+      "heading": "Mecánica del giro: cómo mueven las dos cuerdas los giradores",
+      "level": 2,
+      "paragraphs": [
+        "El éxito en Double Dutch depende sobre todo de quienes sostienen los extremos. Cada girador sujeta una cuerda por mano, separados entre 2,5 y 3,2 metros según la longitud del material y la estatura del grupo.",
+        "Ambos brazos dibujan círculos simétricos hacia adentro, como aspas hacia el centro. Para lograr el compás binario —tac, tac, tac, tac—, una mano gira medio ciclo delante de la otra rozando el suelo."
+      ],
+      "bullets": [
+        "Codos pegados al torso girando desde antebrazo y muñeca.",
+        "Círculos compactos sin balancear los hombros.",
+        "Sogas largas de cuentas de 1\" o PVC de 5 mm."
+      ],
+      "callout": {
+        "label": "Regla de sincronización",
+        "text": "Antes de entrar, completad diez segundos seguidos con golpes equidistantes en el suelo. Si ambas cuerdas suenan a la vez, reiniciad el desfase."
+      }
+    },
+    {
+      "id": "como-entrar-en-double-dutch-paso-a-paso",
+      "heading": "Cómo entrar en las dos cuerdas paso a paso sin tropezar",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al aprender cómo entrar y saltar en double dutch es situarse frente al lateral y lanzarse sin referencia. Colócate junto al hombro de un girador, a 45 grados hacia el medio del arco.",
+        "Ignora la cuerda trasera y mira solo la más cercana. Cuando toque el piso y suba alejándose, da un paso firme hacia el centro y enlaza el primer rebote."
+      ],
+      "bullets": [
+        "Cuenta «uno, dos, tres, dentro» al clic cercano.",
+        "Inclina levemente el tronco al entrar hacia la marca central.",
+        "Si dudas medio segundo, frena y espera otro ciclo."
+      ]
+    },
+    {
+      "id": "postura-cadencia-y-trabajo-de-pies-en-el-centro",
+      "heading": "Postura, técnica de salto y control de ritmo dentro del arco",
+      "level": 2,
+      "paragraphs": [
+        "Mantente en el centro exacto entre giradores, donde la ventana vertical es más amplia. Si te desplazas hacia un extremo, el arco se estrecha y golpea hombros o punteras.",
+        "Aplica buena técnica de saltar la cuerda: despega 4 a 6 cm sobre los metatarsos con rodillas elásticas. El paso alterno suave economiza energía y facilita seguir cambios de ritmo."
+      ],
+      "bullets": [
+        "Fija la vista al frente, nunca hacia los pies.",
+        "Sigue el compás de los giradores sin forzar la cadencia.",
+        "Exhala cada cuatro apoyos para evitar rigidez."
+      ],
+      "callout": {
+        "label": "Referencia visual en el suelo",
+        "text": "Marca una cruz con cinta o tiza en el punto medio para evitar desplazamientos durante los diez primeros saltos."
+      }
+    },
+    {
+      "id": "errores-habituales-y-como-corregirlos",
+      "heading": "Errores habituales de giradores y saltadores y solución rápida",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una serie falla antes de cinco saltos, suele deberse a la geometría del arco: si un girador estira demasiado los brazos o se acerca, la cuerda para saltar pierde tensión y rebota irregular.",
+        "En el saltador, el error clásico es saltar demasiado alto tras entrar, descuadrando el segundo apoyo frente a la soga trasera. Saltos rasos y lectura acústica corrigen el fallo."
+      ],
+      "bullets": [
+        "Cuerdas que chocan: giradores muy juntos o sin desfase de 180°.",
+        "Golpe en punteras: lectura sobre la cuerda lejana en vez de la cercana.",
+        "Enganche al segundo apoyo: impulso inicial exagerado."
+      ]
+    },
+    {
+      "id": "salida-limpia-freestyle-y-entrenamiento-cardio",
+      "heading": "Cómo salir sin cortar el giro y progresar hacia freestyle",
+      "level": 2,
+      "paragraphs": [
+        "Salir limpiamente completa la técnica. Desde el centro, mira hacia el girador opuesto al lado de entrada y sal en diagonal justo detrás de la cuerda que sube frente a ti.",
+        "Al encadenar entrada, veinte apoyos y salida fluida, suma variantes de entrenamiento de comba cardio y cuerdas cuentas freestyle: giros de 180 grados, cruces o series de velocidad."
+      ],
+      "bullets": [
+        "Rota roles en tríos cada 30 segundos.",
+        "Entrena paso alterno solo con soga de cuentas a 130–150 RPM.",
+        "Grábate de perfil para revisar centrado y altura del arco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué longitud y material deben tener las cuerdas para practicar Double Dutch?",
+      "answer": "Para dos giradores y un saltador, cada cuerda larga debe medir entre 4,2 y 4,9 metros (14 a 16 pies), ampliando a 5,2 metros si entran dos o tres personas a la vez. Los materiales más fiables son las cuerdas de cuentas segmentadas de 1 pulgada o el PVC de 4,5 a 5,5 mm, ya que mantienen un arco redondo y predecible sin provocar latigazos agresivos como los cables de acero."
+    },
+    {
+      "question": "¿En qué dirección tienen que girar las dos cuerdas en Double Dutch?",
+      "answer": "Ambas cuerdas deben girar hacia adentro, en dirección al centro donde salta el compañero, imitando el movimiento opuesto de unas aspas de batidora. La mano derecha gira en sentido antihorario mientras la izquierda lo hace en sentido horario, o viceversa según la orientación de cada girador, siempre convergiendo hacia el interior y con un desfase exacto de medio giro entre una mano y la otra."
+    },
+    {
+      "question": "¿Cuál es el momento exacto para entrar en las dos cuerdas sin engancharse?",
+      "answer": "Colócate en diagonal junto al hombro de uno de los giradores y observa únicamente la cuerda más próxima a tu posición. El instante preciso para dar un paso firme hacia el centro del espacio es justo cuando esa cuerda golpea el suelo y empieza su recorrido ascendente. Si entras siguiendo la cuerda trasera o dudas medio segundo, quedarás atrapado por la siguiente pasada."
+    },
+    {
+      "question": "¿Cómo puedo mejorar mi ritmo de Double Dutch si entreno solo en casa?",
+      "answer": "Puedes construir la base rítmica con una cuerda individual de cuentas segmentadas realizando series de paso alterno a 120-150 revoluciones por minuto, cambios de dirección de 180 grados y giros laterales a una mano para educar la muñeca. También resulta muy útil practicar el gesto de entrada siguiendo el sonido de un metrónomo a 130 pulsaciones por minuto sobre un cuadro marcado en el suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-cuentas-principiantes-freestyle",
+    "mejores-cuerdas-para-saltar-ninos-infantil",
+    "elite-srs-core-beaded-jump-rope",
+    "elite-srs-heavy-beaded-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

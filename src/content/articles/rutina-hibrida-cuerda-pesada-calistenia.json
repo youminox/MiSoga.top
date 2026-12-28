@@ -1,0 +1,247 @@
+{
+  "id": 78,
+  "slug": "rutina-hibrida-cuerda-pesada-calistenia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-con-peso-lastre",
+  "title": "Circuito Full Body Combinando Cuerda Lastrada, Flexiones y Dominadas",
+  "metaDescription": "Guía técnica en español sobre rutina cuerda pesada y calistenia full body: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "rutina cuerda pesada y calistenia full body",
+  "secondaryKeywords": [
+    "cuerdas con peso lastre",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver rutina cuerda pesada y calistenia full body con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Circuito híbrido fuerza-resistencia y calistenia",
+    "cableDiameter": "4,8 mm a 9,5 mm (1/4 lb a 1 lb)",
+    "handleMaterial": "Polímero ergonómico o aluminio con doble rodamiento",
+    "surfaceNote": "Caucho de 6 mm o tarima; usar esterilla sobre cemento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1196,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una rutina cuerda pesada y calistenia full body alterna intervalos de 45 a 60 segundos con soga lastrada de 225 a 450 gramos junto a series submáximas de flexiones y dominadas estrictas durante 4 o 5 rondas. Al combinar empuje, tracción y trabajo pliométrico ligero en 25 minutos, desarrollas fuerza-resistencia, capacidad aeróbica y estabilidad del core sin agotar el agarre antes de tiempo.",
+  "comparisonTable": {
+    "caption": "Configuración del circuito según nivel y peso de la comba",
+    "headers": [
+      "Nivel",
+      "Peso de soga",
+      "Bloque comba",
+      "Flexiones / Dominadas",
+      "Pausa"
+    ],
+    "rows": [
+      [
+        "Iniciación",
+        "113–227 g",
+        "40 s constante",
+        "8–10 / 3–5",
+        "90 s"
+      ],
+      [
+        "Intermedio",
+        "227 g (1/2 lb)",
+        "45 s alterno",
+        "12–15 / 6–8",
+        "75 s"
+      ],
+      [
+        "Fuerza",
+        "454 g (1 lb)",
+        "40 s básico",
+        "12 lentas / 6–8",
+        "90 s"
+      ],
+      [
+        "Metabólico",
+        "227 + 454 g",
+        "60 s mixto",
+        "15–20 / 8–10",
+        "60 s"
+      ],
+      [
+        "Avanzado",
+        "454–680 g",
+        "45 s rápido",
+        "15 diamante / 8 pausadas",
+        "75 s"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope Get Lean Set",
+      "badge": "Óptima para calistenia",
+      "bestFor": "Combinar comba lastrada con dominadas y flexiones sin saturar el agarre",
+      "category": "Cuerdas con peso y lastre",
+      "cableMaterial": "Acero trenzado con recubrimiento anti-abrasión",
+      "bearingType": "Doble rodamiento sellado + enganche Fast-Clip",
+      "priceRange": "115–145 € / $99–$129 USD",
+      "keySpecs": [
+        "Cables de 1/4 lb (113 g) y 1/2 lb (227 g)",
+        "Cambio rápido Fast-Clip en 3 segundos",
+        "Mangos Slim Handles antideslizantes",
+        "Tallas fijas S, M, L y XL sin enredos"
+      ],
+      "pros": [
+        "Permite alternar carga en segundos entre rondas.",
+        "No fatiga los antebrazos antes de la barra.",
+        "El cable mantiene un arco limpio al acelerar."
+      ],
+      "cons": [
+        "Precio superior al de sogas de PVC.",
+        "Exige elegir la talla según tu estatura."
+      ],
+      "analysis": "El Crossrope Get Lean Set encaja con precisión en una rutina híbrida de calistenia porque resuelve el principal cuello de botella de este formato: la fatiga prematura del agarre. Sus cables intercambiables de 1/4 lb (113 gramos) y 1/2 lb (227 gramos) generan suficiente fuerza centrífuga para activar hombros, antebrazos y zona media durante un entrenamiento comba cardio exigente, pero sin colapsar los flexores de los dedos justo antes de colgarte de la barra de dominadas. Además, los mangos Slim Handles con doble rodamiento mantienen un giro fluido y el sistema Fast-Clip permite pasar del cable ligero en el calentamiento al cable de media libra en las series principales en apenas tres segundos. Al carecer de memoria de curvatura, la cuerda para saltar sale lista de la mochila en parque o gimnasio.",
+      "queryES": "Crossrope Get Lean Set comba lastrada",
+      "queryUS": "Crossrope Get Lean Set weighted jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-combinar-cuerda-lastrada-y-calistenia",
+      "heading": "Por qué combinar cuerda lastrada, flexiones y dominadas funciona tan bien",
+      "level": 2,
+      "paragraphs": [
+        "Unir cuerdas con peso lastre y calistenia cubre todos los planos de movimiento en menos de media hora. Las flexiones trabajan el empuje horizontal (pectoral, tríceps y deltoides), las dominadas fortalecen la tracción vertical (dorsal, bíceps y trapecio) y la soga lastrada aporta estímulo cardiovascular y potencia en pantorrillas.",
+        "El reparto de fatiga es eficiente al dosificar la carga: los 45 segundos de salto mantienen el pulso alto mientras los músculos principales recuperan entre series."
+      ],
+      "bullets": [
+        "Equilibrio articular: alterna empuje y tracción escapular.",
+        "Ahorro de tiempo: fuerza-resistencia y cardio en 25 minutos.",
+        "Estabilidad central: abdomen firme en suelo, barra y salto."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-del-circuito",
+      "heading": "Protocolo paso a paso para ejecutar la rutina full body",
+      "level": 2,
+      "paragraphs": [
+        "Dedica cinco minutos a movilizar muñecas, hombros y tobillos, más dos series suaves de 30 segundos con cable ligero para preparar tendones y manguito rotador.",
+        "Sigue el orden cuerda, flexiones y dominadas. Saltar eleva la temperatura; hacer flexiones después da 40 segundos de respiro al agarre antes de la barra. Descansa 60 a 90 segundos tras cada vuelta."
+      ],
+      "bullets": [
+        "Estación 1 (45 s): comba lastrada de 227–454 g a ritmo estable.",
+        "Estación 2 (8–15 reps): flexiones estrictas con bajada lenta.",
+        "Estación 3 (4–10 reps): dominadas limpias llevando el pecho arriba."
+      ],
+      "callout": {
+        "label": "Regla clave de agarre",
+        "text": "Si notas los antebrazos cargados tras soltar una soga de 1 libra, realiza las flexiones y suma 15 segundos extra antes de subir a la barra."
+      }
+    },
+    {
+      "id": "tecnica-clave-comba-y-calistenia",
+      "heading": "Detalles de técnica al saltar la cuerda y en cada repetición",
+      "level": 2,
+      "paragraphs": [
+        "Dominar la técnica de saltar la cuerda evita tropiezos por fatiga. Mantén codos pegados al costado, manos delante de la cadera y giro de muñecas, despegando dos o tres centímetros.",
+        "En calistenia prioriza el rango completo. Bloquea glúteos y abdomen en flexiones con codos a 45 grados, e inicia cada dominada deprimiendo escápulas."
+      ],
+      "bullets": [
+        "Comba: mirada al frente y rodillas suaves.",
+        "Flexiones: cuerpo recto sin hundir la lumbar.",
+        "Dominadas: barbilla sobre la barra sin balanceo."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-correcciones",
+      "heading": "Errores habituales en circuitos híbridos y cómo corregirlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente en esta rutina híbrida es usar desde el inicio una soga de 900 gramos o más, agotando los antebrazos y arruinando tus dominadas.",
+        "También conviene evitar el cemento sin esterilla de caucho para proteger las tibias y el cable. Usa tarima o goma portátil, como recomendamos en esta guía MiSoga."
+      ],
+      "bullets": [
+        "Error: llegar al fallo en la primera ronda; deja 1–2 reps en recámara.",
+        "Error: abrir brazos al cansarte; mide la cuerda para saltar bajo la axila."
+      ]
+    },
+    {
+      "id": "progresion-cuatro-semanas-tabla",
+      "heading": "Tabla práctica de progresión de 4 semanas",
+      "level": 2,
+      "paragraphs": [
+        "Aplica una progresión lineal durante cuatro semanas entrenando dos o tres días alternos. Aumenta primero la duración en la comba o las repeticiones limpias antes de subir el peso del cable.",
+        "Si sientes rigidez en pantorrillas o codos, repite la misma semana siete días más."
+      ],
+      "table": {
+        "caption": "Plan de progresión de 4 semanas (3 sesiones semanales)",
+        "headers": [
+          "Semana",
+          "Cuerda / Peso",
+          "Rondas",
+          "Objetivo calistenia",
+          "Pausa"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "40 s con 227 g",
+            "4 rondas",
+            "8–10 flexiones / 4–5 dominadas",
+            "90 s"
+          ],
+          [
+            "Semana 2",
+            "45 s con 227 g",
+            "5 rondas",
+            "10–12 flexiones / 5–6 dominadas",
+            "75 s"
+          ],
+          [
+            "Semana 3",
+            "45 s con 454 g",
+            "5 rondas",
+            "12–14 flexiones / 6–8 dominadas",
+            "75 s"
+          ],
+          [
+            "Semana 4",
+            "50 s con 454 g",
+            "5–6 rondas",
+            "15 flexiones / 7–9 dominadas",
+            "60 s"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué peso de cuerda es mejor si hago dominadas en el mismo circuito?",
+      "answer": "El rango más equilibrado para combinar soga lastrada y dominadas se sitúa entre 225 y 450 gramos (1/2 lb a 1 lb). Este peso multiplica la activación de hombros, core y sistema cardiovascular sin destruir la fuerza de agarre necesaria para colgarte de la barra con seguridad. Reservar sogas de 1 kilo para sesiones separadas evita que tus antebrazos fallen antes de trabajar la espalda."
+    },
+    {
+      "question": "¿Conviene saltar la cuerda antes o después de las flexiones y dominadas?",
+      "answer": "Dentro de cada ronda conviene colocar la cuerda al inicio, seguida de las flexiones y terminar con las dominadas. De este modo la comba eleva el pulso y activa todo el cuerpo, las flexiones trabajan el empuje mientras los antebrazos recuperan parte de la tensión del agarre, y llegas a las dominadas más fresco que si saltaras inmediatamente antes de colgarte de la barra."
+    },
+    {
+      "question": "¿Cuántos días a la semana se recomienda esta rutina híbrida?",
+      "answer": "Lo ideal es entrenar este circuito full body entre dos y tres días por semana en jornadas alternas, dejando al menos 48 horas de recuperación entre sesiones exigentes. Tanto los tendones del tobillo como la musculatura escapular necesitan ese margen para asimilar el volumen de saltos con lastre y la tracción vertical. En los días intermedios puedes caminar o practicar sesiones suaves de movilidad articular."
+    },
+    {
+      "question": "¿Cómo adapto el circuito si todavía no hago dominadas estrictas?",
+      "answer": "Si aún no completas al menos cuatro dominadas estrictas por ronda, sustitúyelas por remo australiano en barra baja o dominadas asistidas con banda elástica manteniendo la misma estructura de circuito. Trabaja entre 8 y 10 repeticiones controladas retrayendo escápulas al final de cada tirón. Así conservarás el equilibrio entre empuje y tracción mientras ganas fuerza real en dorsales y agarre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-con-peso-lastre",
+    "mejores-sogas-pesadas-battle-jump-rope",
+    "velites-earth-2-0",
+    "crossrope-get-lean-set",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

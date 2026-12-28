@@ -1,0 +1,236 @@
+{
+  "id": 224,
+  "slug": "alternancia-cables-ligero-pesado-misma-sesion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-con-peso-lastre",
+  "title": "Entrenamiento por Contraste: Alternar Cable Ligero y Cable Pesado",
+  "metaDescription": "Guía técnica en español sobre alternar cuerda ligera y pesada en un entrenamiento: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "alternar cuerda ligera y pesada en un entrenamiento",
+  "secondaryKeywords": [
+    "cuerdas con peso lastre",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver alternar cuerda ligera y pesada en un entrenamiento con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Entrenamiento por contraste y HIIT metabólico",
+    "cableDiameter": "2,5–4 mm (ligero) y 6,4–9,5 mm (lastrado)",
+    "handleMaterial": "Aluminio o polímero con doble rodamiento y cambio rápido",
+    "surfaceNote": "Caucho de 6 mm o tarima; usar esterilla sobre cemento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Alternar cuerda ligera y pesada en un entrenamiento consiste en encadenar un bloque corto con cable lastrado (225–450 g) seguido, tras 15–30 segundos de pausa, de otro bloque con cable rápido (90–120 g). Esta secuencia aprovecha la potenciación post-activación: la soga pesada recluta fibras rápidas de hombros, antebrazos y piernas para que, al cambiar a la comba ligera, aumentes la cadencia y depures la técnica.",
+  "comparisonTable": {
+    "caption": "Roles biomecánicos de cada cable en sesiones de contraste",
+    "headers": [
+      "Configuración",
+      "Peso de cable",
+      "Cadencia objetivo",
+      "Función en el bloque",
+      "Duración recomendada"
+    ],
+    "rows": [
+      [
+        "Velocidad (2,5 mm)",
+        "80–115 g",
+        "135–165 RPM",
+        "Velocidad punta",
+        "20–45 s"
+      ],
+      [
+        "PVC / acero (4–5 mm)",
+        "120–180 g",
+        "115–135 RPM",
+        "Juego de pies",
+        "40–60 s"
+      ],
+      [
+        "Lastrada 1/2 lb (6,4 mm)",
+        "225–250 g",
+        "95–115 RPM",
+        "Activación moderada",
+        "30–45 s"
+      ],
+      [
+        "Pesada 1 lb (9,5 mm)",
+        "450–500 g",
+        "75–90 RPM",
+        "Contraste principal",
+        "20–30 s"
+      ],
+      [
+        "Soga 2 lb (12,7 mm)",
+        "850–950 g",
+        "55–70 RPM",
+        "Fuerza de agarre",
+        "15–20 s"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope Get Lean Set",
+      "badge": "Cambio Rápido Ideal",
+      "bestFor": "Alternar entre carga ligera y lastre moderado sin perder ritmo durante intervalos cortos",
+      "category": "Cuerdas con peso y lastre",
+      "cableMaterial": "Acero trenzado recubierto de 4,8 mm (1/4 lb) y 6,4 mm (1/2 lb)",
+      "bearingType": "Doble rodamiento sellado con sistema Fast-Clip",
+      "priceRange": "115 € – 145 € / $99 – $129 USD",
+      "keySpecs": [
+        "Cables de 113 g y 227 g",
+        "Pinza Fast-Clip (~3 s)",
+        "Mangos Slim Handles",
+        "Tallas fijas S a XL"
+      ],
+      "pros": [
+        "Permite cambiar de cable en apenas tres segundos entre series.",
+        "La masa en el cable ofrece respuesta táctil inmediata al girar.",
+        "Sin memoria de curvatura al entrenar en exterior o gimnasio."
+      ],
+      "cons": [
+        "Inversión superior frente a combas convencionales de cable único.",
+        "Requiere elegir la talla exacta antes de la compra."
+      ],
+      "analysis": "El Crossrope Get Lean Set resulta especialmente práctico cuando el objetivo es alternar cuerda ligera y pesada en un entrenamiento sin enfriar las pulsaciones durante el cambio. Gracias al mecanismo metálico Fast-Clip de sus mangos Slim Handles, pasas del cable blanco de 1/2 lb (227 g) al verde de 1/4 lb (113 g) en tres segundos, justo dentro de un descanso breve de 15 o 20 segundos. Al concentrar el peso en el propio cable recubierto y no dentro de las empuñaduras, la soga de 227 g exige un trabajo nítido de hombros, antebrazos y core antes de liberar esa tensión sobre el cable rápido de 113 g. Es una solución limpia para sesiones de entrenamiento comba cardio con contraste, evitando atornillar topes o desenredar cables secundarios en mitad del temporizador.",
+      "queryES": "Crossrope Get Lean Set",
+      "queryUS": "Crossrope Get Lean Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-el-contraste-con-comba",
+      "heading": "Por qué funciona alternar cable ligero y pesado en la misma sesión",
+      "level": 2,
+      "paragraphs": [
+        "El contraste aprovecha la potenciación post-activación (PAP). Al girar unas cuerdas con peso lastre durante veinte o treinta segundos, el sistema nervioso recluta más unidades motoras en muñecas, deltoides, gemelos y core para vencer la fuerza centrífuga del arco.",
+        "Al pasar a una comba ligera, esa excitación neural persiste. Tus muñecas anticipan mayor resistencia, por lo que la cuerda para saltar fina gira con más soltura y acelera la cadencia."
+      ],
+      "bullets": [
+        "Transferencia de velocidad: facilita encadenar saltos dobles tras bloques de 450 g.",
+        "Simetría de giro: el cable pesado corrige manos desiguales antes del fino.",
+        "Densidad metabólica: combina fuerza muscular con picos aeróbicos sostenidos."
+      ]
+    },
+    {
+      "id": "como-estructurar-el-cambio-paso-a-paso",
+      "heading": "Cómo alternar cuerda ligera y pesada paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Respeta siempre el orden de carga: empieza el par con el cable pesado y continúa con el ligero. Invertir esa secuencia fatiga la coordinación antes del trabajo rápido.",
+        "Prepara ambos cables antes de iniciar el reloj con la misma longitud efectiva para que el punto de impacto en el suelo no cambie durante la transición."
+      ],
+      "bullets": [
+        "Paso 1 — Calentamiento (4 min): 3 rondas suaves con comba ligera.",
+        "Paso 2 — Bloque pesado (20–30 s): cable de 225–450 g y codos pegados al torso.",
+        "Paso 3 — Cambio rápido (15–25 s): sustituye la cuerda sin perder activación.",
+        "Paso 4 — Bloque ligero (30–45 s): prioriza la técnica de saltar la cuerda o pasos alternos."
+      ],
+      "callout": {
+        "label": "Regla de longitud equivalente",
+        "text": "Ajusta ambos cables al esternón al pisar el centro; cambiar de grosor y largo a la vez provoca tropiezos."
+      }
+    },
+    {
+      "id": "errores-habituales-al-combinar-cables",
+      "heading": "Errores habituales al mezclar pesos en un mismo entrenamiento",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente es alargar demasiado las series con la soga lastrada. Superar los cuarenta segundos con 450 gramos o un kilo agota los antebrazos y arruina el control fino en el bloque rápido.",
+        "También perjudica saltar desde una diferencia de masa extrema sin rodamientos estables, o elevar demasiado los pies con la comba fina por inercia mental del lastre."
+      ],
+      "bullets": [
+        "Superar 45 s con 1 lb o más antes del tramo ligero.",
+        "Descansar más de 45 s en la transición y perder la potenciación.",
+        "Separar los codos al acelerar el cable fino.",
+        "Saltar sobre hormigón sin esterilla protectora."
+      ]
+    },
+    {
+      "id": "tabla-practica-progresion-cuatro-semanas",
+      "heading": "Tabla práctica de progresión para sesiones de contraste",
+      "level": 2,
+      "paragraphs": [
+        "Esta progresión organiza cuatro semanas con dos o tres sesiones semanales separadas por 48 horas. Empieza con 225 g frente a 115 g antes de introducir sogas de 450 g.",
+        "Mide tus saltos limpios en el tramo ligero. Si en la quinta serie tu cadencia cae más de un diez por ciento, consolida esa semana antes de subir el volumen."
+      ],
+      "table": {
+        "caption": "Progresión de 4 semanas en entrenamiento por contraste",
+        "headers": [
+          "Fase",
+          "Cables",
+          "Pesado / pausa / ligero",
+          "Pares",
+          "Descanso"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "225 g / 115 g",
+            "25 s / 25 s / 35 s",
+            "5",
+            "60 s"
+          ],
+          [
+            "Semana 2",
+            "225 g / 115 g",
+            "30 s / 20 s / 40 s",
+            "6",
+            "55 s"
+          ],
+          [
+            "Semana 3",
+            "450 g / 115 g",
+            "20 s / 20 s / 35 s",
+            "6",
+            "60 s"
+          ],
+          [
+            "Semana 4",
+            "450 g / 95 g",
+            "25 s / 15 s / 40 s",
+            "7",
+            "50 s"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor usar un sistema modular de cambio rápido o dos combas distintas?",
+      "answer": "Ambos enfoques funcionan bien, aunque ofrecen ventajas distintas según el descanso que busques. Un sistema modular con pinza rápida como Fast-Clip permite cambiar solo el cable en tres segundos manteniendo exactamente el mismo diámetro de agarre y la misma longitud. Usar dos combas independientes listas en el suelo evita cualquier manipulación mecánica en transiciones de cinco segundos, pero exige verificar antes que ambas tengan el mismo largo y empuñaduras cómodas."
+    },
+    {
+      "question": "¿Qué diferencia de peso conviene entre el cable pesado y el ligero?",
+      "answer": "La horquilla más equilibrada para aprovechar la potenciación post-activación sin perder coordinación sitúa el cable pesado entre el doble y el cuádruple del cable ligero. Por ejemplo, combinar una soga de 225 gramos (1/2 lb) o 450 gramos (1 lb) con una comba rápida de 95 a 115 gramos genera un contraste claro en hombros y muñecas. Saltar directamente desde sogas de más de un kilo hacia cables ultrafinos suele deformar el ritmo."
+    },
+    {
+      "question": "¿Sirve alternar cable ligero y pesado para mejorar los double unders?",
+      "answer": "Sí, siempre que los bloques con cable lastrado sean breves y no agoten los flexores de la muñeca. Hacer series de veinte segundos con un cable de 225 o 450 gramos obliga a mantener los codos pegados al costado y el giro firme desde el antebrazo. Al cambiar tras veinte segundos al cable fino de acero, resulta mucho más sencillo percibir el punto exacto de aceleración en cada salto doble."
+    },
+    {
+      "question": "¿Cuántas veces por semana conviene hacer entrenamiento por contraste con comba?",
+      "answer": "Para la mayoría de practicantes de nivel intermedio, dos o tres sesiones semanales resultan suficientes para ganar velocidad, resistencia de tren superior y eficiencia cardiovascular sin sobrecargar gemelos ni tendón de Aquiles. Si además realizas entrenamiento de fuerza o carrera el mismo día, limita el trabajo por contraste a cinco pares de series bien ejecutados y utiliza una esterilla de caucho sobre superficies rígidas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-con-peso-lastre",
+    "mejores-sogas-pesadas-battle-jump-rope",
+    "velites-earth-2-0",
+    "crossrope-get-lean-set",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

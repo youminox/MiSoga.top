@@ -1,0 +1,240 @@
+{
+  "id": 156,
+  "slug": "ajustar-longitud-segun-grosor-suela-zapatillas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Cómo Influye el Grosor de la Suela de tus Zapatillas en el Largo",
+  "metaDescription": "Guía técnica en español sobre ajustar comba segun grosor suela zapatillas: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "ajustar comba segun grosor suela zapatillas",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver ajustar comba segun grosor suela zapatillas con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Ajuste de precisión (Cardio, Boxeo y Cross Training)",
+    "cableDiameter": "2,0 mm – 5,0 mm (acero recubierto o PVC ajustable)",
+    "handleMaterial": "Cabezal con bloqueo rápido snap-lock o tornillo prisionero",
+    "surfaceNote": "Mide siempre con tu calzado de sesión y conserva 3 cm de reserva"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1231,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar la comba según el grosor de la suela de tus zapatillas, añade 2 centímetros de cable total por cada 10 milímetros extra de suela en el antepié (1 cm por lado). Pasar de calzado plano de boxeo a zapatillas de running amortiguadas eleva tus muñecas entre 1,5 y 2,5 cm, exigiendo alargar la cuerda entre 3 y 5 cm para evitar tropiezos.",
+  "comparisonTable": {
+    "caption": "Compensación recomendada según el perfil de suela del calzado",
+    "headers": [
+      "Tipo de zapatilla",
+      "Suela antepié",
+      "Diferencia",
+      "Ajuste cable",
+      "Riesgo sin ajuste"
+    ],
+    "rows": [
+      [
+        "Minimalista / Boxeo",
+        "6 – 12 mm",
+        "-10 mm",
+        "-2 cm total",
+        "Rebote fuerte delante"
+      ],
+      [
+        "Cross Training",
+        "16 – 22 mm",
+        "Base (0 mm)",
+        "Medida neutra",
+        "Referencia estable"
+      ],
+      [
+        "Running diario",
+        "26 – 32 mm",
+        "+10 mm",
+        "+2 a +3 cm",
+        "Roce en punteras"
+      ],
+      [
+        "Maximalista / Carbono",
+        "36 – 42 mm",
+        "+20 mm",
+        "+4 a +5 cm",
+        "Tropiezos y tensión"
+      ],
+      [
+        "Plantilla ortopédica",
+        "+5 a +8 mm",
+        "+6 mm",
+        "+1 a +1,5 cm",
+        "Poco margen arriba"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Boxer 5mm",
+      "badge": "Ajuste rápido sin cortar",
+      "bestFor": "Alternar calzado plano de gimnasio y running amortiguado sin cortar dos cables",
+      "category": "Comba de PVC ajustable para boxeo y cardio",
+      "cableMaterial": "PVC 5,0 mm con núcleo textil anti-estiramiento",
+      "bearingType": "Eje directo con casquillo de baja fricción",
+      "priceRange": "18 € – 29 €",
+      "keySpecs": [
+        "Cordón de 3,05 m regulable sin herramientas",
+        "Sistema snap-lock interno en ambos mangos",
+        "Mangos de polímero irrompible de 14 cm"
+      ],
+      "pros": [
+        "Suma o resta 2 cm en segundos al cambiar de calzado",
+        "Alta resistencia sobre asfalto, caucho o tarima"
+      ],
+      "cons": [
+        "Más lenta en saltos dobles que un acero de 2 mm",
+        "Conviene recortar si sobran más de 12 cm"
+      ],
+      "analysis": "Cuando alternas zapatillas planas de sala y calzado amortiguado de calle, depender de un cable de acero cortado al límite resulta poco práctico en la mochila. La Elite SRS Boxer 5mm resuelve ese desajuste gracias al cierre snap-lock alojado dentro de sus mangos irrompibles de 14 cm: solo tienes que deslizar el clip interno a lo largo del cordón de PVC de 5,0 mm para ganar o recoger entre 2 y 4 cm en cuestión de segundos sin llaves ni cortacables. Su núcleo textil interno impide que la soga se estire con el uso diario y entrega una respuesta clara al rozar el suelo bajo la suela. Si aún combinas sesiones de entrenamiento comba cardio con trabajo técnico de pies, te permite validar cada cambio de calzado antes de realizar el corte definitivo.",
+      "queryES": "Elite SRS Boxer 5mm comba saltar",
+      "queryUS": "Elite SRS Boxer 5mm jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-grosor-suela-cambia-largo-cable",
+      "heading": "Por qué el grosor de la suela altera el arco efectivo",
+      "level": 2,
+      "paragraphs": [
+        "Al cambiar de zapatillas modificas la distancia entre tus muñecas y el suelo. Cuando sumas altura bajo la planta, tu cuerpo asciende, pero el arco de la cuerda para saltar debe seguir rozando bajo la suela.",
+        "Ese desnivel se duplica en el recorrido total de la soga porque afecta al tramo que baja y al que sube. Elevar el pie 1,5 cm exige unos 3 cm extra de longitud para conservar el margen sobre cabeza y punteras."
+      ],
+      "bullets": [
+        "La altura del antepié define el espacio libre bajo los metatarsos.",
+        "Las mediasuelas blandas ceden al caer y restan holgura al despegar.",
+        "Las suelas con tacos gruesos amplían el volumen frontal y provocan enganches."
+      ]
+    },
+    {
+      "id": "diferencias-segun-tipo-zapatilla",
+      "heading": "Cuántos centímetros ajustar según tu calzado deportivo",
+      "level": 2,
+      "paragraphs": [
+        "Una bota de boxeo o zapatilla minimalista sitúa los metatarsos entre 6 y 12 mm del suelo, frente a los 18–22 mm de un modelo de Cross Training.",
+        "Al pasar a calzado running de 30–42 mm o añadir plantillas ortopédicas, una comba calibrada al límite queda corta al instante y fuerza flexión de rodillas."
+      ],
+      "callout": {
+        "label": "Regla práctica de taller",
+        "text": "Por cada 10 mm extra en el antepié, suma 2 cm al largo total del cable (1 cm por lado) o baja las muñecas 1 cm junto a la cadera."
+      }
+    },
+    {
+      "id": "protocolo-reajuste-paso-a-paso",
+      "heading": "Paso a paso para recalibrar tu comba al cambiar de suela",
+      "level": 2,
+      "paragraphs": [
+        "Calza el par exacto de la sesión con sus calcetines o plantillas habituales. Pisa el centro de la cuerda con un pie bajo el arco plantar, pega los codos al tronco y revisa la altura del tope.",
+        "Desplaza un único tope dejando 3 cm de reserva detrás del prisionero o snap-lock. Haz tres series de prueba confirmando que el cable roza el piso 20–30 cm delante de las puntas."
+      ],
+      "bullets": [
+        "Mide sobre la superficie real: tarima, caucho o tapete.",
+        "Ajusta primero 1 cm por extremo antes de mover los brazos.",
+        "Verifica tras 40 simples y 15 dobles que no roza las punteras."
+      ]
+    },
+    {
+      "id": "errores-habituales-alternar-calzado",
+      "heading": "Errores habituales al alternar calzado y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es cortar un cable nuevo usando zapatillas gruesas y luego saltar descalzo o con suela plana. Perder 2 cm de altura hace que la soga rebote fuerte contra tus espinillas.",
+        "También estropea la tecnica saltar la cuerda encoger los hombros para compensar un cable corto en lugar de soltar tope; esa tensión sobrecarga los trapecios y frena el ritmo."
+      ],
+      "callout": {
+        "label": "Efecto del tapete",
+        "text": "Una esterilla de 6 mm no cambia el largo necesario frente a tus zapatillas, porque ambos apoyan sobre el mismo plano; solo cuenta la altura entre pie y suelo."
+      }
+    },
+    {
+      "id": "matriz-progresion-ajuste-suela",
+      "heading": "Tabla práctica de progresión si alternas dos pares",
+      "level": 2,
+      "paragraphs": [
+        "Si combinas zapatillas minimalistas y calzado amortiguado cada semana, evita apretar el mismo prisionero a diario sobre el PVC. Usa dos cables dedicados o regula la altura de muñeca según el margen.",
+        "Esta matriz resume cómo estabilizar tu entrenamiento comba cardio sin fatigar los extremos del cable."
+      ],
+      "table": {
+        "caption": "Progresión recomendada para cambios de suela sin dañar el cable",
+        "headers": [
+          "Escenario",
+          "Cambio de suela",
+          "Estrategia",
+          "Holgura tras tope",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "Inicio (1 par)",
+            "0 mm (estable)",
+            "Tope a la axila",
+            "4 – 5 cm",
+            "Margen amplio inicial"
+          ],
+          [
+            "Plana a running",
+            "+12 a +20 mm",
+            "Soltar 1,5–2 cm/lado",
+            "3 cm mínimos",
+            "Evitar enganches"
+          ],
+          [
+            "Alternar 2 pares",
+            "±15 mm habituales",
+            "2 cables etiquetados",
+            "3 cm + tapón",
+            "Sin daño en mordida"
+          ],
+          [
+            "Double Unders",
+            "±8 mm ocasional",
+            "Muñeca ±1 cm sin cortar",
+            "2,5 – 3 cm",
+            "Cadencia constante"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto debo alargar la comba si paso de calzado plano a running?",
+      "answer": "Al cambiar de zapatillas planas de boxeo o gimnasio (10 a 18 mm en antepié) a un modelo running amortiguado (30 a 40 mm), añade entre 3 y 5 centímetros al largo total del cable. Como referencia rápida, suma 2 cm de cuerda total por cada centímetro adicional de grosor en la suela para mantener limpio el paso bajo las punteras."
+    },
+    {
+      "question": "¿Puedo saltar descalzo con la misma cuerda ajustada para zapatillas?",
+      "answer": "Solo si bajas ligeramente las muñecas hacia la cadera o tenías un margen amplio previo, aunque notarás la cuerda entre 3 y 5 cm más larga de lo ideal. Ese sobrante golpea con fuerza la esterilla y rebota de forma errática hacia las piernas. Si entrenas descalzo con frecuencia, usa un cable específico más corto o recoge 1,5 cm por lado en una comba de clip rápido."
+    },
+    {
+      "question": "¿Importa más el grosor del talón o el del antepié al medir?",
+      "answer": "Determina el ajuste el grosor del antepié (zona de metatarsos), ya que al saltar te impulsas y aterrizas sobre la parte delantera del pie mientras los talones apenas rozan el suelo. No obstante, un drop elevado de 10 a 12 mm también sube ligeramente tu estatura efectiva en reposo cuando pisas el cable con el pie plano para comprobar la referencia inicial."
+    },
+    {
+      "question": "¿Qué solución es mejor si entreno con dos pares de zapatillas distintos?",
+      "answer": "En combas de velocidad con cable de acero recubierto, la solución más duradera es tener dos cables cortados y etiquetados para cada par de zapatillas, evitando marcar o fatigar el PVC en la misma zona cada semana. Si prefieres entrenar con un único equipo ligero en la mochila, una cuerda de PVC con bloqueo snap-lock permite reajustar esos 2 o 3 cm en segundos sin herramientas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

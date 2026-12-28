@@ -1,0 +1,240 @@
+{
+  "id": 252,
+  "slug": "saltar-cuerda-mejorar-salto-vertical-baloncesto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temporizadores-calzado-proteccion",
+  "title": "Pliometría de Cuerda para Aumentar el Salto Vertical en Baloncesto y Vóley",
+  "metaDescription": "Guía técnica en español sobre mejorar salto vertical baloncesto saltando cuerda: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "mejorar salto vertical baloncesto saltando cuerda",
+  "secondaryKeywords": [
+    "temporizadores calzado proteccion",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver mejorar salto vertical baloncesto saltando cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Pliometría reactiva para baloncesto y voleibol",
+    "cableDiameter": "2,5 mm a 4,0 mm (acero recubierto o PVC ligero)",
+    "handleMaterial": "Aluminio o polímero ergonómico con doble rodamiento",
+    "surfaceNote": "Parqué de cancha, tarima flotante o alfombrilla de caucho de 6–8 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 987,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mejorar el salto vertical en baloncesto saltando cuerda debes trabajar en ráfagas pliométricas breves de 10 a 15 segundos con descansos completos de 60 a 90 segundos, buscando contactos en el suelo inferiores a 200 milisegundos. La comba entrena la rigidez elástica del tendón de Aquiles y la reactividad del tobillo, complementando las sentadillas pesadas para despegar más rápido en rebotes, bloqueos y batidas.",
+  "comparisonTable": {
+    "caption": "Variantes pliométricas con cuerda para saltar y su transferencia directa a la cancha",
+    "headers": [
+      "Ejercicio con cuerda",
+      "Tiempo de contacto",
+      "Altura de vuelo",
+      "Estímulo principal",
+      "Transferencia en cancha"
+    ],
+    "rows": [
+      [
+        "Pogos reactivos (pies juntos)",
+        "< 160 ms",
+        "4–6 cm",
+        "Rigidez de Aquiles y gemelo",
+        "Segundo salto en rebote ofensivo"
+      ],
+      [
+        "Saltos dobles explosivos",
+        "160–190 ms",
+        "15–22 cm",
+        "Potencia vertical concéntrica",
+        "Bloqueo en red y elevación en tiro"
+      ],
+      [
+        "Rebote unilateral alterno",
+        "< 180 ms",
+        "5–8 cm",
+        "Estabilidad a una pierna",
+        "Entrada en bandeja con batida a un pie"
+      ],
+      [
+        "Slalom lateral rápido",
+        "170–200 ms",
+        "3–6 cm",
+        "Reactividad en plano frontal",
+        "Cierre defensivo y cambio de dirección"
+      ],
+      [
+        "Sprints de velocidad 2,5 mm",
+        "< 150 ms",
+        "2–3 cm",
+        "Frecuencia neuromuscular",
+        "Activación rápida antes del partido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gymboss Classic",
+      "badge": "Control de Descanso Pliométrico",
+      "bestFor": "Jugadores de baloncesto y vóley que necesitan medir ráfagas cortas de 10–15 segundos y pausas completas sin mirar el móvil",
+      "category": "Temporizador de intervalos portátil",
+      "cableMaterial": "Carcasa de polímero resistente a impactos (55 × 44 × 14 mm)",
+      "bearingType": "Alerta por vibración en clip + pitido audible",
+      "priceRange": "20 € – 32 € / $20 – $28 USD",
+      "keySpecs": [
+        "2 intervalos (2 s – 99 min)",
+        "Vibración + pitido",
+        "Peso 35 g con clip",
+        "1 pila AAA"
+      ],
+      "pros": [
+        "Permite fijar series exactas de 12 s de máxima potencia y 60 s de pausa",
+        "Su vibración en la cintura evita interrumpir la postura mirando pantallas",
+        "Muy ligero (35 g) y estable al saltar sobre parqué o esterilla"
+      ],
+      "cons": [
+        "Solo memoriza un programa de dos intervalos a la vez",
+        "Pantalla monocroma sin retroiluminación en pistas poco iluminadas"
+      ],
+      "analysis": "El mayor error al intentar mejorar el salto vertical con la cuerda para saltar consiste en convertir la sesión en diez minutos continuos de cardio lento, lo que fatiga el sistema nervioso y aplana la potencia del despegue. El Gymboss Classic resuelve este problema de raíz porque automatiza los bloques de trabajo neuromuscular al segundo. Con un tamaño compacto de 55 × 44 × 14 mm y apenas 35 gramos, se fija a la cinturilla del pantalón mediante su clip trasero sin rebotar durante saltos dobles o rebotes unilaterales. Basta programar 12 o 15 segundos de ejecución máxima seguidos de 60 a 75 segundos de recuperación real para preservar la calidad de cada contacto. Su aviso dual por pitido y vibración resulta especialmente práctico en pabellones ruidosos o cuando entrenas con auriculares, manteniendo la vista al frente y la mecánica intacta.",
+      "queryES": "Gymboss Classic Interval Timer",
+      "queryUS": "Gymboss Classic Interval Timer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-del-salto-vertical-y-comba",
+      "heading": "Biomecánica del salto vertical: qué aporta la cuerda frente a las pesas",
+      "level": 2,
+      "paragraphs": [
+        "El salto vertical en baloncesto y voleibol combina fuerza máxima con velocidad de transmisión elástica. Las sentadillas pesadas o el peso muerto elevan tu techo de fuerza lenta, pero en un partido rara vez dispones de medio segundo para flexionarte por completo antes de puntear un rebote o cerrar un bloqueo en la red.",
+        "Ahí entra la técnica para saltar la cuerda orientada a pliometría rápida. Cada bote por debajo de 200 milisegundos exige que el complejo sóleo-gemelo y el tendón de Aquiles actúen como un muelle rígido mediante el ciclo de estiramiento-acortamiento (CEA) rápido, reduciendo la pérdida de energía al apoyar el metatarso."
+      ],
+      "bullets": [
+        "CEA lento (> 250 ms): propio de batidas profundas o saltos desde parado.",
+        "CEA rápido (< 200 ms): entrenado con la comba para segundos saltos consecutivos.",
+        "Sinergia real: la fuerza en gimnasio aporta empuje y la soga acelera la salida."
+      ],
+      "callout": {
+        "label": "Regla de potencia",
+        "text": "Si entrenas pliometría para saltar más alto, la calidad de cada contacto manda sobre la sudoración. En cuanto notes que el tiempo en el suelo se alarga o los talones golpean el parqué, termina la serie."
+      }
+    },
+    {
+      "id": "tecnica-pliometrica-paso-a-paso",
+      "heading": "Cómo ejecutar la pliometría con soga paso a paso sin desperdiciar energía",
+      "level": 2,
+      "paragraphs": [
+        "No basta con girar la comba rápido mientras flexionas las rodillas en exceso. Para transferir el gesto al rebote o al remate, el cuerpo debe comportarse como un cilindro tenso desde la cadera hasta el antepié, dejando que el movimiento nazca en los tobillos y en las muñecas.",
+        "Antes de tocar el suelo, realiza una ligera dorsiflexión llevando la punta del pie hacia la tibia. Ese gesto activa los reflejos miotáticos del gemelo milisegundos antes del impacto y genera un despegue seco y silencioso."
+      ],
+      "bullets": [
+        "Ajuste del cable: pisa el centro de la cuerda y coloca los mangos bajo las axilas.",
+        "Postura de columna: abdomen activo, mirada horizontal y codos pegados al torso.",
+        "Contacto breve: apoya solo el tercio delantero del pie evitando que el talón caiga.",
+        "Respiración controlada: exhala corto en cada ráfaga y camina durante la pausa."
+      ]
+    },
+    {
+      "id": "temporizadores-calzado-y-proteccion-articular",
+      "heading": "Temporizadores, calzado y protección articular para no frenar por sobrecarga",
+      "level": 2,
+      "paragraphs": [
+        "Un bloque de pliometría mal dosificado sobrecarga el tendón de Aquiles y el tendón rotuliano en cuestión de días. Usar temporizadores, calzado y protección articular adecuados marca la diferencia entre ganar centímetros de vuelo o sufrir periostitis tibial a mitad de temporada.",
+        "Evita saltar sobre asfalto u hormigón desnudo con zapatillas desgastadas. Prioriza parqué deportivo, suelo de caucho o una alfombrilla densa de 6 a 8 mm que absorba la microvibración sin hundirse, y utiliza zapatillas de cancha con buena estabilidad lateral o plantillas técnicas que respeten la respuesta elástica del antepié."
+      ],
+      "bullets": [
+        "Superficie recomendada: parqué de baloncesto, tarima o esterilla firme de caucho.",
+        "Control de tiempos: usa intervalos de 10–15 s con descansos de 60–90 s.",
+        "Señal de alerta: rigidez matutina persistente en el Aquiles exige bajar el volumen."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-progresion-cuatro-semanas",
+      "heading": "Errores habituales que estancan el despegue y progresión de 4 semanas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al mezclar entrenamiento de comba, cardio y salto vertical es acumular miles de repeticiones fatigosas el mismo día de cancha. El sistema nervioso central necesita estímulos breves de máxima intención, nunca fatiga crónica.",
+        "Tampoco conviene elegir sogas pesadas de un kilo para buscar velocidad reactiva; un cable demasiado lento obliga a encoger las rodillas en el aire. Empieza con una cuerda de PVC de 4 mm o acero recubierto de 2,5 mm y respeta la progresión semanal."
+      ],
+      "bullets": [
+        "Patear los talones atrás: rompe la rigidez del tobillo y atrasa el siguiente apoyo.",
+        "Descansar solo 15 segundos: convierte la pliometría explosiva en resistencia aeróbica.",
+        "Encadenar días consecutivos: deja al menos 48 horas entre sesiones de máxima reactividad."
+      ],
+      "table": {
+        "caption": "Progresión técnica de 4 semanas para salto vertical (2 sesiones por semana)",
+        "headers": [
+          "Semana",
+          "Series y trabajo",
+          "Descanso entre series",
+          "Patrón técnico",
+          "Contactos totales"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "6 × 10 s",
+            "60 s completos",
+            "Pogos bajos a pies juntos",
+            "140–170 contactos"
+          ],
+          [
+            "Semana 2",
+            "7 × 12 s",
+            "60–75 s completos",
+            "Pogos + 2 saltos dobles al final",
+            "190–220 contactos"
+          ],
+          [
+            "Semana 3",
+            "8 × 12 s",
+            "75 s completos",
+            "Rebote unilateral alterno (4+4)",
+            "210–250 contactos"
+          ],
+          [
+            "Semana 4",
+            "8 × 15 s",
+            "90 s completos",
+            "Saltos dobles y slalom explosivo",
+            "240–280 contactos"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto se tarda en mejorar el salto vertical en baloncesto saltando la cuerda?",
+      "answer": "La mayoría de jugadores nota piernas más reactivas y un segundo salto más rápido en rebotes tras tres o cuatro semanas entrenando dos veces por semana. Las ganancias medibles en centímetros de salto vertical suelen consolidarse entre las semanas seis y ocho, especialmente cuando combinas las ráfagas cortas con comba junto a un programa progresivo de fuerza para cuádriceps, glúteos y cadena posterior."
+    },
+    {
+      "question": "¿Qué cuerda es mejor para entrenar el salto vertical: acero fino, PVC o lastrada?",
+      "answer": "Para pliometría reactiva en baloncesto y vóley, una cuerda de acero recubierto de 2,5 mm o una soga de PVC técnico de 4 mm ofrecen la mejor relación entre velocidad de giro y control. Los cables de velocidad facilitan los saltos dobles explosivos con mínimo esfuerzo de hombros, mientras que las sogas muy pesadas frenan la cadencia y desvían el enfoque hacia la resistencia muscular del tren superior."
+    },
+    {
+      "question": "¿Conviene saltar la cuerda antes o después de las pesas o del entrenamiento en cancha?",
+      "answer": "La pliometría de máxima intención debe ir al principio de la sesión, justo después de un calentamiento articular de cinco a ocho minutos y antes de levantar cargas pesadas o jugar partidos largos. Cuando el sistema nervioso está fresco, reclutas más fibras rápidas y mantienes tiempos de contacto cortos. Si la colocas al final tras dos horas de cancha, la fatiga deteriora la técnica y eleva el riesgo de lesión."
+    },
+    {
+      "question": "¿Puedo hacer esta rutina si tengo molestias leves en rodillas o espinillas?",
+      "answer": "Si sientes dolor agudo en el tendón rotuliano, el Aquiles o las tibias, detén los impactos altos y prioriza trabajo isométrico y fortalecimiento excéntrico de gemelo y sóleo antes de retomar la soga. Cuando regreses, limita los primeros bloques a cuatro series de ocho segundos sobre parqué o alfombrilla de caucho de 7 mm, usa calzado con buena amortiguación y evita por completo el cemento duro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-temporizadores-intervalos-boxeo-hiit",
+    "mejores-plantillas-proteccion-articular-saltar",
+    "gymboss-classic-interval-timer",
+    "cuantas-calorias-se-queman-saltando-la-cuerda",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

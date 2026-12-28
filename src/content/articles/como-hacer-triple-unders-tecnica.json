@@ -1,0 +1,216 @@
+{
+  "id": 57,
+  "slug": "como-hacer-triple-unders-tecnica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Cómo Hacer Triple Unders: Altura, Velocidad de Muñeca y Cable",
+  "metaDescription": "Guía técnica en español sobre como hacer triple unders tecnica crossfit: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "como hacer triple unders tecnica crossfit",
+  "secondaryKeywords": [
+    "cuerdas velocidad crossfit",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como hacer triple unders tecnica crossfit con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cross Training avanzado, potencia reactiva y triple giro",
+    "cableDiameter": "1,8 mm – 2,5 mm (acero desnudo o recubierto fino)",
+    "handleMaterial": "Aluminio ligero (13 – 14 cm) con doble rodamiento",
+    "surfaceNote": "Caucho de box o esterilla de goma para conservar cable y tendones"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1278,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dominar como hacer triple unders tecnica crossfit necesitas combinar un salto vertical reactivo de 15 a 20 cm, un giro explosivo de muñecas por encima de 220 revoluciones por minuto y un cable fino bien ajustado. Mantén los codos pegados a las costillas, aterriza sobre los metatarsos con rodillas casi extendidas y entrena progresiones de triple palmada aérea antes de encadenar repeticiones.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de progresión en 5 fases hacia los triple unders continuos",
+    "headers": [
+      "Fase",
+      "Ejercicio clave",
+      "Altura de salto",
+      "Velocidad de giro",
+      "Objetivo técnico"
+    ],
+    "rows": [
+      [
+        "1. Base DU",
+        "30 double unders limpios",
+        "8 – 10 cm",
+        "150 – 160 rpm",
+        "Rebote elástico y codos pegados"
+      ],
+      [
+        "2. Potencia aérea",
+        "Saltos pogo altos sin comba",
+        "16 – 20 cm",
+        "Sin giro",
+        "Despegue rápido desde el metatarso"
+      ],
+      [
+        "3. Timing 3x",
+        "Penguin taps triples",
+        "16 – 20 cm",
+        "3 toques en vuelo",
+        "Completar 3 palmadas antes de caer"
+      ],
+      [
+        "4. Transición",
+        "3 DU + 1 triple under",
+        "Alternar 9 / 18 cm",
+        "Pico > 220 rpm",
+        "Acelerar muñeca en el último salto"
+      ],
+      [
+        "5. Serie TU",
+        "Triples encadenados (3–10)",
+        "15 – 18 cm",
+        "220 – 250 rpm",
+        "Aterrizaje suave sin encoger piernas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picsil Bee Rope",
+      "badge": "Control en progresión",
+      "bestFor": "Atletas de Cross Training que dominan double unders y construyen el timing de triple giro",
+      "category": "Comba de velocidad de doble rodamiento",
+      "cableMaterial": "Acero trenzado de 2,5 mm recubierto de PVC",
+      "bearingType": "Doble rodamiento axial de alta fluidez",
+      "priceRange": "29 € – 39 € / $32 – $42 USD",
+      "keySpecs": [
+        "Cable de acero recubierto de 2,5 mm (3,00 m)",
+        "Mangos de aluminio ligero de 14 cm",
+        "Sistema de autoajuste sin llave Allen",
+        "Doble rodamiento sellado sin holgura lateral"
+      ],
+      "pros": [
+        "El cable de 2,5 mm da referencia táctil clara en giros triples",
+        "Autoajuste rápido para acortar la cuerda según postura"
+      ],
+      "cons": [
+        "Cable más pesado que un filamento desnudo de 1,8 mm",
+        "Requiere goma o esterilla para no dañar el PVC"
+      ],
+      "analysis": "Dar el salto de los dobles a los triples exige una comba sin holguras axiales y con respuesta inmediata en cada cambio de ritmo. Aunque en competición avanzada muchos atletas usan cables desnudos de 1,5 mm a 1,8 mm, aprender el compás del tercer cruce con un filamento tan ligero suele provocar pérdida de referencia aérea y latigazos frecuentes. La Picsil Bee Rope resuelve esa etapa intermedia con un cable de acero recubierto de 2,5 mm que transmite con claridad dónde se encuentra la cuerda para saltar durante la aceleración máxima de muñeca. Sus mangos de aluminio de 14 cm montan doble rodamiento de rotación concéntrica y un bloqueo interno sin llave Allen, ideal para acortar dos o tres centímetros el largo en segundos a medida que compactas la posición de brazos.",
+      "queryES": "Picsil Bee Rope comba velocidad",
+      "queryUS": "Picsil Bee Rope speed jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-altura-velocidad-triple-unders",
+      "heading": "Física del triple under: altura de salto y velocidad de muñeca",
+      "level": 2,
+      "paragraphs": [
+        "Entender como hacer triple unders tecnica crossfit exige equilibrar tiempo de vuelo y velocidad angular. Mientras un salto doble despega de 8 a 10 centímetros, el triple giro requiere subir entre 15 y 20 centímetros para ganar décimas en el aire.",
+        "Ese margen solo rinde si las muñecas superan las 220 revoluciones por minuto con un giro compacto frente a la cadera, nacido en antebrazo y dedos."
+      ],
+      "bullets": [
+        "Mantén el tronco erguido y mirada fija al frente.",
+        "Impulsa desde tobillos y gemelos con apoyo breve.",
+        "Acelera las muñecas justo al despegar las punteras."
+      ]
+    },
+    {
+      "id": "eleccion-cable-longitud-y-agarre",
+      "heading": "Longitud exacta, diámetro del cable y agarre de los mangos",
+      "level": 2,
+      "paragraphs": [
+        "Una soga larga pierde velocidad periférica y rebota contra el suelo antes de completar la tercera vuelta. Pisa el centro del cable con un pie: la unión con el mango debe quedar entre el pecho y el esternón.",
+        "Para aprender el compás conviene un cable recubierto de 2,0 a 2,5 mm por su tacto claro. Con el ritmo fijado, el acero o nailon de 1,5 a 1,8 mm reduce la resistencia al aire."
+      ],
+      "bullets": [
+        "Usa mangos ligeros con doble rodamiento axial fluido.",
+        "Sujeta con pulgar e índice firmes sin tensar dedos.",
+        "Acorta la comba uno o dos centímetros al cerrar codos."
+      ],
+      "callout": {
+        "label": "Ajuste del cable",
+        "text": "Si el cable golpea el suelo por delante de las punteras en la segunda o tercera vuelta, sobra longitud. Acórtalo de un centímetro en un centímetro antes de forzar más las muñecas."
+      }
+    },
+    {
+      "id": "progresion-paso-a-paso-triple-giro",
+      "heading": "Progresión técnica en cuatro pasos para tu primer triple under",
+      "level": 2,
+      "paragraphs": [
+        "Antes de buscar el triple giro, consolida series limpias de 40 a 50 double unders sin romper la postura. Esa base asegura codos pegados al torso y rebote elástico en metatarso.",
+        "Dedica ocho minutos frescos al inicio a disociar altura y muñeca: empieza con saltos pogo altos, pasa a triples palmadas aéreas en los muslos y añade un triple tras tres dobles."
+      ],
+      "bullets": [
+        "Pogo jumps altos: 4 × 12 saltos con rodillas rectas.",
+        "Triple penguin taps: tres palmadas en vuelo antes de caer.",
+        "Ciclo 3 DU + 1 TU: acelera en el cuarto despegue."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-triple-unders",
+      "heading": "Errores habituales que frenan la tercera vuelta de la comba",
+      "level": 2,
+      "paragraphs": [
+        "El error más común es encoger rodillas al pecho o patear hacia atrás para ganar espacio. Aunque pase el primer salto, caer flexionado corta el reflejo elástico e impide encadenar el segundo.",
+        "También frena mucho separar los codos en cruz al apretar la cuerda para saltar. Abrir brazos acorta la altura útil del arco y provoca enganches en punteras en la tercera vuelta."
+      ],
+      "bullets": [
+        "Apunta las punteras hacia abajo durante el vuelo.",
+        "Gira ambas manos simétricas junto a la cadera.",
+        "Evita inclinar el torso hacia delante bajo fatiga."
+      ],
+      "callout": {
+        "label": "Diagnóstico rápido",
+        "text": "Si la soga golpea los talones, flexionas piernas o caes tarde. Si choca en las punteras en el tercer cruce, estás abriendo codos o frenando la muñeca."
+      }
+    },
+    {
+      "id": "programacion-carga-y-cuidado-tendones",
+      "heading": "Dosificación semanal, superficie y protección del tendón de Aquiles",
+      "level": 2,
+      "paragraphs": [
+        "Al multiplicar la altura del salto, la carga sobre el tendón de Aquiles y la fascia plantar crece frente a los saltos dobles. Entrena este gesto en bloques breves sin fatiga.",
+        "Limita la práctica a dos o tres días por semana en tandas de 1 a 5 repeticiones tras calentar tobillos. Salta sobre caucho o esterilla para absorber impacto y cuidar el cable."
+      ],
+      "bullets": [
+        "Calienta con elevaciones de gemelo y movilidad de tobillo.",
+        "Corta la serie si pierdes reactividad o notas sóleos cargados.",
+        "Alterna sesiones técnicas con saltos simples o bóxer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos double unders necesito hacer antes de intentar triple unders?",
+      "answer": "Como referencia práctica de entrenamiento, conviene encadenar entre 40 y 50 double unders seguidos sin tropezar, aterrizando suave sobre los metatarsos y manteniendo ambos codos junto a las costillas. Si todavía doblas las rodillas en los saltos dobles o pierdes simetría entre ambas muñecas pasado el salto veinte, aumentar la velocidad para intentar un tercer giro solo consolidará malos hábitos posturales y multiplicará los latigazos."
+    },
+    {
+      "question": "¿Qué grosor de cable es mejor para hacer triple unders?",
+      "answer": "Para entrenar la coordinación inicial del triple giro funciona muy bien un cable de acero recubierto en PVC de entre 2,0 mm y 2,5 mm, ya que aporta suficiente peso para sentir el arco sobre la cabeza. Cuando ya completas series de tres a cinco repeticiones fluidas, puedes cambiar a un cable desnudo o recubierto fino de 1,5 mm a 1,8 mm para maximizar la velocidad."
+    },
+    {
+      "question": "¿Por qué me tropiezo en el tercer giro aunque salte muy alto?",
+      "answer": "Saltar alto no basta si encojes las piernas, separas las manos del cuerpo o desaceleras la muñeca tras el segundo pase. Cuando los codos se abren hacia fuera en pleno vuelo, la altura útil de la cuerda disminuye justo cuando llega el tercer cruce. Mantén las piernas largas en el aire y aplica un impulso continuo de muñeca en las tres vueltas."
+    },
+    {
+      "question": "¿Es más corto el cable para triple unders que para double unders?",
+      "answer": "Por lo general sí, entre uno y tres centímetros más corto que tu medida habitual de saltos simples o dobles. Al compactar más los codos junto al tronco para acelerar la rotación por encima de 220 revoluciones por minuto, una cuerda larga golpea el suelo y pierde velocidad. Ajusta la longitud progresivamente pisando el centro hasta que alcance la zona media del esternón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

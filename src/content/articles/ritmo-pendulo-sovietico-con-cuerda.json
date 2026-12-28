@@ -1,0 +1,210 @@
+{
+  "id": 59,
+  "slug": "ritmo-pendulo-sovietico-con-cuerda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-boxeo-combate",
+  "title": "Paso del Péndulo Soviético con Cuerda: Desplazamiento y Balance",
+  "metaDescription": "Guía técnica en español sobre paso del pendulo boxeo con cuerda: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "paso del pendulo boxeo con cuerda",
+  "secondaryKeywords": [
+    "cuerdas boxeo combate",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver paso del pendulo boxeo con cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Boxeo estilo soviético, juego de pies y control pendular",
+    "cableDiameter": "4,5 mm – 5,0 mm (PVC macizo) o cuero engrasado",
+    "handleMaterial": "Polímero largo ergonómico (16 – 20 cm)",
+    "surfaceNote": "Practicar sobre tarima de madera, tatami firme o tapete de goma de 6 mm"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar el paso del péndulo en boxeo con cuerda, adopta tu guardia escalonada y balancea el peso de forma continua entre el metatarso delantero y el trasero al ritmo del giro. Mantén los codos pegados al tronco, rota únicamente desde las muñecas elevando los pies 2 o 3 cm y encadena avances y retrocesos lineales sin romper la línea media ni perder el equilibrio.",
+  "comparisonTable": {
+    "caption": "Progresión técnica para dominar el paso del péndulo soviético con cuerda",
+    "headers": [
+      "Fase",
+      "Patrón de apoyo",
+      "Cadencia",
+      "Volumen",
+      "Objetivo biomecánico"
+    ],
+    "rows": [
+      [
+        "1. Péndulo en sombra",
+        "Vaivén 60/40 en guardia",
+        "110–120 ppm",
+        "3 x 60 s",
+        "Automatizar rebote elástico sin cuerda"
+      ],
+      [
+        "2. Péndulo estático",
+        "Alterno pie adelantado/atrasado",
+        "120–130 rpm",
+        "4 x 45 s",
+        "Sincronizar muñecas con el vaivén"
+      ],
+      [
+        "3. Avance y retroceso",
+        "Paso lineal corto (10–15 cm)",
+        "125–140 rpm",
+        "4 x 60 s",
+        "Conservar guardia al entrar y salir"
+      ],
+      [
+        "4. Cambios de ángulo",
+        "Péndulo + pivote de 45°",
+        "130–145 rpm",
+        "3 x 2 min",
+        "Ajustar arco al girar la cadera"
+      ],
+      [
+        "5. Asaltos de combate",
+        "Péndulo libre + cambios",
+        "135–155 rpm",
+        "4 x 3 min",
+        "Sostener ritmo y desplazamiento continuo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Boxer 5mm PVC",
+      "badge": "Comba recomendada para péndulo",
+      "bestFor": "Boxeadores que entrenan desplazamiento pendular y necesitan sentir el arco sin perder fluidez",
+      "category": "Cuerda para saltar de PVC sólido",
+      "cableMaterial": "PVC macizo de 5,0 mm con cordón interno anti-estiramiento",
+      "bearingType": "Eje de giro directo sin holgura lateral",
+      "priceRange": "18 € – 26 € / $18 – $24 USD",
+      "keySpecs": [
+        "Cordón PVC de 5,0 mm",
+        "Mangos largos de 20 cm",
+        "Longitud 3,05 m con ajuste snap-lock"
+      ],
+      "pros": [
+        "Feedback táctil constante a cadencias medias",
+        "Mangos largos cómodos al desplazarse en guardia"
+      ],
+      "cons": [
+        "Se vuelve más rígida en invierno",
+        "No está pensada para récords de velocidad"
+      ],
+      "analysis": "Dominar el paso del péndulo en boxeo con cuerda exige una soga que transmita exactamente dónde viaja el arco mientras te desplazas adelante y atrás sobre el suelo. La Elite SRS Boxer 5mm PVC emplea un cordón macizo de 5 milímetros con núcleo anti-estiramiento cuyo peso intermedio estabiliza la parábola entre 120 y 150 revoluciones por minuto, evitando que el cable flote o se descontrole al cambiar de dirección en guardia cerrada. Sus mangos de 20 centímetros en polímero irrompible facilitan mantener las manos próximas a la cintura en postura de combate sin abrir los codos. Además, el sistema de ajuste snap-lock permite calibrar sus 3,05 metros de fábrica al milímetro según tu estatura y tipo de calzado deportivo, soportando asaltos exigentes sobre tarima o tapete sin coger memoria ni holguras molestas.",
+      "queryES": "Elite SRS Boxer Jump Rope 5mm PVC",
+      "queryUS": "Elite SRS Boxer 5mm PVC Jump Rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-paso-del-pendulo-sovietico",
+      "heading": "Qué es el paso del péndulo soviético y cómo se diferencia del boxer step",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el boxer step tradicional reparte la carga de izquierda a derecha en plano frontal, el péndulo soviético organiza el movimiento en sentido anteroposterior. Desde tu guardia, el cuerpo oscila sobre los metatarsos como un resorte entre la pierna adelantada y la atrasada.",
+        "Al llevar ese patrón a la comba, cada giro acompaña una transferencia limpia de peso hacia delante y atrás. Así entrenas la entrada explosiva para golpear y la salida fuera de distancia sin cruzar piernas."
+      ],
+      "bullets": [
+        "Reparto dinámico: oscila entre 60/40 frontal y 40/60 trasero.",
+        "Base estable: los pies conservan la anchura de hombros.",
+        "Menor desgaste: el tendón de Aquiles devuelve energía sin frenazos."
+      ]
+    },
+    {
+      "id": "mecanica-desplazamiento-y-balance-con-cuerda",
+      "heading": "Mecánica de desplazamiento, guardia y balance del centro de gravedad",
+      "level": 2,
+      "paragraphs": [
+        "El balance pendular exige mantener el centro de masas dentro del polígono de apoyo. La cabeza queda centrada entre ambas rodillas semiflexionadas, evitando volcar el torso sobre la puntera adelantada al avanzar.",
+        "Pega los codos a las costillas y sitúa los mangos delante de la cadera. Al retroceder con la cuerda para saltar, mantén las muñecas estables para que la soga no golpee el pie delantero."
+      ],
+      "bullets": [
+        "Altura mínima: despega los pies 2 o 3 cm por giro.",
+        "Pisada activa: el talón trasero sigue elevado y listo para empujar.",
+        "Cuerda idónea: PVC de 5 mm o cuero antes que acero fino."
+      ]
+    },
+    {
+      "id": "progresion-tecnica-paso-a-paso",
+      "heading": "Progresión técnica paso a paso para coordinar pies y muñecas",
+      "level": 2,
+      "paragraphs": [
+        "Empieza sin cuerda sesenta segundos marcando el vaivén en guardia mientras simulas giros de muñeca. Siente cómo el pie trasero empuja hacia la pierna adelantada y esta responde de inmediato atrás.",
+        "Cuando el pulso sea fluido, añade la soga en el sitio alternando apoyo delantero y trasero por giro. Tras completar series limpias de un minuto, introduce pasos cortos de diez centímetros."
+      ],
+      "bullets": [
+        "Paso 1: vaivén estático sincronizado a 120 ppm.",
+        "Paso 2: dos pasos adelante y dos atrás sin deformar el arco.",
+        "Paso 3: péndulo continuo con pausas cortas de pivote lateral."
+      ],
+      "callout": {
+        "label": "Regla de desplazamiento",
+        "text": "Al avanzar mueve primero el pie delantero y arrastra el trasero igual distancia; al retroceder empuja desde la puntera adelantada para no juntar los pies."
+      }
+    },
+    {
+      "id": "errores-frecuentes-y-ajustes-de-cuerda",
+      "heading": "Errores habituales con la comba y ajustes rápidos para corregirlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo común es dar zancadas largas que rompen la base y obligan a subir las rodillas. Si aumenta demasiado la distancia entre pies, pierdes reacción y estabilidad en la cadera.",
+        "También perjudica usar una soga larga o muy ligera. Al retroceder, el cable sobrante golpea el suelo delante de las zapatillas y rebota hacia la espinilla."
+      ],
+      "bullets": [
+        "Longitud justa: pisando el centro, las puntas llegan bajo la axila.",
+        "Sin talonar: mantén el apoyo sobre las almohadillas plantares.",
+        "Manos quietas: corrige brazos abiertos cuando llegue el cansancio."
+      ]
+    },
+    {
+      "id": "protocolo-entrenamiento-asaltos-boxeo",
+      "heading": "Rutina por asaltos para integrar el ritmo pendular en tu entrenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Entrena en asaltos de tres minutos con sesenta segundos de pausa para replicar la exigencia del ring. Dedica el primer asalto al péndulo estático y activa el desplazamiento desde el segundo.",
+        "Si fallas al pivotar, recoge la comba sin prisa, retoma tu guardia y recupera el vaivén en dos segundos. Sostener la calma bajo fatiga mejora tu precisión."
+      ],
+      "callout": {
+        "label": "Bloque de 4 asaltos",
+        "text": "Asalto 1: péndulo en el sitio (125 rpm). Asalto 2: 3 pasos adelante y 3 atrás. Asalto 3: péndulo con pivotes de 45 grados. Asalto 4: ritmo libre cambiando de guardia cada 30 segundos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En qué se diferencia el paso del péndulo soviético del boxer step clásico?",
+      "answer": "El boxer step clásico reparte el peso de izquierda a derecha de forma simétrica sobre la misma línea, ideal para aguantar largos periodos de cardio. En cambio, el paso del péndulo soviético se ejecuta en posición de guardia escalonada desplazando el peso adelante y atrás entre el pie delantero y el trasero. Esa oscilación lineal transfiere directamente la entrada y salida de distancia propias del boxeo amateur."
+    },
+    {
+      "question": "¿Qué cuerda para saltar funciona mejor para entrenar el péndulo en boxeo?",
+      "answer": "Una comba de PVC sólido de 4,5 a 5 mm o una soga de cuero bien engrasada ofrecen la respuesta más equilibrada. Su peso moderado aporta sensibilidad clara en las muñecas a cadencias medias de 120 a 145 rpm, algo fundamental cuando empiezas a desplazarte adelante y atrás sin mirar el suelo. Los cables de acero ultrafinos giran demasiado rápido y perdonan menos los cambios de ritmo."
+    },
+    {
+      "question": "¿Cuál es la longitud ideal de la soga si me desplazo en guardia escalonada?",
+      "answer": "Al pisar el punto medio del cordón con un pie, el extremo de los mangos debe situarse entre la línea del pecho y la parte inferior de la axila. Una cuerda excesivamente larga rebota con fuerza contra el suelo al retroceder y provoca tropiezos, mientras que una demasiado corta te obliga a encoger los hombros y romper la postura de guardia durante el desplazamiento."
+    },
+    {
+      "question": "¿Cuánto tiempo se tarda en coordinar el desplazamiento pendular sin enredarse?",
+      "answer": "Si ya saltas diez minutos seguidos en paso básico o alterno, dedicar tres sesiones semanales de cuatro asaltos suele bastar para dominar el péndulo estático en diez días y los desplazamientos lineales en tres semanas. Conviene practicar primero los pasos cortos de diez a quince centímetros y aumentar la amplitud únicamente cuando el sonido del cable sobre el suelo sea uniforme."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-boxeo-mma",
+    "mejores-cuerdas-de-cuero-boxeo",
+    "everlast-classic-leather-jump-rope",
+    "everlast-evergrip-pvc-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 242,
+  "slug": "respiracion-nasal-exhalacion-ritmica-boxeo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-boxeo-combate",
+  "title": "Respiración Nasal y Control del Ritmo Cardíaco en Asaltos de 3 Minutos",
+  "metaDescription": "Guía técnica en español sobre como respirar al saltar la cuerda en boxeo: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "como respirar al saltar la cuerda en boxeo",
+  "secondaryKeywords": [
+    "cuerdas boxeo combate",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como respirar al saltar la cuerda en boxeo con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Boxeo, cardio en asaltos de 3 min y control respiratorio",
+    "cableDiameter": "4,5 mm – 5,0 mm (PVC sólido o cuero de cadencia media)",
+    "handleMaterial": "Polímero de 18 – 20 cm o madera con giro fluido",
+    "surfaceNote": "Tarima o goma de 6 mm para regular el rebote"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas cómo respirar al saltar la cuerda en boxeo sin quedarte sin aire antes de la campana, inhala por la nariz con el diafragma y exhala de forma rítmica cada dos o cuatro apoyos. Este patrón estabiliza el dióxido de carbono, evita la hiperventilación torácica, relaja los hombros y controla el pulso durante asaltos de tres minutos y su minuto de pausa.",
+  "comparisonTable": {
+    "caption": "Patrones de respiración rítmica según la fase del asalto de 3 minutos",
+    "headers": [
+      "Fase del round",
+      "Cadencia",
+      "Patrón respiratorio",
+      "Objetivo cardíaco"
+    ],
+    "rows": [
+      [
+        "Asalto 1 (Activación)",
+        "105–120 RPM",
+        "4 giros inhala nariz / 4 exhala nariz",
+        "60–70 % FCmáx; base estable"
+      ],
+      [
+        "Asalto 2 (Crucero)",
+        "120–135 RPM",
+        "3 giros inhala nariz / 3 exhala nariz",
+        "70–78 % FCmáx; ritmo sostenido"
+      ],
+      [
+        "Asalto 3 (Cambios)",
+        "140–155 RPM",
+        "2 inhala nariz / 2 exhala labios",
+        "Contiene picos de 82–88 % FCmáx"
+      ],
+      [
+        "Cruces o dobles",
+        "150–170 RPM",
+        "Inhala previo + golpe de aire «tsst»",
+        "Evita apnea y rigidez dorsal"
+      ],
+      [
+        "Pausa en esquina (60 s)",
+        "Sin salto",
+        "Inhala 4 s nariz / exhala 6 s lento",
+        "Baja 25–35 lpm antes del gong"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Boxer 5mm",
+      "badge": "Referencia para ritmo en boxeo",
+      "bestFor": "Sincronizar respiración nasal y paso del boxeador con feedback claro",
+      "category": "Comba PVC Boxeo 5 mm",
+      "cableMaterial": "PVC sólido de 5,0 mm antiestiramiento",
+      "bearingType": "Casquillo de baja fricción",
+      "priceRange": "18 € – 26 € / $18 – $24 USD",
+      "keySpecs": [
+        "PVC sólido 5 mm",
+        "Mangos de 20 cm",
+        "Largo 3,05 m",
+        "Tope snap-lock"
+      ],
+      "pros": [
+        "Peso ideal para sentir el compás sin mirar al suelo",
+        "Mangos largos que evitan tensión en hombros",
+        "Cadencia estable en asaltos largos"
+      ],
+      "cons": [
+        "Menos veloz que acero de 2 mm en dobles",
+        "PVC más rígido en exteriores fríos"
+      ],
+      "analysis": "Para entrenar la respiración nasal y el control del pulso sobre la cuerda para saltar, necesitas una soga que marque el tiempo con claridad sin exigir tensión extra en muñecas ni trapecios. La Elite SRS Boxer 5mm destaca por ese equilibrio: su cordón de PVC sólido de 5 milímetros posee la masa justa para generar un zumbido regular contra la tarima, facilitando contar ciclos de tres o cuatro apoyos por inhalación sin distraer tu enfoque. Al no ser tan ligera como un cable fino de velocidad, frena acelerones involuntarios que disparan la frecuencia cardíaca en el primer minuto. Además, sus mangos largos de 20 centímetros mantienen los codos pegados al torso y el pecho abierto, postura clave para que el diafragma descienda libremente durante cada asalto de tres minutos.",
+      "queryES": "Elite SRS Boxer 5mm comba boxeo",
+      "queryUS": "Elite SRS Boxer 5mm jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisiologia-respiracion-nasal-en-boxeo",
+      "heading": "Por qué la respiración nasal frena el disparo del pulso",
+      "level": 2,
+      "paragraphs": [
+        "Al resolver cómo respirar al saltar la cuerda en boxeo, el fallo común es abrir la boca desde el primer minuto. Jadear así provoca ventilación torácica alta, expulsa CO2 demasiado rápido y frena la entrega de oxígeno muscular.",
+        "La vía nasal opone una resistencia suave que activa el diafragma, aporta óxido nítrico y contiene el pulso en rounds de tres minutos."
+      ],
+      "bullets": [
+        "Humidifica el aire y protege la garganta en salas frías.",
+        "Eleva la tolerancia al CO2 en el último minuto.",
+        "Relaja cuello y trapecios para sostener la guardia."
+      ],
+      "callout": {
+        "label": "Principio fisiológico clave",
+        "text": "La sensación de ahogo nace antes por baja tolerancia al dióxido de carbono que por falta real de oxígeno. Saltar con boca cerrada eleva ese umbral en pocas semanas."
+      }
+    },
+    {
+      "id": "paso-a-paso-exhalacion-ritmica-cuerda",
+      "heading": "Paso a paso para coordinar inhalación nasal y exhalación rítmica",
+      "level": 2,
+      "paragraphs": [
+        "Vincular cada fase del aire al toque de la comba convierte la respiración en un metrónomo. Arranca con ciclos amplios al calentar y acorta la relación solo cuando subes la cadencia.",
+        "En boxer step entre 115 y 130 RPM usa patrón 3:3: tres giros inhalando por nariz y tres exhalando. En sprints, mantén entrada nasal y exhala corto por labios en 2:2."
+      ],
+      "bullets": [
+        "Sella labios sin tensar mandíbula, lengua al paladar.",
+        "Inhala 4 apoyos y exhala 4 en el primer round.",
+        "Pasa a ciclo 3:3 al estabilizar el boxer step.",
+        "En sprints usa entrada nasal en 2 apoyos y «tsst-tsst» en 2."
+      ]
+    },
+    {
+      "id": "control-frecuencia-cardiaca-pausa-un-minuto",
+      "heading": "Cómo bajar pulsaciones en la pausa de 1 minuto entre asaltos",
+      "level": 2,
+      "paragraphs": [
+        "El control cardíaco se consolida en los sesenta segundos de pausa. Encorvarte apoyando manos en las rodillas comprime el diafragma y prolonga la taquicardia entre rounds.",
+        "Camina erguido con brazos sueltos y alarga la salida de aire: cuatro segundos por la nariz y seis segundos exhalando suave."
+      ],
+      "bullets": [
+        "Completa tres ciclos 4-6 s antes de beber agua.",
+        "Bajar 25 a 35 lpm en 60 s confirma buena recuperación.",
+        "Mantén la mirada al frente y escucha la campana."
+      ],
+      "callout": {
+        "label": "Protocolo de esquina en 60 s",
+        "text": "Primeros 20 s: manos abiertas abajo y ciclo 4 s inhala / 6 s exhala. De 20 a 45 s: suelta gemelos respirando nasal 4:4. Últimos 15 s: sujeta los mangos y fija tu cadencia inicial."
+      }
+    },
+    {
+      "id": "errores-habituales-apnea-hiperventilacion",
+      "heading": "Errores habituales que te dejan sin aire antes del gong",
+      "level": 2,
+      "paragraphs": [
+        "Muchos boxeadores entran en apneas cortas de dos o tres segundos al ejecutar cruces laterales o saltos dobles. Ese bloqueo de la glotis acumula tensión interna y provoca jadeo inmediato al retomar el paso base.",
+        "Saltar más de tres centímetros del suelo o apretar los mangos con fuerza también multiplica el gasto de oxígeno y eleva los hombros."
+      ],
+      "bullets": [
+        "Apnea al cruzar: exhala corto al cruzar muñecas.",
+        "Respirar por la boca en el primer minuto.",
+        "Apretar mangos, tensando pecho y frenando la expansión costal."
+      ]
+    },
+    {
+      "id": "progresion-practica-cuatro-semanas",
+      "heading": "Progresión práctica en 4 semanas para rounds completos",
+      "level": 2,
+      "paragraphs": [
+        "Adaptar la respiración bajo fatiga exige progresión gradual. Intentar seis rounds nasales el primer día dispara la incomodidad respiratoria y rompe el juego de pies.",
+        "Dedica tres sesiones semanales con una soga de 5 mm o cuero ajustada a tu estatura antes de añadir sprints largos."
+      ],
+      "bullets": [
+        "Semana 1: 4 × 2:00 a 110 RPM con respiración 100 % nasal (4:4) y 60 s pausa.",
+        "Semana 2: 4 × 3:00 en boxer step (3:3 nasal) y últimos 15 s libres.",
+        "Semana 3: 5 × 3:00 alternando 45 s nasales y 15 s rápidos con exhalación corta.",
+        "Semana 4: 6 × 3:00 con dos sprints de 20 s y pausa estrictamente nasal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio respirar solo por la nariz en los sprints finales?",
+      "answer": "No es obligatorio ni eficiente cuando superas el umbral anaeróbico en un sprint de cierre. Durante aceleraciones de 15 a 30 segundos por encima de 150 RPM, la demanda de ventilación crece rápido y conviene inhalar por la nariz y exhalar de forma rítmica por labios fruncidos cada dos apoyos. Reserva la respiración cien por cien nasal para la base aeróbica del asalto y la pausa."
+    },
+    {
+      "question": "¿Qué hago si se me tapona la nariz al empezar a saltar la cuerda?",
+      "answer": "Antes de tomar los mangos, camina dos minutos respirando suave por la nariz o realiza cuatro exhalaciones lentas seguidas de una pausa cómoda de diez segundos para despejar los conductos nasales. Evita arrancar directamente con saltos rápidos en frío. Si notas congestión puntual, mantén la cadencia debajo de 115 RPM durante el primer round hasta que aumente el flujo de aire."
+    },
+    {
+      "question": "¿Sirve usar la exhalación corta tipo «tsst» mientras salto la soga?",
+      "answer": "Sí, funciona muy bien en tramos intensos, cruces de brazos y cambios de ritmo porque automatiza el gesto respiratorio que luego trasladas al saco y al sparring. Soltar una exhalación percusiva corta activa la faja abdominal sin bloquear la glotis ni tensar el pecho. Úsala solo en picos de esfuerzo y regresa al ciclo nasal 3:3 apenas estabilices el paso."
+    },
+    {
+      "question": "¿Cómo influye el grosor de la comba en el control del ritmo cardíaco?",
+      "answer": "Una cuerda de PVC de 5 mm o cuero entrega mayor tacto y sonido contra el suelo que un cable fino de acero de 2 mm, evitando aceleraciones bruscas involuntarias. Al mantener un compás constante, resulta mucho más sencillo cuadrar ciclos respiratorios de tres o cuatro giros y sostener las pulsaciones dentro de la zona aeróbica objetivo durante todo el asalto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-boxeo-mma",
+    "mejores-cuerdas-de-cuero-boxeo",
+    "everlast-classic-leather-jump-rope",
+    "everlast-evergrip-pvc-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

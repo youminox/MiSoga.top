@@ -1,0 +1,246 @@
+{
+  "id": 162,
+  "slug": "modos-entrenamiento-apps-salto-libre-objetivo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-inteligentes-sin-cable",
+  "title": "Salto Libre, Cuenta Regresiva y Retos por Objetivo en Apps de Salto",
+  "metaDescription": "Guía técnica en español sobre modos entrenamiento app cuerda inteligente: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "modos entrenamiento app cuerda inteligente",
+  "secondaryKeywords": [
+    "cuerdas inteligentes sin cable",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver modos entrenamiento app cuerda inteligente con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio inteligente, HIIT por app y progresión en casa",
+    "cableDiameter": "3,5 – 4,5 mm (acero recubierto) + bolas sin cable",
+    "handleMaterial": "ABS antideslizante o aluminio con pantalla LCD y Bluetooth",
+    "surfaceNote": "Apta para interior con bolas cortas; usar esterilla de 6 mm en exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los modos entrenamiento app cuerda inteligente se dividen en tres perfiles básicos: Salto Libre, que registra giros y duración sin límite previo; Cuenta Regresiva por Tiempo, orientada a bloques cardiovasculares o intervalos HIIT con aviso sonoro final; y Reto por Objetivo de Saltos, que descuenta repeticiones hasta completar una meta fija. Elegir el modo adecuado optimiza la técnica saltar la cuerda y controla la fatiga real.",
+  "comparisonTable": {
+    "caption": "Comparativa de modos de entrenamiento en apps de cuerda inteligente",
+    "headers": [
+      "Modo en la app",
+      "Variable",
+      "Señal final",
+      "Uso óptimo",
+      "Error típico"
+    ],
+    "rows": [
+      [
+        "Salto Libre",
+        "Tiempo y giros",
+        "Parada manual",
+        "Calentamiento y técnica",
+        "Ritmo irregular"
+      ],
+      [
+        "Cuenta Regresiva",
+        "Tiempo fijo",
+        "Pitido o alerta",
+        "HIIT y cardio continuo",
+        "Perder cadencia"
+      ],
+      [
+        "Objetivo de Saltos",
+        "Vueltas exactas",
+        "Alarma en cero",
+        "Volumen semanal",
+        "Acelerar sin control"
+      ],
+      [
+        "Intervalos / Tabata",
+        "Trabajo / pausa",
+        "Aviso por ronda",
+        "Resistencia anaeróbica",
+        "Suspensión en pausa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RENPHO Smart Jump Rope R-Q008",
+      "badge": "Referencia 3 modos",
+      "bestFor": "Cardio en casa alternando salto libre, cuenta atrás y objetivo desde el mango o la app",
+      "category": "Cuerda inteligente LCD y Bluetooth",
+      "cableMaterial": "Acero PVC/TPU de 4 mm + bolas cortas",
+      "bearingType": "Eje 360° con triple sensor Hall",
+      "priceRange": "20 € – 32 € / $22 – $35 USD",
+      "keySpecs": [
+        "3 modos LCD y app",
+        "Triple sensor Hall",
+        "Cable 3 m + bolas",
+        "App Renpho Health"
+      ],
+      "pros": [
+        "Cambia entre Libre, Tiempo y Objetivo sin el móvil",
+        "Incluye bolas cortas para techos bajos",
+        "Conteo preciso con tres sensores Hall"
+      ],
+      "cons": [
+        "Usa 2 pilas AAA en lugar de USB-C",
+        "No separa saltos dobles de simples"
+      ],
+      "analysis": "La RENPHO Smart Jump Rope R-Q008 ejemplifica con precisión cómo operan los modos locales del mango frente a la aplicación móvil en sesiones de entrenamiento comba cardio. Desde el botón de su pantalla LCD eliges Salto Libre, Cuenta Regresiva por Tiempo o Reto por Objetivo de Saltos sin depender del teléfono, evitando interrupciones entre series. Su triple sensor Hall valida cada vuelta completa de 360 grados con fiabilidad equivalente tanto usando el cable de acero recubierto de 3 metros como montando las bolas cortas de sus cuerdas inteligentes sin cable. Al terminar el bloque, el enlace Bluetooth sincroniza giros, duración, cadencia media y calorías en Renpho Health, facilitando comparar progresiones semanales por tiempo o volumen exacto sin desgaste mecánico ni errores por rebote en el rodamiento.",
+      "queryES": "RENPHO Smart Jump Rope R-Q008",
+      "queryUS": "RENPHO Smart Jump Rope R-Q008"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-tres-modos-principales-app",
+      "heading": "Cómo funcionan los tres modos básicos en las apps de salto",
+      "level": 2,
+      "paragraphs": [
+        "Las apps de comba electrónica configuran el microcontrolador del mango en tres modos. En Salto Libre, el firmware suma rotaciones validadas por los sensores Hall desde cero hasta la parada manual, midiendo tiempo activo, cadencia media en RPM y pico de ritmo.",
+        "En Cuenta Regresiva y Reto por Objetivo, la app carga un umbral numérico en memoria antes de iniciar. El temporizador o contador decreciente corre en tiempo real y dispara un aviso sonoro al llegar a cero."
+      ],
+      "bullets": [
+        "Salto Libre: registro abierto de giros, duración y velocidad.",
+        "Cuenta Regresiva: bloques fijos de 30 segundos a 60 minutos.",
+        "Objetivo de Saltos: metas cerradas de 100 a 1.000 vueltas."
+      ]
+    },
+    {
+      "id": "cuando-usar-salto-libre-cuenta-regresiva-objetivo",
+      "heading": "Cuándo elegir salto libre, cuenta regresiva o reto por objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Cada modo responde a un estímulo fisiológico distinto dentro del entrenamiento comba cardio. Salto Libre encaja en el calentamiento articular, la práctica de pasos como el boxer step o días regenerativos sin presión de reloj.",
+        "Cuenta Regresiva domina el trabajo por zonas cardíacas e intervalos HIIT al fijar la carga exacta. Reto por Objetivo mide la densidad del esfuerzo: completar 500 giros más rápido exige una técnica saltar la cuerda económica y fluida."
+      ],
+      "bullets": [
+        "Salto Libre: calienta 3 minutos y depura coordinación.",
+        "Cuenta Regresiva: intervalos aeróbicos o series 40 s / 20 s.",
+        "Objetivo de Saltos: progresión de 300 a 1.200 giros."
+      ],
+      "callout": {
+        "label": "Criterio de cadencia",
+        "text": "Si tu cadencia baja de 100 RPM en cuenta regresiva, cambia a intervalos de 45 segundos con 15 de pausa para proteger el tendón de Aquiles."
+      }
+    },
+    {
+      "id": "paso-a-paso-configurar-sesion-cable-sin-cable",
+      "heading": "Paso a paso para configurar tu sesión con cable o bolas cortas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en una cuerda para saltar de acero como en cuerdas inteligentes sin cable, calibrar el modo previo evita perder lecturas. Empareja el mango por Bluetooth antes de sujetar las muñecas para registrar desde el primer giro.",
+        "Indica el accesorio montado si la app lo solicita. El sensor Hall lee vueltas idénticas en el eje, pero el gasto calórico e inercia varían al cambiar el cable de 3 metros por bolas cortas."
+      ],
+      "bullets": [
+        "Paso 1: Enciende el mango y verifica el Bluetooth.",
+        "Paso 2: Elige Libre, Tiempo u Objetivo y fija la meta.",
+        "Paso 3: Gira una vuelta para iniciar el reloj.",
+        "Paso 4: Sincroniza antes del reposo."
+      ]
+    },
+    {
+      "id": "errores-habituales-modos-entrenamiento-app",
+      "heading": "Errores habituales al usar los modos automáticos de la cuerda",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en Objetivo de Saltos aparece al hacer saltos dobles creyendo que cuenta despegues. Como el eje gira dos veces por salto, 50 double unders restan 100 giros del objetivo.",
+        "También es habitual pausar más de 15 segundos en Cuenta Regresiva sin vigilar la pantalla. Muchos mangos entran en suspensión y parten una sesión continua en registros fragmentados."
+      ],
+      "bullets": [
+        "Bloquear la app en segundo plano corta el Bluetooth.",
+        "Girar desigual con bolas cortas sobrecarga el hombro.",
+        "Metas altas sin pausa fatigan la amortiguación del tobillo."
+      ],
+      "callout": {
+        "label": "Aviso sobre saltos dobles",
+        "text": "Una soga con sensor en el eje registra dos vueltas por cada double under. Duplica la cifra objetivo si practicas saltos dobles."
+      }
+    },
+    {
+      "id": "tabla-progresion-semanal-modos-app-comba",
+      "heading": "Tabla práctica de progresión semanal combinando los tres modos",
+      "level": 2,
+      "paragraphs": [
+        "Alternar los tres modos en la semana evita estancamientos y reparte la carga sobre gemelos y fascia plantar. Usa objetivos de volumen al inicio, intervalos cronometrados a mitad de semana y Salto Libre como descarga.",
+        "Esta progresión de cuatro semanas consolida tu técnica saltar la cuerda desde 95 hasta 140 RPM estables."
+      ],
+      "table": {
+        "caption": "Progresión semanal combinando modos en apps de cuerda inteligente",
+        "headers": [
+          "Semana",
+          "Modo principal",
+          "Ajuste en app",
+          "Cadencia",
+          "Foco técnico"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "Libre + Tiempo",
+            "3 min + 4 × 45 s",
+            "95–110 RPM",
+            "Rebote bajo 2–3 cm"
+          ],
+          [
+            "Semana 2",
+            "Cuenta Regresiva",
+            "6 × 60 s / 20 s",
+            "110–120 RPM",
+            "Codos junto al torso"
+          ],
+          [
+            "Semana 3",
+            "Objetivo Saltos",
+            "4 × 250 vueltas",
+            "120–130 RPM",
+            "Giro simétrico"
+          ],
+          [
+            "Semana 4",
+            "Tiempo + Meta",
+            "10 min + 500 giros",
+            "130–140 RPM",
+            "Transición sin fallos"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué modo conviene más al empezar a saltar la cuerda con una app inteligente?",
+      "answer": "Durante las dos primeras semanas conviene combinar Salto Libre en bloques cortos con Cuenta Regresiva de 30 a 45 segundos. Salto Libre te deja parar cuando notes tensión en los gemelos sin sentir presión por una meta numérica, mientras que los intervalos breves por tiempo evitan superar la fatiga técnica. Cuando encadenes dos minutos seguidos sin tropiezos, introduce retos de 150 a 250 saltos."
+    },
+    {
+      "question": "¿La cuenta regresiva de la cuerda se pausa si me tropiezo con el cable?",
+      "answer": "No, en la mayoría de combas inteligentes el modo Cuenta Regresiva por Tiempo sigue descontando segundos aunque tropieces o detengas el giro del cable. Ese comportamiento imita un cronómetro deportivo real para respetar los tiempos de descanso en intervalos HIIT. Si necesitas medir únicamente segundos de giro efectivo, revisa el resumen final en la app o entrena en modo Salto Libre."
+    },
+    {
+      "question": "¿Funcionan igual los retos por objetivo con bolas sin cable que con cable largo?",
+      "answer": "El conteo electrónico es idéntico porque los sensores Hall están alojados en el eje del mango y miden vueltas de 360 grados sin depender del cordón. Sin embargo, al entrenar con cuerdas inteligentes sin cable desaparece el aviso físico de tropezar con el suelo, por lo que conviene mantener los antebrazos simétricos y la mirada al frente para no falsear la cadencia."
+    },
+    {
+      "question": "¿Cuántos saltos debo programar en el modo objetivo para quemar grasa sin lesionarme?",
+      "answer": "En sesiones de entrenamiento comba cardio para nivel inicial o intermedio, resulta más seguro dividir la meta en cuatro o cinco bloques de 200 a 300 giros que buscar 1.500 saltos seguidos desde el primer día. Ese reparto mantiene alta la intensidad metabólica mientras protege el tendón de Aquiles y la musculatura tibial, permitiendo progresar de forma sostenible cada semana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-inteligentes-app",
+    "mejores-cuerdas-para-saltar-sin-cable-casa",
+    "renpho-smart-jump-rope-r-q008",
+    "renpho-smart-jump-rope-2",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

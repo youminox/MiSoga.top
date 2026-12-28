@@ -1,0 +1,252 @@
+{
+  "id": 186,
+  "slug": "protocolo-tabata-vs-emom-vs-amrap-cuerda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temporizadores-calzado-proteccion",
+  "title": "Tabata vs EMOM vs AMRAP con Cuerda: Cómo Configurar tu Temporizador",
+  "metaDescription": "Guía técnica en español sobre diferencia tabata emom amrap con cuerda: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "diferencia tabata emom amrap con cuerda",
+  "secondaryKeywords": [
+    "temporizadores calzado proteccion",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver diferencia tabata emom amrap con cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "HIIT, CrossFit y cardio por intervalos con comba",
+    "cableDiameter": "2,0 mm – 5,0 mm (cable velocidad o PVC)",
+    "handleMaterial": "Aluminio moleteado o polímero con rodamiento",
+    "surfaceNote": "Tapete de goma de 6–8 mm; evitar asfalto duro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre Tabata, EMOM y AMRAP con cuerda radica en cómo gestionan el ritmo y las pausas. El Tabata exige 8 rondas de 20 segundos a máxima cadencia y 10 de descanso (4 minutos). El EMOM fija una meta de saltos cada minuto usando el tiempo sobrante para recuperar, mientras el AMRAP suma tantas rondas o repeticiones como puedas sin pausas programadas.",
+  "comparisonTable": {
+    "caption": "Configuración comparativa de temporizador para Tabata, EMOM y AMRAP con comba",
+    "headers": [
+      "Protocolo",
+      "Ajuste del timer",
+      "Ritmo objetivo",
+      "Pausa real",
+      "Estímulo"
+    ],
+    "rows": [
+      [
+        "Tabata clásico",
+        "20 s / 10 s × 8",
+        "130–160 RPM o DU",
+        "10 s fijos",
+        "Potencia anaeróbica"
+      ],
+      [
+        "EMOM estándar",
+        "1 min × 10–15",
+        "40–60 saltos/min",
+        "20–35 s libres",
+        "Técnica bajo fatiga"
+      ],
+      [
+        "EMOM doble",
+        "2 min × 6–8",
+        "100–140 saltos",
+        "30–45 s libres",
+        "Resistencia específica"
+      ],
+      [
+        "AMRAP corto",
+        "8–10 min continuos",
+        "110 RPM sostenidos",
+        "Micro-pausas",
+        "Capacidad láctica"
+      ],
+      [
+        "AMRAP mixto",
+        "12–15 min continuos",
+        "50 saltos + circuito",
+        "Transiciones",
+        "Cardio metabólico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gymboss Classic Interval Timer",
+      "badge": "Control de intervalos sin móvil",
+      "bestFor": "Programar bloques Tabata 20/10, rondas EMOM de 60 segundos y cuentas atrás AMRAP con vibración",
+      "category": "Temporizador de Intervalos Personal",
+      "cableMaterial": "Carcasa ABS compacta (55 × 44 × 14 mm)",
+      "bearingType": "Motor de vibración + alerta acústica configurable",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "1 o 2 intervalos (2 s – 99 min)",
+        "Hasta 99 rondas automáticas",
+        "Beep + vibración (1–9 s)",
+        "1 pila AAA y clip desmontable"
+      ],
+      "pros": [
+        "Vibración en cintura para entrenar con música.",
+        "Programación rápida de Tabata y EMOM.",
+        "Peso pluma de 35 g sin rebotes."
+      ],
+      "cons": [
+        "Pantalla sin luz nocturna.",
+        "Máximo dos tiempos por ciclo."
+      ],
+      "analysis": "El Gymboss Classic Interval Timer resuelve el mayor obstáculo práctico al entrenar Tabata, EMOM o AMRAP con la cuerda para saltar: controlar el reloj sin soltar los mangos ni consultar el teléfono móvil. Sujeto a la cinturilla del pantalón mediante su clip trasero desmontable, su motor interno de vibración marca cada arranque y cada pausa con total nitidez, incluso en parques ruidosos o cuando saltas con auriculares puestos. Permite programar dos intervalos independientes —20 segundos de trabajo por 10 de descanso en Tabata, o un bloque único de 60 segundos repetido quince veces para EMOM— y funciona también como cuenta atrás cerrada en un AMRAP de diez o doce minutos. Con apenas 35 gramos y una pila AAA estándar, resiste el sudor diario sin rebotar durante saltos dobles o cambios rápidos de pie.",
+      "queryES": "Gymboss Classic Interval Timer temporizador",
+      "queryUS": "Gymboss Classic Interval Timer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-fisiologicas-tabata-emom-amrap",
+      "heading": "Diferencia entre Tabata, EMOM y AMRAP con la soga",
+      "level": 2,
+      "paragraphs": [
+        "Entender la diferencia tabata emom amrap con cuerda evita entrenar siempre al mismo ritmo. Aunque los tres pertenecen al entrenamiento de comba y cardio intenso, cambian el reparto del esfuerzo y la fatiga en gemelos y antebrazos.",
+        "El Tabata lleva el pulso al límite en cuatro minutos mediante descansos de diez segundos. El EMOM premia la eficiencia: cuanto mejor saltas, más recuperas antes del pitido, mientras el AMRAP mide cuánto volumen sostienes."
+      ],
+      "bullets": [
+        "Tabata (4 min): pico anaeróbico ideal al final de una sesión.",
+        "EMOM (10–15 min): perfecto para pulir double unders o paso de boxeador.",
+        "AMRAP (8–15 min): evalúa resistencia muscular y control del ritmo."
+      ]
+    },
+    {
+      "id": "como-configurar-temporizador-paso-a-paso",
+      "heading": "Cómo configurar tu temporizador paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Un ajuste incorrecto rompe el estímulo antes de girar la cuerda. Añade diez segundos previos en tu temporizador de clip o reloj LED para colocar la soga tras los talones.",
+        "Usa avisos de uno o dos segundos en cada transición. Las alarmas largas consumen tiempo útil, especialmente en protocolos cortos donde cada segundo de pausa cuenta."
+      ],
+      "bullets": [
+        "Tabata: Intervalo 1 en 00:20, Intervalo 2 en 00:10, 8 rondas.",
+        "EMOM: Intervalo 1 en 01:00, Intervalo 2 en 00:00, 10–15 rondas.",
+        "AMRAP: cuenta atrás única de 8:00 a 12:00 sin paradas."
+      ],
+      "callout": {
+        "label": "Ajuste clave en el timer",
+        "text": "En EMOM con comba, fija una cantidad de saltos que completes en 35–45 segundos para garantizar al menos 15 segundos reales de recuperación."
+      }
+    },
+    {
+      "id": "tecnica-calzado-y-proteccion-articular",
+      "heading": "Técnica al saltar la cuerda, calzado y protección",
+      "level": 2,
+      "paragraphs": [
+        "Al acelerar en un Tabata o acumular rondas en un AMRAP, la fatiga suele abrir los codos y elevar demasiado el salto. Mantener una técnica fluida para saltar la cuerda limita el despegue a 2–3 cm sobre los metatarsos.",
+        "Combinar temporizadores fiables, calzado con buena respuesta delantera y protección articular sobre tapete de goma de 6–8 mm cuida el tendón de Aquiles y prolonga la vida útil del cable."
+      ],
+      "bullets": [
+        "Gira desde las muñecas con los codos pegados al torso.",
+        "Evita zapatillas con suela blanda inestable al aterrizar.",
+        "Mide la cuerda pisando el centro: topes bajo la axila."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-como-corregirlos",
+      "heading": "Errores habituales al programar intervalos con la comba",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en Tabata es intentar saltos dobles sin dominarlos aún. Dos tropiezos en veinte segundos anulan la intensidad porque pasas medio intervalo reanudando el giro.",
+        "En EMOM, empezar con demasiados saltos por minuto deja apenas cinco segundos de respiro desde la tercera ronda, disparando la carga en el sóleo. En AMRAP, saltar hasta el fallo técnico destruye la cadencia."
+      ],
+      "bullets": [
+        "Tabata: prioriza paso alterno rápido si aún fallas double unders.",
+        "EMOM: deja 15–20 segundos libres en las primeras rondas.",
+        "AMRAP: divide el volumen en series cortas de 30–40 saltos."
+      ]
+    },
+    {
+      "id": "tabla-practica-progresion-semanal",
+      "heading": "Tabla práctica de progresión semanal (4 semanas)",
+      "level": 2,
+      "paragraphs": [
+        "Esta guía práctica de MiSoga.top alterna tres sesiones semanales combinando EMOM técnico, Tabata breve y AMRAP controlado. Así adaptas tendones y sistema cardiovascular antes de subir la intensidad.",
+        "Si aparece rigidez matinal en el tendón de Aquiles, repite la semana actual antes de añadir rondas o cambiar a un cable más fino."
+      ],
+      "table": {
+        "caption": "Progresión recomendada de 4 semanas por protocolo",
+        "headers": [
+          "Semana",
+          "Día 1 (EMOM)",
+          "Día 2 (Tabata)",
+          "Día 3 (AMRAP)",
+          "Cable"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "8 × 35 saltos",
+            "6 × (20/10 s)",
+            "6 min (30 + 5 sentadillas)",
+            "PVC 4–5 mm"
+          ],
+          [
+            "Semana 2",
+            "10 × 45 saltos",
+            "8 × (20/10 s)",
+            "8 min (40 + 6 flexiones)",
+            "PVC 4–5 mm"
+          ],
+          [
+            "Semana 3",
+            "12 × 55 saltos",
+            "8 × (20/10 s alterno)",
+            "10 min (50 + 8 zancadas)",
+            "Acero 3 mm"
+          ],
+          [
+            "Semana 4",
+            "15 × 65 saltos",
+            "2 bloques (2 min pausa)",
+            "12 min (60 + 10 escaladores)",
+            "Acero 2,5 mm"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de equipamiento",
+        "text": "Comienza las dos primeras semanas con PVC de 4–5 mm para sentir el giro del cable antes de pasar a acero de 2,5 mm en Tabata."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para quemar grasa con la cuerda: Tabata, EMOM o AMRAP?",
+      "answer": "Los tres protocolos elevan el gasto calórico, pero actúan por vías distintas. Un AMRAP de doce minutos acumula mayor volumen total de saltos y calorías durante la propia sesión. En cambio, el Tabata concentra un pico anaeróbico intenso en solo cuatro minutos, ideal tras entrenar fuerza. Alternar un día EMOM con otro Tabata o AMRAP cada semana ofrece los mejores resultados sostenibles."
+    },
+    {
+      "question": "¿Cómo configuro un EMOM en un temporizador sencillo de dos intervalos?",
+      "answer": "Es muy directo en modelos como el Gymboss Classic: programa el Intervalo 1 en un minuto exacto (01:00), deja el Intervalo 2 en cero (00:00) y elige en el contador de rondas los minutos totales, por ejemplo diez o quince repeticiones. Al pulsar inicio, el reloj pitará o vibrará cada sesenta segundos marcando el arranque de cada bloque sin ajustes complejos."
+    },
+    {
+      "question": "¿Se pueden hacer saltos dobles (double unders) en un protocolo Tabata?",
+      "answer": "Sí, pero únicamente cuando ya encadenas al menos veinte o veinticinco saltos dobles seguidos sin tropezar. Como cada bloque de trabajo dura veinte segundos, un par de enganches con el cable cortan el estímulo metabólico. Si estás puliendo el giro de muñeca y la coordinación, usa el EMOM para practicar double unders y reserva el Tabata para el paso rápido alterno."
+    },
+    {
+      "question": "¿Qué descanso conviene dejar entre dos bloques Tabata con comba?",
+      "answer": "Al terminar las ocho rondas del primer Tabata (cuatro minutos), descansa entre dos y tres minutos completos caminando suavemente antes de iniciar un segundo bloque. Ese margen permite recuperar parcialmente el pulso y descargar ambos gemelos para mantener un aterrizaje elástico sobre los metatarsos, reduciendo tropiezos y evitando sobrecargas innecesarias en el tendón de Aquiles y las articulaciones tibiales del pie."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-temporizadores-intervalos-boxeo-hiit",
+    "mejores-plantillas-proteccion-articular-saltar",
+    "gymboss-classic-interval-timer",
+    "cuantas-calorias-se-queman-saltando-la-cuerda",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

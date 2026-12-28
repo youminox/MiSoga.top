@@ -1,0 +1,211 @@
+{
+  "id": 148,
+  "slug": "entrenamiento-cuerda-estilo-muay-thai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-boxeo-combate",
+  "title": "Entrenamiento de Cuerda Estilo Muay Thai: 15 Minutos con Tubo Pesado",
+  "metaDescription": "Guía técnica en español sobre entrenamiento cuerda estilo muay thai tailandia: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "entrenamiento cuerda estilo muay thai tailandia",
+  "secondaryKeywords": [
+    "cuerdas boxeo combate",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver entrenamiento cuerda estilo muay thai tailandia con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Muay Thai tradicional, resistencia de hombros y juego de pies",
+    "cableDiameter": "10 mm – 12 mm (tubo PVC pesado) o cable lastrado de 6,4 mm",
+    "handleMaterial": "Polímero ancho o madera con rodamiento fluido",
+    "surfaceNote": "Tatami firme, tarima o tapete de caucho de 6–8 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El entrenamiento de cuerda estilo Muay Thai de Tailandia consiste en completar 15 minutos seguidos, o tres asaltos de cinco minutos, con un tubo pesado de PVC de 400 a 550 gramos a cadencia media de 115 a 130 rpm. Se alterna el paso del boxeador con rebotes bajos de metatarso para fortalecer antebrazos, guardia alta, tobillos y base aeróbica antes de golpear los paos.",
+  "comparisonTable": {
+    "caption": "Progresión del protocolo de 15 minutos estilo Muay Thai con tubo pesado",
+    "headers": [
+      "Bloque",
+      "Tiempo",
+      "Paso y ritmo",
+      "Cadencia",
+      "Objetivo técnico"
+    ],
+    "rows": [
+      [
+        "1. Activación",
+        "0:00 – 3:00",
+        "Doble toque / 2-2",
+        "110–115 rpm",
+        "Lubricar tobillos y medir inercia"
+      ],
+      [
+        "2. Base Thai",
+        "3:00 – 7:00",
+        "Alterno 1-1 rasante",
+        "118–125 rpm",
+        "Fijar codos y guardia estable"
+      ],
+      [
+        "3. Carga ritmo",
+        "7:00 – 11:00",
+        "40 s vivo + 20 s suave",
+        "125–135 rpm",
+        "Resistencia en deltoides"
+      ],
+      [
+        "4. Rodillas",
+        "11:00 – 13:30",
+        "Skip medio controlado",
+        "125–130 rpm",
+        "Coordinar cadera y aire"
+      ],
+      [
+        "5. Cierre",
+        "13:30 – 15:00",
+        "Boxer step fluido",
+        "115–120 rpm",
+        "Bajar pulso antes del vendaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope Get Lean Set",
+      "badge": "Alternativa al Tubo Thai",
+      "bestFor": "Practicantes de Muay Thai que buscan carga en el cable sin tirones de muñeca",
+      "category": "Comba lastrada modular",
+      "cableMaterial": "Acero recubierto de 4,8 mm (1/4 lb) y 6,4 mm (1/2 lb)",
+      "bearingType": "Doble rodamiento sellado con Fast-Clip",
+      "priceRange": "115 € – 145 € / $99 – $129 USD",
+      "keySpecs": [
+        "Cables de 113 g y 227 g",
+        "Mangos Slim Handles",
+        "Cambio rápido Fast-Clip",
+        "Tallas fijas S a XL"
+      ],
+      "pros": [
+        "Peso en el cable igual que un tubo tailandés",
+        "Rodamientos fluidos que cuidan la muñeca"
+      ],
+      "cons": [
+        "Precio alto frente a PVC básico",
+        "Exige acertar la talla fija"
+      ],
+      "analysis": "Para replicar el entrenamiento cuerda estilo muay thai tailandia fuera de un campo de Bangkok sin sufrir fricción seca ni tirones en las muñecas, el Crossrope Get Lean Set ofrece una respuesta muy precisa. En lugar de esconder plomo dentro de los mangos, concentra la masa en el propio cordón: 113 gramos en el cable ligero de 1/4 lb y 227 gramos en el cable pesado de 1/2 lb (6,4 mm). Esa distribución genera una fuerza centrífuga limpia que fatiga deltoides, antebrazos y agarre igual que un tubo grueso clásico, pero con doble rodamiento sellado de acero que evita retorcer el cable. Además, el cabezal Fast-Clip permite cambiar de cuerda en apenas tres segundos entre calentamiento técnico y bloques de resistencia, sin conservar memoria de curvatura ni enredarse dentro de la mochila.",
+      "queryES": "Crossrope Get Lean Set",
+      "queryUS": "Crossrope Get Lean Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tailandia-usa-tubo-pesado",
+      "heading": "Por qué en Tailandia se salta con tubo pesado de PVC",
+      "level": 2,
+      "paragraphs": [
+        "En los campos de entrenamiento de Bangkok o Phuket apenas verás cables finos de velocidad. La norma es abrir la sesión con un tubo hueco de PVC de 10 a 12 milímetros y cerca de medio kilo antes de vendarse las manos.",
+        "Ese peso repartido en toda la cuerda para saltar entrena dos cualidades clave del combate: resistencia isométrica en antebrazos y hombros para sostener la guardia alta, y tobillos reactivos para patear y bloquear low kicks."
+      ],
+      "bullets": [
+        "Fortalece deltoides y trapecios para cinco asaltos de combate.",
+        "Refuerza agarre y estabilidad articular para el clinch.",
+        "Modera la cadencia hacia un ritmo aeróbico constante."
+      ]
+    },
+    {
+      "id": "protocolo-15-minutos-paso-a-paso",
+      "heading": "Protocolo paso a paso de 15 minutos con soga lastrada",
+      "level": 2,
+      "paragraphs": [
+        "El objetivo del entrenamiento cuerda estilo muay thai tailandia no es buscar velocidad máxima, sino completar quince minutos fluidos sin perder postura. Si empiezas hoy con peso, divide la sesión en tres asaltos de cinco minutos con sesenta segundos de pausa activa.",
+        "Cuando domines esa base, pasa al bloque continuo siguiendo la tabla superior: tres minutos de activación, ocho minutos de paso alterno con cambios de cadencia, dos minutos y medio de rodillas medias y cierre suave en boxer step."
+      ],
+      "bullets": [
+        "Minutos 0–3: rebote doble o 2-2 para lubricar pantorrillas.",
+        "Minutos 3–11: alterno 1-1 rasante con picos cortos de ritmo.",
+        "Minutos 11–15: rodillas controladas y descarga nasal."
+      ],
+      "callout": {
+        "label": "Medida correcta del tubo pesado",
+        "text": "Al pisar el centro de la comba con un pie, los topes deben alcanzar justo tus axilas. Una soga larga golpea fuerte contra el tatami, frena la inercia del arco y provoca tropiezos en los últimos minutos."
+      }
+    },
+    {
+      "id": "tecnica-postura-y-agarre-muay-thai",
+      "heading": "Postura, muñecas y apoyo plantar bajo carga",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al pasar de una comba ligera a un tubo pesado es separar los codos del cuerpo. Con medio kilo girando, abrir los brazos aumenta la palanca y agota el cuello antes del minuto cuatro.",
+        "Pega los codos a las costillas, sitúa las manos junto a la cadera y gira desde muñecas y antebrazos. Despega los pies solo dos centímetros del suelo apoyando siempre el metatarso."
+      ],
+      "bullets": [
+        "Mirada al frente para mantener la columna neutra.",
+        "Exhalación rítmica cada cuatro giros sin tensar mandíbula.",
+        "Entrena sobre tatami, tarima o caucho de 6 a 8 mm."
+      ]
+    },
+    {
+      "id": "errores-habituales-con-cuerda-pesada",
+      "heading": "Errores habituales que frenan tu progreso",
+      "level": 2,
+      "paragraphs": [
+        "Intentar superar las 145 rpm con un tubo grueso sobrecarga tendones de muñeca y tibial anterior. La propia masa del cordón marca una cadencia óptima entre 115 y 130 revoluciones por minuto.",
+        "También conviene evitar saltos altos llevando los talones atrás. Ese gesto dispara el pulso sin transferir estabilidad real al desplazamiento en el ring."
+      ],
+      "bullets": [
+        "Apretar el mango en exceso: agarra firme pero sin rigidez.",
+        "Caer de talón: amortigua cada giro con tobillo elástico.",
+        "Saltar sobre asfalto abrasivo: desgasta el PVC en pocas semanas."
+      ]
+    },
+    {
+      "id": "progresion-semanal-para-aguantar-15-minutos",
+      "heading": "Progresión en cuatro semanas hasta el bloque continuo",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de una cuerda fina de 100 gramos a quince minutos directos con tubo pesado suele irritar sóleos y antebrazos. Construye tolerancia de forma gradual durante cuatro semanas.",
+        "Empieza con tres asaltos de tres minutos en la primera semana, sube a tres de cuatro en la segunda, completa tres de cinco en la tercera y enlaza los quince minutos seguidos en la cuarta."
+      ],
+      "callout": {
+        "label": "Transición antes de los paos",
+        "text": "Al terminar los 15 minutos, realiza dos minutos de sombra técnica fluida mientras sientes los hombros activados antes de colocarte los guantes."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa y mide una cuerda de Muay Thai de Tailandia?",
+      "answer": "Un tubo pesado tradicional empleado en los gimnasios tailandeses mide entre 10 y 12 milímetros de grosor exterior y pesa entre 400 y 550 gramos según longitud y empuñadura. Existen variantes rellenas cercanas a los 700 gramos, aunque para sostener quince minutos seguidos el rango de 400 a 500 gramos equilibra mejor el estímulo de hombros y la fluidez articular."
+    },
+    {
+      "question": "¿Es mejor hacer 15 minutos seguidos o 3 asaltos de 5 minutos?",
+      "answer": "Durante las primeras tres semanas conviene dividir la rutina en tres bloques de cinco minutos con un minuto de pausa activa para proteger las muñecas y el tendón de Aquiles. Cuando completes el volumen total con técnica limpia y sin sobrecarga en las pantorrillas, pasar al bloque continuo de quince minutos reproduce fielmente el calentamiento tailandés previo a los paos."
+    },
+    {
+      "question": "¿Se puede entrenar este protocolo descalzo sobre tatami?",
+      "answer": "Sí, en Tailandia se salta descalzo habitualmente sobre tatami de goma EVA firme o sobre la lona acolchada del ring. Hacerlo sin calzado fortalece la musculatura intrínseca del pie y mejora la propiocepción del metatarso, siempre que mantengas rebotes rasantes de dos centímetros sin golpear con el talón. Si tienes molestias plantares o entrenas sobre cemento duro, utiliza zapatillas deportivas con buena amortiguación delantera."
+    },
+    {
+      "question": "¿Cómo adapto la sesión si solo tengo una comba ligera de PVC?",
+      "answer": "Si de momento solo dispones de una cuerda para saltar estándar de 4 o 5 milímetros, mantén exactamente la misma estructura de quince minutos a cadencia de 125 a 135 rpm e incluye tramos cortos de rodillas medias para elevar la exigencia. Cuando quieras replicar la carga muscular del tubo tailandés, cambia a un cable lastrado de 6,4 a 10 milímetros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-boxeo-mma",
+    "mejores-cuerdas-de-cuero-boxeo",
+    "everlast-classic-leather-jump-rope",
+    "everlast-evergrip-pvc-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

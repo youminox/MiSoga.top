@@ -1,0 +1,254 @@
+{
+  "id": 92,
+  "slug": "cada-cuanto-cambiar-cable-acero-senales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Cuándo Cambiar el Cable de tu Comba: 5 Señales de Rotura Inminente",
+  "metaDescription": "Guía técnica en español sobre cuando cambiar el cable de una cuerda de saltar: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "cuando cambiar el cable de una cuerda de saltar",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver cuando cambiar el cable de una cuerda de saltar con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cross Training, boxeo y acondicionamiento con cable rápido",
+    "cableDiameter": "1,8 mm – 4,0 mm (acero trenzado 7x7 o 7x19 con PVC o nailon)",
+    "handleMaterial": "Compatible con cabezales de aluminio o polímero con prisionero o tope",
+    "surfaceNote": "Salta sobre caucho o tapete técnico para triplicar la vida útil de la camisa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1266,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Saber cuando cambiar el cable de una cuerda de saltar depende del desgaste visible antes que del calendario: sustitúyelo cada 2 a 6 meses si entrenas a diario sobre goma, o de inmediato ante cinco señales de fallo. Estas son la pérdida de la funda central dejando acero expuesto, dobleces permanentes en el arco, hilos rotos junto al prisionero, zumbido irregular al girar y aplanamiento u óxido.",
+  "comparisonTable": {
+    "caption": "Las 5 señales de rotura inminente en cables de acero y acción técnica",
+    "headers": [
+      "Señal",
+      "Zona",
+      "Riesgo",
+      "Margen restante",
+      "Acción"
+    ],
+    "rows": [
+      [
+        "Funda pelada",
+        "Centro (15 cm)",
+        "Abrasión del acero",
+        "5 – 15 sesiones",
+        "Funda o reemplazo"
+      ],
+      [
+        "Dobleces o codos",
+        "Arco y cuello",
+        "Fatiga por flexión",
+        "1 – 5 sesiones",
+        "Cambio inmediato"
+      ],
+      [
+        "Hebras abiertas",
+        "Junto al prisionero",
+        "Salida del tope",
+        "Nulo",
+        "Recortar o cambiar"
+      ],
+      [
+        "Silbido irregular",
+        "Tramo central",
+        "Rotura interna oculta",
+        "Muy bajo",
+        "Sustituir repuesto"
+      ],
+      [
+        "Aplanamiento u óxido",
+        "Centro y ojal",
+        "Corte en double unders",
+        "Nulo",
+        "Cambiar y secar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Cambio de cable en segundos",
+      "bestFor": "Deportistas que alternan grosores de acero y necesitan sustituir cables desgastados sin herramientas externas",
+      "category": "Comba modular con cables intercambiables",
+      "cableMaterial": "Acero trenzado recubierto de PVC (4 mm base; 2,5 mm y 8 mm opcionales)",
+      "bearingType": "Doble rodamiento automotriz sellado",
+      "priceRange": "55 € – 99 €",
+      "keySpecs": [
+        "Llave Allen oculta en el mango",
+        "Cables intercambiables de acero",
+        "Aluminio aeroespacial moleteado"
+      ],
+      "pros": [
+        "Reemplaza un cable pelado al instante con su llave integrada",
+        "Admite grosores de 2,5 mm a 8 mm según superficie"
+      ],
+      "cons": [
+        "Los cables extra se venden aparte según pack",
+        "El PVC de 2,5 mm exige tapete fuera del gimnasio"
+      ],
+      "analysis": "La Velites Earth 2.0 resuelve uno de los mayores inconvenientes al detectar desgaste avanzado en una cuerda para saltar: quedarse sin repuesto operativo ni llave a mano antes de empezar la rutina. Su mango de aluminio aeroespacial moleteado esconde una llave Allen integrada dentro de la propia estructura, de modo que retirar un cable con el recubrimiento abierto o con dobleces permanentes lleva menos de un minuto. Viene equipada de serie con un cable de acero recubierto de 4 mm que resiste mejor la abrasión cotidiana que las sogas ultrafinas de competición, y admite repuestos de 2,5 mm cuando buscas máxima cadencia en saltos dobles. Al combinar doble rodamiento sellado con recambio rápido de cables, evita forzar un cordón fatigado hasta que se parta y reduce el riesgo de latigazos durante sesiones de cardio intenso.",
+      "queryES": "Velites Earth 2.0 comba",
+      "queryUS": "Velites Earth 2.0 jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vida-util-cable-acero-segun-uso",
+      "heading": "Cuánto dura un cable de acero según superficie y grosor",
+      "level": 2,
+      "paragraphs": [
+        "No hay una fecha fija para saber cuando cambiar el cable de una cuerda de saltar, porque la fatiga del acero trenzado depende del suelo y del grosor. Un cable de 1,8 o 2,0 mm en entrenamiento comba cardio sobre caucho rinde entre cuatro y seis meses.",
+        "Sobre cemento rugoso o asfalto sin esterilla, esa camisa de PVC se perfora en tres semanas. Los diámetros de 2,5 a 4,0 mm toleran mejor la fricción, aunque ceden si reciben latigazos constantes."
+      ],
+      "bullets": [
+        "Caucho o tarima: 4 a 8 meses (3 a 5 días por semana).",
+        "Cemento pulido: 2 a 4 meses vigilando el punto central.",
+        "Asfalto sin tapete: 2 a 6 semanas en cables finos."
+      ]
+    },
+    {
+      "id": "cinco-senales-rotura-inminente",
+      "heading": "Las 5 señales de rotura inminente en tu comba",
+      "level": 2,
+      "paragraphs": [
+        "Un cable trenzado avisa antes de partirse. Pasar los dedos por el arco tras entrenar protege tu tecnica saltar la cuerda y evita cortes en espinillas o antebrazos.",
+        "La primera alerta aparece en los quince centímetros centrales al pelarse la funda plástica. Si asoma el metal o surgen codos rígidos por pisadas, toca preparar el repuesto."
+      ],
+      "bullets": [
+        "1. Camisa pelada: núcleo metálico expuesto en el centro.",
+        "2. Dobleces permanentes (kinks): quiebres que rompen el giro limpio.",
+        "3. Hebras sueltas junto al prisionero o casquillo.",
+        "4. Silbido o vibración rara por hilos rotos bajo el PVC.",
+        "5. Aplanamiento u óxido oscuro en la zona de impacto."
+      ],
+      "callout": {
+        "label": "Prueba táctil rápida",
+        "text": "Pasa un paño de microfibra por todo el cable cada semana. Si se engancha en microhilos o notas un escalón rígido al curvarlo, cámbialo antes de hacer saltos dobles."
+      }
+    },
+    {
+      "id": "errores-habituales-que-aceleran-rotura",
+      "heading": "Errores habituales que acortan la vida del cable",
+      "level": 2,
+      "paragraphs": [
+        "Un cable nuevo falla antes de tiempo por mal ajuste. Dejar diez centímetros de más azota el suelo en cada vuelta, y apretar en exceso el prisionero corta las hebras 7x7 junto al mango.",
+        "Enrollar la cuerda para saltar en un puño cerrado o aplastarla en la mochila crea memoria angular irreversible en el acero."
+      ],
+      "bullets": [
+        "Saltar sobre aceras rugosas sin alfombrilla protectora.",
+        "Olvidar el tapón de silicona en las puntas recortadas.",
+        "Cortar con alicates romos que abren el trenzado."
+      ]
+    },
+    {
+      "id": "progresion-revision-preventiva-reemplazo",
+      "heading": "Paso a paso de inspección y tabla de progresión",
+      "level": 2,
+      "paragraphs": [
+        "Revisa en tres pasos antes de entrenar: busca cortes en el centro, comprueba que el arco gire sin quiebres y tira de ambos topes para descartar hilos sueltos junto al prisionero.",
+        "Si el PVC está rozado pero el acero sigue íntegro, añade una funda o desplaza el tope usando la reserva. Sigue esta progresión según superficie y volumen."
+      ],
+      "table": {
+        "caption": "Progresión práctica de inspección y reemplazo preventivo",
+        "headers": [
+          "Perfil de uso",
+          "Superficie",
+          "Revisión",
+          "Duración media",
+          "Momento de cambio"
+        ],
+        "rows": [
+          [
+            "Iniciación (2–3 d/sem)",
+            "Caucho o esterilla",
+            "Quincenal",
+            "6 – 9 meses",
+            "Al pelarse 2 cm de funda"
+          ],
+          [
+            "Cardio medio (4 d/sem)",
+            "Tarima o cemento liso",
+            "Semanal",
+            "3 – 5 meses",
+            "Primer brillo metálico"
+          ],
+          [
+            "Double unders (5–6 d/sem)",
+            "Goma de box",
+            "Antes de WOD",
+            "2 – 3 meses",
+            "Al notar zona plana"
+          ],
+          [
+            "Exterior con tapete",
+            "Alfombrilla sobre patio",
+            "Semanal",
+            "4 – 6 meses",
+            "Primer codo o corte"
+          ],
+          [
+            "Asfalto sin tapete",
+            "Hormigón rugoso",
+            "Cada sesión",
+            "2 – 5 semanas",
+            "Al perforar el PVC"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-alargar-vida-nuevo-cable",
+      "heading": "Cómo prolongar la vida útil del cable de repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Al montar el cable nuevo, deja tres a cinco centímetros tras el tope durante dos sesiones antes del corte final. Así regulas la postura sin desperdiciar repuestos.",
+        "Usa tapete técnico en exteriores y cuelga la soga en vertical o en bucles amplios. Limpiar los rodamientos en seco cada mes evita torsiones extra sobre el cable."
+      ],
+      "callout": {
+        "label": "Kit básico en la mochila",
+        "text": "Guarda un cable nuevo, dos topes con prisionero y una llave Allen de 2 mm. Sustituir a tiempo cuesta menos que parar una sesión."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo seguir usando el cable de acero si solo se ha pelado el plástico del centro?",
+      "answer": "Si el recubrimiento de PVC se ha abierto pero todas las hebras de acero siguen intactas, rectas y sin óxido, puedes apurar unas sesiones cubriendo la zona con una funda protectora para comba o cinta resistente. Evita hacer saltos dobles a máxima velocidad y programa el cambio cuanto antes, porque el acero desnudo desgasta el suelo y termina deshilachándose por fricción directa."
+    },
+    {
+      "question": "¿Por qué se rompe casi siempre el cable justo al lado del mango o del tope?",
+      "answer": "La unión junto al cabezal concentra la mayor fatiga mecánica porque soporta la torsión del giro, las paradas bruscas y la presión puntual del tornillo prisionero. Cuando el tornillo se aprieta en exceso corta los hilos exteriores del trenzado, y un ojal metálico con rebabas va serrando la funda. Conservar entre 2 y 3 centímetros de holgura trasera reduce mucho esa tensión."
+    },
+    {
+      "question": "¿Qué diferencia de duración hay entre cable recubierto de PVC y cable de nailon?",
+      "answer": "El nailon suele ofrecer mayor dureza superficial y menor rozamiento contra suelos lisos, por lo que conserva su grosor más tiempo en sesiones intensas de velocidad, aunque resulta algo más rígido si se pisa mal. El PVC aporta un giro más flexible para regular la cadencia en saltos dobles, pero se marca antes en suelos rugosos si entrenas sin alfombrilla protectora."
+    },
+    {
+      "question": "¿Es peligroso entrenar con un cable de acero que ya tiene hilos sueltos?",
+      "answer": "Sí, entrenar con filamentos rotos es un riesgo totalmente evitable con cualquier comba de velocidad. Un hilo suelto se engancha en la ropa, puede causar cortes limpios en pantorrillas, manos o rostro tras un tropiezo y acelera la rotura repentina del cable bajo fuerza centrífuga. Ante el primer hilo levantado, detén la serie y cambia el cable de repuesto de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

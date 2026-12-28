@@ -1,0 +1,211 @@
+{
+  "id": 66,
+  "slug": "test-velocidad-30-segundos-saltos-evaluacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Test de 30 Segundos y 3 Minutos para Medir tu Nivel Real con Cuerda",
+  "metaDescription": "Guía técnica en español sobre test velocidad 30 segundos saltar la cuerda: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "test velocidad 30 segundos saltar la cuerda",
+  "secondaryKeywords": [
+    "cuerdas velocidad crossfit",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver test velocidad 30 segundos saltar la cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Evaluación de velocidad pico (30 s) y resistencia (3 min)",
+    "cableDiameter": "2,0 mm – 2,5 mm (velocidad) o 4,5 – 5,0 mm (PVC)",
+    "handleMaterial": "Aluminio ligero o polímero con rodamiento limpio",
+    "surfaceNote": "Caucho de box, tarima lisa o esterilla de PVC para rebote estable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar el test velocidad 30 segundos saltar la cuerda con fiabilidad, calienta cinco minutos, ajusta la comba al esternón y cuenta solo los giros completos en salto simple alterno durante treinta segundos al máximo ritmo controlado. Tras ocho minutos de pausa, realiza la prueba de tres minutos a cadencia sostenible para medir tu resistencia muscular y comparar ambas velocidades.",
+  "comparisonTable": {
+    "caption": "Baremos de evaluación para los tests de 30 segundos y 3 minutos",
+    "headers": [
+      "Nivel",
+      "Test 30 s",
+      "Cadencia pico",
+      "Test 3 min",
+      "Cortes máx."
+    ],
+    "rows": [
+      [
+        "Inicial",
+        "45 – 60",
+        "90 – 120 RPM",
+        "210 – 270",
+        "4 – 5"
+      ],
+      [
+        "Intermedio",
+        "61 – 80",
+        "122 – 160 RPM",
+        "271 – 360",
+        "2 – 3"
+      ],
+      [
+        "Avanzado",
+        "81 – 98",
+        "162 – 196 RPM",
+        "361 – 440",
+        "1 – 2"
+      ],
+      [
+        "Competitivo",
+        "99 – 115",
+        "198 – 230 RPM",
+        "441 – 510",
+        "0 – 1"
+      ],
+      [
+        "Élite",
+        "116+",
+        "> 232 RPM",
+        "511+",
+        "0"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gymboss Classic Interval Timer",
+      "badge": "Herramienta de medición",
+      "bestFor": "Evaluar bloques de 30 segundos y 3 minutos sin mirar el reloj ni el móvil",
+      "category": "Temporizador de intervalos",
+      "cableMaterial": "Carcasa antigolpes (55 × 44 × 14 mm)",
+      "bearingType": "Vibración + zumbador acústico",
+      "priceRange": "20 € – 32 € / $20 – $28 USD",
+      "keySpecs": [
+        "1 o 2 intervalos (2 s – 99 min)",
+        "Alerta por vibración y pitido",
+        "Clip desmontable de 35 g",
+        "1 pila AAA"
+      ],
+      "pros": [
+        "Aviso táctil directo en la cintura sin bajar la mirada",
+        "Ligero y estable durante sprints de 30 segundos"
+      ],
+      "cons": [
+        "No cuenta saltos automáticamente",
+        "LCD monocroma sin luz trasera"
+      ],
+      "analysis": "Al realizar un test de velocidad de 30 segundos o una prueba de 3 minutos con cuerda para saltar, mirar la muñeca o la pantalla del teléfono rompe la postura cervical y provoca tropiezos en el tramo final. El Gymboss Classic Interval Timer resuelve este problema con un cuerpo compacto de 35 gramos que se fija a la cinturilla mediante su clip trasero y avisa del inicio y el corte con vibración directa sobre la cadera, pitido o ambos a la vez. Puedes programar los dos tiempos de forma independiente —treinta segundos máximos o tres minutos sostenidos— con avisos configurables de uno a nueve segundos. Al mantener la vista al frente toda la serie, obtienes mediciones fiables y repetibles con cualquier comba de velocidad o PVC sin depender de aplicaciones móviles.",
+      "queryES": "Gymboss Classic Interval Timer",
+      "queryUS": "Gymboss Classic Interval Timer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "protocolo-test-velocidad-30-segundos",
+      "heading": "Protocolo paso a paso del test de velocidad en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Esta prueba mide tu velocidad neuromuscular máxima y la coordinación entre muñecas y tobillos. Dedica cinco minutos a movilidad articular y dos series suaves de veinte segundos para activar el rebote.",
+        "Emplea el paso alterno tipo carrera —despegando dos centímetros cada pie por giro— o el salto a dos pies si evalúas base para Cross Training. Suma solo pasadas válidas durante treinta segundos."
+      ],
+      "bullets": [
+        "Cada giro completo bajo ambos pies cuenta como 1 salto válido.",
+        "Si tropiezas, retoma sin parar el reloj desde tu última cifra.",
+        "Graba a 60 fps para confirmar el conteo sobre 90 giros."
+      ]
+    },
+    {
+      "id": "protocolo-resistencia-3-minutos",
+      "heading": "El test de 3 minutos para medir resistencia y economía de salto",
+      "level": 2,
+      "paragraphs": [
+        "El test de 3 minutos evalúa resistencia aeróbica local, tolerancia de sóleos y estabilidad técnica bajo fatiga. Descansa entre seis y ocho minutos tras la prueba rápida antes de comenzar.",
+        "Usa el paso del boxeador o un alterno económico con codos pegados y respiración cada cuatro giros. Evita salir al límite: sostén la cadencia continua sin tensar antebrazos ni encoger rodillas."
+      ],
+      "bullets": [
+        "Registra parciales en los minutos 1 y 2 si alguien te asiste.",
+        "Anota los cortes por enganche como índice de control en fatiga.",
+        "Conserva la misma comba y medida en todas tus evaluaciones."
+      ],
+      "callout": {
+        "label": "Regla de validez",
+        "text": "Mantén siempre el mismo paso, grosor de cable y superficie entre pruebas. Pasar de acero de 2 mm a PVC de 5 mm reduce la cadencia entre un 8 % y un 12 %."
+      }
+    },
+    {
+      "id": "interpretacion-resultados-cadencia-rpm",
+      "heading": "Cómo interpretar marcas, cadencia en RPM e índice de caída",
+      "level": 2,
+      "paragraphs": [
+        "Multiplica por dos tu marca de 30 segundos para obtener la cadencia pico en RPM: 85 giros equivalen a 170 RPM. Divide entre tres el total de 3 minutos para conocer tu ritmo medio.",
+        "Si alcanzas 190 RPM en 30 segundos pero bajas de 130 RPM en 3 minutos, falta resistencia de gemelos y respiración; si ambas quedan bajo 130 RPM, prioriza técnica de rebote corto."
+      ],
+      "bullets": [
+        "Caída menor al 15 %: gran resistencia específica.",
+        "Caída del 16 % al 25 %: perfil equilibrado con margen aeróbico.",
+        "Caída mayor al 25 %: salto excesivo o agarre rígido de mangos."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-falsean-medicion",
+      "heading": "Errores técnicos que alteran la puntuación y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en el test velocidad 30 segundos saltar la cuerda es contar rebotes sin giro completo o multiplicar apoyos tras un tropiezo. Un doble toque entre rotaciones infla la marca hasta un 20 %.",
+        "Usar una soga demasiado larga frena el ritmo porque obliga a abrir los brazos y golpea el piso con fuerza. Pisa el centro del cable y ajusta los mangos entre esternón y axila."
+      ],
+      "bullets": [
+        "Despega menos de 3 centímetros del suelo en saltos simples.",
+        "Mantén la mirada al frente sin inclinar el tronco.",
+        "Coloca esterilla de caucho sobre cemento o asfalto."
+      ]
+    },
+    {
+      "id": "plan-progresion-4-semanas-retest",
+      "heading": "Plan de 4 semanas según tu resultado y cuándo repetir el test",
+      "level": 2,
+      "paragraphs": [
+        "Si fallas en 30 segundos, entrena tres días por semana seis series de veinte segundos al 90 % con cuarenta segundos de pausa, buscando muñecas compactas y tobillo reactivo.",
+        "Si el límite aparece en los 3 minutos, trabaja cuatro bloques de noventa segundos en paso del boxeador con cuarenta y cinco de descanso. Reevalúa cada cuatro semanas tras un día suave."
+      ],
+      "callout": {
+        "label": "Protocolo de retest",
+        "text": "Repite ambos tests cada 28 días antes de entrenar y anota marca en 30 s, total en 3 min, tropiezos y modelo de cuerda para saltar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene hacer el test de 30 segundos en paso alterno o con pies juntos?",
+      "answer": "El paso alterno tipo carrera permite alcanzar mayor frecuencia de giro y es el estándar habitual en pruebas de velocidad con comba, donde los deportistas superan con práctica las 180 revoluciones por minuto. Sin embargo, si entrenas Cross Training y buscas medir tu base técnica para saltos dobles, puedes evaluarte a pies juntos siempre que mantengas exactamente ese mismo criterio en futuras mediciones para comparar datos coherentes."
+    },
+    {
+      "question": "¿Qué cuerda es mejor para evaluar velocidad y resistencia?",
+      "answer": "Para obtener marcas reales en el test de 30 segundos rinde mejor una cuerda de velocidad con rodamientos limpios y cable recubierto de 2,0 a 2,5 milímetros, ya que ofrece mínima resistencia al aire sin perder referencia táctil. En la prueba de 3 minutos también sirve una soga de PVC de 4,5 o 5 milímetros si practicas boxeo, asumiendo una cadencia ligeramente menor por el peso del cordón."
+    },
+    {
+      "question": "¿Qué puntuación se considera buena en el test de 3 minutos?",
+      "answer": "Para una persona adulta que entrena cardio de forma regular, completar entre 270 y 360 saltos en tres minutos con un máximo de dos o tres tropiezos indica una base cardiovascular sólida y buena economía de movimiento. Superar los 400 saltos limpios en ese margen exige un rebote muy rasante sobre el metatarso, codos estables junto al torso y respiración rítmica continua bajo fatiga."
+    },
+    {
+      "question": "¿Sirve el contador de una cuerda inteligente para este test?",
+      "answer": "Las combas equipadas con triple sensor Hall miden con buena fiabilidad hasta 150 revoluciones por minuto, pero en sprints máximos por encima de 180 RPM sus mangos más gruesos y pesados suelen frenar la aceleración natural de la muñeca. Para una evaluación precisa conviene utilizar tu soga habitual de entrenamiento junto a un temporizador con vibración y grabar la prueba en vídeo para verificar el conteo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

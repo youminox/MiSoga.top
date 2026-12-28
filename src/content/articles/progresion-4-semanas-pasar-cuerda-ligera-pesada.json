@@ -1,0 +1,240 @@
+{
+  "id": 190,
+  "slug": "progresion-4-semanas-pasar-cuerda-ligera-pesada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-con-peso-lastre",
+  "title": "Plan de 4 Semanas para Pasar de Cuerda Ligera a Cable de 1 Libra",
+  "metaDescription": "Guía técnica en español sobre progresion pasar de cuerda ligera a pesada: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "progresion pasar de cuerda ligera a pesada",
+  "secondaryKeywords": [
+    "cuerdas con peso lastre",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver progresion pasar de cuerda ligera a pesada con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Progresión de carga y fuerza-resistencia",
+    "cableDiameter": "2,5 mm (ligera) a 9,5 mm (cable de 1 lb)",
+    "handleMaterial": "Polímero antideslizante o aluminio con doble rodamiento",
+    "surfaceNote": "Caucho de 6–8 mm o tarima; usar esterilla sobre cemento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una progresion pasar de cuerda ligera a pesada efectiva requiere cuatro semanas de adaptación escalonada para proteger muñecas, antebrazos y tendón de Aquiles. Empieza combinando tu comba habitual con un cable intermedio de 1/4 lb o 1/2 lb (113–227 g) en series breves, reduce la cadencia de 130 a 90 RPM y reserva intervalos de 20–40 segundos con 1 libra (454 g) para las semanas tres y cuatro.",
+  "comparisonTable": {
+    "caption": "Transición mecánica de carga desde comba ligera hasta cable de 1 libra",
+    "headers": [
+      "Fase",
+      "Peso",
+      "Diámetro",
+      "Cadencia",
+      "Serie tipo"
+    ],
+    "rows": [
+      [
+        "Base ligera",
+        "90–115 g",
+        "2,5–4,0 mm",
+        "125–145 RPM",
+        "2–4 min"
+      ],
+      [
+        "Puente 1/4 lb",
+        "113–140 g",
+        "4,8–5,0 mm",
+        "115–130 RPM",
+        "60–90 s"
+      ],
+      [
+        "Puente 1/2 lb",
+        "227–280 g",
+        "6,0–6,5 mm",
+        "95–115 RPM",
+        "40–60 s"
+      ],
+      [
+        "Carga 1 lb",
+        "454 g (1 lb)",
+        "9,0–9,5 mm",
+        "75–95 RPM",
+        "20–40 s"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope Get Lean Set",
+      "badge": "Puente hacia 1 libra",
+      "bestFor": "Atletas que necesitan cables intermedios antes de dominar 1 libra",
+      "category": "Comba modular lastrada",
+      "cableMaterial": "Acero trenzado recubierto (4,8 mm y 6,4 mm)",
+      "bearingType": "Doble rodamiento sellado con cierre Fast-Clip",
+      "priceRange": "115 € – 145 € / $99 – $129 USD",
+      "keySpecs": [
+        "Cables 113 g y 227 g",
+        "Cierre rápido Fast-Clip",
+        "Mangos aptos hasta 1 lb",
+        "Tallas S, M, L y XL"
+      ],
+      "pros": [
+        "Cubre los dos escalones previos al cable de 1 libra.",
+        "Cambio de cuerda en tres segundos entre series.",
+        "Peso centrado en el cable sin curvaturas."
+      ],
+      "cons": [
+        "El cable de 1 lb se compra aparte.",
+        "Exige elegir talla según estatura."
+      ],
+      "analysis": "Dar el salto directo desde una comba de velocidad de cien gramos hasta una soga de 1 libra suele colapsar los flexores del antebrazo y acortar el arco por fatiga temprana. El Crossrope Get Lean Set actúa como puente mecánico ideal durante las tres primeras semanas del plan porque incluye cables lastrados de 1/4 lb (113 g) y 1/2 lb (227 g) con masa repartida a lo largo del acero recubierto. Gracias al cabezal Fast-Clip cambias de grosor en tres segundos durante el descanso entre bloques de entrenamiento comba cardio, acostumbrando muñecas y hombros a la fuerza centrífuga creciente sin alterar la postura. Además, sus mangos Slim Handles con doble rodamiento sellado soportan oficialmente hasta el cable de 1 lb (454 g), de modo que basta añadir esa cuerda suelta cuando completes la adaptación.",
+      "queryES": "Crossrope Get Lean Set comba lastrada",
+      "queryUS": "Crossrope Get Lean Set weighted jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-saltar-de-golpe-a-una-libra",
+      "heading": "Por qué no conviene pasar directamente de una cuerda ligera a 1 libra",
+      "level": 2,
+      "paragraphs": [
+        "Una cuerda para saltar convencional pesa unos cien gramos y gira casi sin resistencia. Un cable de 1 libra (454 g) cuadruplica esa masa y multiplica la fuerza centrífuga que soportan hombros, antebrazos y dedos.",
+        "Cambiar de golpe sin una progresion pasar de cuerda ligera a pesada agota el agarre en treinta segundos: los codos se abren, el arco baja y los apoyos pierden elasticidad."
+      ],
+      "bullets": [
+        "Tendones del antebrazo tardan más en adaptarse que el pulso.",
+        "La cadencia baja de 130 a 85 RPM y modifica el ritmo.",
+        "Usar cuerdas con peso lastre de 225 g previene sobrecargas."
+      ]
+    },
+    {
+      "id": "requisitos-previos-y-ajustes-tecnicos",
+      "heading": "Requisitos previos y ajustes en la técnica de salto",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, completa tres minutos seguidos con tu comba ligera. Ajusta además la longitud: una soga de 9 mm pide uno o dos centímetros extra frente a una speed rope fina.",
+        "En la tecnica saltar la cuerda con peso, el giro nace de muñecas firmes cerca de la cadera. Sujeta los mangos con palma completa para controlar la inercia sin tensar el cuello."
+      ],
+      "bullets": [
+        "Rebote bajo de 2–4 cm sobre metatarsos.",
+        "Codos pegados a las costillas y hombros relajados.",
+        "Esterilla de caucho de 6–8 mm sobre cemento."
+      ],
+      "callout": {
+        "label": "Ajuste clave de cadencia",
+        "text": "Con 1 libra no busques velocidad máxima. Acepta un giro estable (75–95 RPM) y coordina el tobillo con el sonido del cable al rozar la base."
+      }
+    },
+    {
+      "id": "plan-4-semanas-semana-a-semana",
+      "heading": "Plan de 4 semanas paso a paso hacia el cable de 1 libra",
+      "level": 2,
+      "paragraphs": [
+        "Entrena tres días por semana con 48 horas de pausa entre sesiones. En las semanas 1 y 2 fortaleces muñecas y escápulas con un cable puente; en las semanas 3 y 4 introduces la libra completa.",
+        "Si notas quemazón aguda en antebrazos o tropiezas dos veces seguidas por fatiga postural, corta el intervalo cinco segundos antes para priorizar calidad técnica."
+      ],
+      "table": {
+        "caption": "Calendario de 4 semanas (3 días/semana, 18–22 min)",
+        "headers": [
+          "Semana",
+          "Carga",
+          "Bloque principal",
+          "Pausa",
+          "Foco"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "Ligera + 1/4 lb",
+            "8 × 45 s (4 + 4)",
+            "30 s",
+            "Codos y rebote"
+          ],
+          [
+            "Semana 2",
+            "1/2 lb (227 g)",
+            "10 × 45 s",
+            "30 s",
+            "Ritmo a 100 RPM"
+          ],
+          [
+            "Semana 3",
+            "1/2 lb + 1 lb",
+            "6 × 40 s + 4 × 25 s",
+            "35 s",
+            "Inercia de 1 lb"
+          ],
+          [
+            "Semana 4",
+            "1 lb (454 g)",
+            "8 × 35 s + 2 min ligera",
+            "35 s",
+            "Técnica a 85 RPM"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-habituales-y-como-corregirlos",
+      "heading": "Errores habituales al subir peso y cómo corregirlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es elevar las rodillas o encoger talones atrás para compensar un giro lento. Ese gesto rompe la economía de salto y sobrecarga gemelos y fascia plantar.",
+        "También penaliza abrir los brazos en V para frenar la soga: estrecha el arco vertical y hace que el cable pesado golpee las punteras."
+      ],
+      "bullets": [
+        "Error: apretar demasiado los mangos. Solución: agarre firme sin rigidez.",
+        "Error: encorvar la espalda. Solución: mirada al frente y pecho alto.",
+        "Error: saltar a diario con 1 lb. Solución: alternar con comba ligera."
+      ]
+    },
+    {
+      "id": "como-mantener-progreso-despues-de-semana-4",
+      "heading": "Cómo entrenar tras completar la semana cuatro con 1 libra",
+      "level": 2,
+      "paragraphs": [
+        "Al superar la cuarta semana podrás encadenar ocho a diez series limpias de 1 libra dentro de una sesión de entrenamiento comba cardio. Combina entonces fuerza-resistencia pesada con bloques ligeros de agilidad.",
+        "Usa la soga de 454 g al inicio, con el sistema nervioso fresco, y pasa luego a un cable fino de 2,5 o 5 mm para ganar velocidad de pies."
+      ],
+      "bullets": [
+        "Sesión contraste: 6 × 30 s (1 lb) + 6 × 45 s (ligera).",
+        "Estira flexores de muñeca y sóleo al terminar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se tarda en adaptarse a una cuerda de 1 libra?",
+      "answer": "La mayoría de personas con experiencia básica en comba ligera necesita entre tres y cuatro semanas realizando tres sesiones semanales para tolerar intervalos de 30 a 40 segundos con un cable de 1 libra (454 gramos). Los pulmones suelen adaptarse en diez días, pero los flexores del antebrazo, los rotadores del hombro y el tendón de Aquiles requieren cuatro semanas completas de carga progresiva."
+    },
+    {
+      "question": "¿Puedo hacer saltos dobles o cruces con una soga de 1 libra?",
+      "answer": "Técnicamente es posible ejecutar cruces frontales amplios e incluso algún salto doble aislado, pero no es el propósito de un cable de 454 gramos. La alta inercia y el grosor cercano a 9,5 mm aumentan la carga sobre muñecas y hombros al acelerar por encima de 120 RPM. Reserva los double unders y trucos rápidos para cuerdas ligeras de 2,5 a 5 milímetros."
+    },
+    {
+      "question": "¿Qué hago si solo tengo una comba ligera y la de 1 libra sin peso intermedio?",
+      "answer": "Si no dispones de un cable puente de 1/4 lb o 1/2 lb, alarga el tiempo de transición alternando dentro de la misma sesión bloques de 60 segundos con la cuerda ligera y ráfagas muy cortas de 15 a 20 segundos con la soga de 1 libra durante las dos primeras semanas, descansando 45 segundos entre series para que la postura nunca se degrade."
+    },
+    {
+      "question": "¿Es normal sentir agujetas en antebrazos y trapecios al cambiar de cuerda?",
+      "answer": "Sí, resulta completamente normal notar fatiga o congestión muscular en antebrazos, deltoides laterales y trapecio medio durante las dos primeras semanas, ya que el cable lastrado exige estabilizar la cintura escapular de forma continua. En cambio, un pinchazo agudo en la cara externa del codo o en el tendón de Aquiles indica exceso de volumen y obliga a reducir series."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-con-peso-lastre",
+    "mejores-sogas-pesadas-battle-jump-rope",
+    "velites-earth-2-0",
+    "crossrope-get-lean-set",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

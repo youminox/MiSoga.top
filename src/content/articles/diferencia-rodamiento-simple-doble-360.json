@@ -1,0 +1,245 @@
+{
+  "id": 112,
+  "slug": "diferencia-rodamiento-simple-doble-360",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Rodamiento Simple vs Doble Rodamiento 360° en Cuerdas de Velocidad",
+  "metaDescription": "Guía técnica en español sobre diferencia rodamiento simple y doble 360 comba: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "diferencia rodamiento simple y doble 360 comba",
+  "secondaryKeywords": [
+    "cuerdas velocidad crossfit",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver diferencia rodamiento simple y doble 360 comba con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cuerdas de velocidad CrossFit, double unders y cardio de alta cadencia",
+    "cableDiameter": "1,8 mm – 2,5 mm (acero trenzado recubierto de PVC o nailon)",
+    "handleMaterial": "Aluminio mecanizado o polímero técnico con rodamientos sellados",
+    "surfaceNote": "Caucho de gimnasio o esterilla lisa para evitar abrasión y holguras prematuras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia rodamiento simple y doble 360 comba radica en cómo absorben la torsión y el ángulo del cable. Un rodamiento simple monta un único cojinete axial que gira fluido en línea recta, pero se frena si inclinas las muñecas. El doble rodamiento 360° combina dos cojinetes y un cabezal pivotante omnidireccional, eliminando tirones excéntricos y manteniendo la velocidad constante en double unders.",
+  "comparisonTable": {
+    "caption": "Comparativa mecánica: rodamiento simple frente a doble rodamiento 360°",
+    "headers": [
+      "Parámetro",
+      "Rodamiento simple",
+      "Doble rodamiento 360°",
+      "Impacto en el salto"
+    ],
+    "rows": [
+      [
+        "Ejes de libertad",
+        "Solo giro axial",
+        "Doble eje + pivote 360°",
+        "Evita torsión del cable"
+      ],
+      [
+        "Fricción angular",
+        "Sube sobre 30°",
+        "Estable con asimetría",
+        "Menor fatiga de antebrazo"
+      ],
+      [
+        "Cadencia máxima",
+        "140–180 rpm",
+        "+200 rpm sostenidas",
+        "Fluidez en double unders"
+      ],
+      [
+        "Desgaste",
+        "Holgura lateral rápida",
+        "Carga repartida en 2 pistas",
+        "Mayor vida útil diaria"
+      ],
+      [
+        "Mantenimiento",
+        "Sensible a magnesio",
+        "Cartuchos sellados ABEC",
+        "Giro limpio con poco ajuste"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picsil Bee Rope",
+      "badge": "Referencia en doble rodamiento 360°",
+      "bestFor": "Atletas de CrossFit y fitness funcional que quieren eliminar tirones de cable y progresar en double unders",
+      "category": "Comba de velocidad Cross Training",
+      "cableMaterial": "Acero trenzado recubierto de PVC (2,5 mm)",
+      "bearingType": "Doble rodamiento de alta velocidad",
+      "priceRange": "29 € – 39 € / $32 – $42 USD",
+      "keySpecs": [
+        "Mangos de aluminio de 14 cm",
+        "Cable de acero + PVC de 2,5 mm",
+        "Doble rodamiento concéntrico",
+        "Autoajuste rápido sin llaves"
+      ],
+      "pros": [
+        "Rotación fluida que absorbe pequeñas asimetrías de muñeca",
+        "Autoajuste sin tornillos para adaptar la altura al instante"
+      ],
+      "cons": [
+        "El aluminio liso pide magnesio ligero con manos húmedas",
+        "Necesita caucho o tapete para no pelar el recubrimiento de PVC"
+      ],
+      "analysis": "Para comprobar en la práctica cómo rinde un cabezal avanzado frente a una soga básica, la Picsil Bee Rope es un ejemplo muy ilustrativo dentro de las cuerdas velocidad crossfit. Sus mangos de aluminio ligero de 14 centímetros integran un sistema de doble rodamiento que estabiliza el eje del cable incluso cuando la fatiga de hombros altera el ángulo de tus manos. En lugar de transmitir vibraciones secas a la muñeca, el conjunto gira de forma concéntrica y conserva la inercia del cable de acero recubierto de 2,5 mm entre salto y salto. Además, su mecanismo de autoajuste sin llaves permite acortar la cuerda para saltar conforme bajas los codos y mejoras tu eficiencia postural. Si vienes de una comba escolar o de un rodamiento simple con juego lateral, notarás de inmediato un arco más predecible y silencioso.",
+      "queryES": "Picsil Bee Rope comba velocidad",
+      "queryUS": "Picsil Bee Rope speed jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-rodamiento-simple-vs-doble-360",
+      "heading": "Cómo funciona un rodamiento simple frente al doble rodamiento 360°",
+      "level": 2,
+      "paragraphs": [
+        "En una cuerda para saltar de rodamiento simple, un cojinete gira dentro del mango. Si mantienes ángulo fijo, rota suave; si adelantas una mano, el cable empuja de costado y frena la pista.",
+        "El doble rodamiento 360° integra dos cojinetes y un ojal pivotante omnidireccional. Uno soporta la tracción centrífuga de la soga y el otro absorbe cargas laterales en cada vuelta."
+      ],
+      "bullets": [
+        "Evita el cabeceo del cabezal bajo alta tensión.",
+        "Anula el efecto muelle cuando el cable sale inclinado.",
+        "Los sellos protegen las bolas de sudor y magnesio."
+      ],
+      "callout": {
+        "label": "Principio mecánico",
+        "text": "Un giro suave en vacío no garantiza fluidez real: la diferencia aparece bajo tracción por encima de 150 revoluciones por minuto."
+      }
+    },
+    {
+      "id": "impacto-en-double-unders-y-cadencia",
+      "heading": "Diferencias reales al ejecutar double unders y series de velocidad",
+      "level": 2,
+      "paragraphs": [
+        "En un entrenamiento comba cardio con simples, el rodamiento simple cumple bien. Al acelerar hacia double unders, cualquier desalineación multiplica la fricción y corta la serie.",
+        "Con doble rodamiento 360°, la muñeca transmite velocidad limpia sin agarrotamientos. Reduces la fatiga en antebrazos y mantienes cadencia estable toda la serie."
+      ],
+      "bullets": [
+        "Menos tropiezos al final de bloques largos.",
+        "Arco estable que permite saltar más bajo.",
+        "Transiciones fluidas en pasos y cambios de ritmo."
+      ]
+    },
+    {
+      "id": "guia-paso-a-paso-evaluar-y-mantener-rodamientos",
+      "heading": "Cómo comprobar y mantener tus rodamientos paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para revisar tu comba, sujeta el mango vertical, tira suave del cabezal simulando tensión y gíralo con el pulgar. Un rodamiento sano rueda continuo, sin clics.",
+        "Si notas arena o freno, limpia con paño seco y aire comprimido antes de aplicar una gota de lubricante seco PTFE. Evita grasas que atrapan polvo."
+      ],
+      "bullets": [
+        "Comprueba la holgura radial antes de cambiar el cable.",
+        "No sumerjas mangos ni uses disolventes agresivos.",
+        "Sustituye los cartuchos si persiste el rozamiento."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-elegir-y-saltar",
+      "heading": "Errores frecuentes al elegir sistema de giro y entrenar velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Muchos atletas confunden juego lateral excesivo con velocidad. Si el cabezal golpea la carcasa al agitar el mango, esa holgura provoca vibraciones y fatiga prematura en la soga.",
+        "Recuerda también que un eje 360° no corrige fallos de tecnica saltar la cuerda, como retrasar los codos o llevar cable largo. El rodamiento optimiza el giro, pero exige muñecas adelantadas."
+      ],
+      "bullets": [
+        "Evita saltar sobre asfalto rugoso con cable fino recubierto.",
+        "No aprietes de más las tapas traseras sobre la pista externa.",
+        "Guarda la cuerda enrollada sin doblar junto al casquillo."
+      ],
+      "callout": {
+        "label": "Diagnóstico rápido",
+        "text": "Si un mango gira cinco segundos bajo tracción y el otro frena en menos de uno, hay un rodamiento sucio o deformado."
+      }
+    },
+    {
+      "id": "progresion-tecnica-segun-rodamiento",
+      "heading": "Progresión práctica para aprovechar el giro 360° en cuatro semanas",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de un rodamiento simple lento a uno doble 360° suele provocar tropiezos iniciales porque el cable acelera con mínimo impulso. Dedica dos semanas a recalibrar la muñeca en simples.",
+        "Aplica esta progresión en cuatro semanas para consolidar la cadencia sin sobrecargar gemelos ni flexores del antebrazo."
+      ],
+      "table": {
+        "caption": "Tabla práctica de progresión técnica según tipo de rodamiento",
+        "headers": [
+          "Fase",
+          "Sistema",
+          "Bloque técnico",
+          "Cadencia",
+          "Control clave"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "Simple o 360°",
+            "4 × 60 simples",
+            "130–150 rpm",
+            "Muñecas delante de cadera"
+          ],
+          [
+            "Semana 2",
+            "Doble 360°",
+            "5 × (10 simples + 3 dobles)",
+            "160–180 rpm",
+            "Codos pegados al tronco"
+          ],
+          [
+            "Semana 3",
+            "Doble 360°",
+            "6 × 15 double unders",
+            "180–200 rpm",
+            "Agarre en pinza suelto"
+          ],
+          [
+            "Semana 4",
+            "Doble 360°",
+            "4 × 30 dobles tras remo",
+            "190+ rpm",
+            "Salto constante en fatiga"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre rodamiento simple y doble rodamiento 360°?",
+      "answer": "La diferencia clave reside en el control de la torsión y la fricción lateral. Un rodamiento simple emplea un único cojinete axial que responde bien en giros rectos y lentos, pero pierde fluidez cuando inclinas el mango. El doble rodamiento 360° utiliza dos cojinetes y un pivote omnidireccional para mantener el giro concéntrico y suave aunque varíes el ángulo de las muñecas durante series rápidas."
+    },
+    {
+      "question": "¿Necesito doble rodamiento 360° para empezar a saltar la cuerda?",
+      "answer": "No es imprescindible en tus primeras semanas si solo realizas saltos simples a ritmo moderado para mejorar tu condición aeróbica. De hecho, una comba de PVC o un rodamiento simple ligero puede ayudarte a sentir mejor la inercia del cable. Sin embargo, si planeas aprender double unders, boxeo técnico o sesiones de Cross Training, invertir desde el inicio en doble rodamiento 360° evita cambiar de material en pocos meses."
+    },
+    {
+      "question": "¿Por qué se bloquea o suena arenoso el rodamiento de mi comba de velocidad?",
+      "answer": "En la mayoría de los casos ocurre por acumulación de polvo, magnesio de gimnasio y pelusa en la junta del cabezal, o por aplicar lubricantes aceitosos que forman pasta con la suciedad. También puede deformarse una pista interna si el mango recibe golpes fuertes contra suelo duro. Limpia el exterior con aire seco, comprueba si el cable roza con el casquillo y cambia el cartucho si el bloqueo continúa."
+    },
+    {
+      "question": "¿Cuánto duran los rodamientos de una cuerda para saltar de CrossFit?",
+      "answer": "Un juego de rodamientos sellados de calidad suele durar entre seis meses y dos años de uso frecuente, dependiendo de la superficie de salto y del cuidado al transportar la comba. Entrenar sobre caucho liso o esterilla reduce los latigazos y alarga la vida mecánica. Si entrenas cuatro o cinco días por semana con alto volumen de saltos dobles, conviene revisar la suavidad del eje cada mes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

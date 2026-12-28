@@ -1,0 +1,243 @@
+{
+  "id": 39,
+  "slug": "como-quitar-memoria-y-curvas-cuerda-pvc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Cómo Quitar las Curvas y la Memoria a una Cuerda de PVC Nueva",
+  "metaDescription": "Guía técnica en español sobre como quitar dobleces y memoria a una cuerda nueva: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "como quitar dobleces y memoria a una cuerda nueva",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como quitar dobleces y memoria a una cuerda nueva con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Boxeo, freestyle y cardio técnico con PVC",
+    "cableDiameter": "4,0 mm – 6,0 mm (PVC macizo o con núcleo)",
+    "handleMaterial": "Polímero irrompible o aluminio con cierre snap-lock",
+    "surfaceNote": "Estabilizar en interior templado antes de rodar sobre goma o tarima"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para resolver como quitar dobleces y memoria a una cuerda nueva de PVC, sumerge únicamente el cordón en agua tibia a 45–55 °C durante 5 a 8 minutos, estíralo suavemente con tensión constante hasta que enfríe y cuélgalo en vertical toda la noche con un peso ligero en los mangos. Evita agua hirviendo para no cristalizar el polímero ni deformar su sección.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de métodos para eliminar la memoria del PVC",
+    "headers": [
+      "Método",
+      "Temperatura",
+      "Tiempo",
+      "Riesgo PVC",
+      "Eficacia"
+    ],
+    "rows": [
+      [
+        "Baño de agua tibia",
+        "45 – 55 °C",
+        "5 – 8 min",
+        "Muy bajo",
+        "95 % (dobleces)"
+      ],
+      [
+        "Secador de mano",
+        "Media (15 cm)",
+        "60 – 90 s",
+        "Bajo-medio",
+        "85 % (rápido)"
+      ],
+      [
+        "Colgado con peso",
+        "20 – 25 °C",
+        "12 – 24 h",
+        "Nulo",
+        "75 % (ondas)"
+      ],
+      [
+        "Rodaje al sol suave",
+        "25 – 30 °C",
+        "10 – 15 min",
+        "Bajo",
+        "80 % (arco)"
+      ],
+      [
+        "Agua hirviendo",
+        "95 – 100 °C",
+        "No usar",
+        "Crítico",
+        "Daña el núcleo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Boxer 5mm",
+      "badge": "PVC macizo con núcleo estable",
+      "bestFor": "Quienes buscan una soga de 5 mm que pierda la memoria rápido y mantenga arco firme",
+      "category": "Cuerda de PVC para boxeo y mantenimiento",
+      "cableMaterial": "Cordón de PVC macizo de 5,0 mm con alma interna anti-estiramiento",
+      "bearingType": "Anillo de giro directo de baja fricción",
+      "priceRange": "18 € – 26 € / $18 – $24 USD",
+      "keySpecs": [
+        "Longitud inicial de 3,05 m recortable con cierre snap-lock",
+        "Cordón de 5 mm resistente a la abrasión en exterior",
+        "Mangos largos de 20 cm en polímero irrompible"
+      ],
+      "pros": [
+        "Su núcleo interno impide deformaciones permanentes al aplicar calor moderado",
+        "Recupera la caída vertical en pocas horas tras el desembalaje"
+      ],
+      "cons": [
+        "En ambientes inferiores a 10 °C requiere calentamiento previo del cable",
+        "Menos veloz que un cable de acero de 2,0 mm en series dobles largas"
+      ],
+      "analysis": "Cuando estrenas una comba de PVC económica, el problema habitual es que el cordón hueco se aplasta en el empaque y conserva pliegues irregulares durante semanas. La Elite SRS Boxer 5mm evita ese defecto gracias a su compuesto de PVC macizo de 5,0 mm reforzado con hilo interno anti-estiramiento. Aunque también llega enrollada de fábrica, basta un baño breve en agua tibia o colgarla una noche en vertical para que recupere una parábola limpia, estable y predecible desde el primer asalto. Sus mangos de 20 cm en polímero irrompible ofrecen un agarre cómodo al aplicar tensión controlada sin forzar las muñecas, mientras que el cierre snap-lock permite desmontar el cordón en segundos para enderezarlo, comprobar la simetría entre ambos lados y ajustar la longitud definitiva con total precisión práctica.",
+      "queryES": "Elite SRS Boxer 5mm PVC comba",
+      "queryUS": "Elite SRS Boxer 5mm PVC jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cuerda-pvc-viene-con-curvas",
+      "heading": "Por qué una cuerda de PVC nueva trae memoria y dobleces",
+      "level": 2,
+      "paragraphs": [
+        "El policloruro de vinilo de una cuerda para saltar se extruye en caliente y se bobina casi al instante en rollos compactos. Durante el transporte y almacenaje en frío, el polímero se estabiliza adoptando esa espiral cerrada como posición de reposo.",
+        "Al estrenar la comba, esa memoria elástica produce ondas que golpean tobillos y acortan el arco útil. Los cordones huecos sufren pliegues planos muy marcados, mientras que los macizos de 5 mm con núcleo textil conservan curvas más abiertas pero rígidas bajo 15 °C."
+      ],
+      "bullets": [
+        "PVC hueco: se aplasta en los dobleces del envase y tarda más en redondearse.",
+        "PVC macizo con núcleo: tolera mejor la tracción y responde rápido al templado.",
+        "Temperatura baja: bajo 12 °C el plastificante pierde flexibilidad y aumenta los rebotes."
+      ]
+    },
+    {
+      "id": "metodos-seguros-quitar-memoria-pvc",
+      "heading": "Métodos paso a paso para alisar el PVC sin dañar el polímero",
+      "level": 2,
+      "paragraphs": [
+        "El baño térmico controlado es la vía más uniforme. Retira un mango si monta cierre snap-lock, o deja ambas empuñaduras fuera del agua para proteger casquillos y rodamientos. Sumerge solo el PVC en agua a 45–55 °C durante seis minutos.",
+        "Al sacarlo, pisa un extremo o sujétalo a un gancho y mantén tracción firme dos minutos hasta que enfríe. Si prefieres trabajar en seco, pasa un secador a potencia media a 15 cm en movimiento constante antes de colgar la soga."
+      ],
+      "bullets": [
+        "Comprueba que el agua tibia se soporte al tacto antes de introducir el cordón.",
+        "Mantén los mangos secos en todo momento.",
+        "Cuelga la cuerda en vertical 12 horas con un peso simétrico si persiste alguna onda."
+      ],
+      "callout": {
+        "label": "Precaución térmica",
+        "text": "Nunca superes los 65 °C ni uses pistolas de calor industrial: volatilizan los plastificantes, vuelven quebradizo el PVC y deforman el núcleo."
+      }
+    },
+    {
+      "id": "progresion-practica-primeras-sesiones",
+      "heading": "Tabla práctica de progresión para asentar la comba",
+      "level": 2,
+      "paragraphs": [
+        "Incluso tras el templado inicial, el PVC necesita cuatro sesiones cortas para que la fuerza centrífuga termine de asentar la parábola sobre tarima o caucho."
+      ],
+      "table": {
+        "caption": "Plan de rodaje progresivo en 4 sesiones para estabilizar PVC nuevo",
+        "headers": [
+          "Sesión",
+          "Duración",
+          "Superficie",
+          "Efecto en el PVC"
+        ],
+        "rows": [
+          [
+            "Día 1",
+            "4 × 2 min · 100 RPM",
+            "Caucho o tarima",
+            "Elimina ondas residuales"
+          ],
+          [
+            "Día 2",
+            "5 × 3 min · 115 RPM",
+            "Caucho o tatami",
+            "Estabiliza paso del boxeador"
+          ],
+          [
+            "Día 3",
+            "6 × 3 min · 125 RPM",
+            "Interior liso",
+            "Valida talla antes de cortar"
+          ],
+          [
+            "Día 4",
+            "Mixtas · 135+ RPM",
+            "Mixta o exterior liso",
+            "Permite cruces limpios"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-habituales-al-enderezar-soga",
+      "heading": "Errores habituales que deforman o agrietan el cable",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave es hervir el cordón a 95–100 °C dentro de una olla. El PVC se reblandece en exceso, copia el relieve del recipiente y pierde recuperación elástica de forma irreversible.",
+        "También conviene evitar estrenar la cuerda en invierno sobre hormigón helado: el impacto en frío abre microfisuras que parten la cubierta en la zona de roce."
+      ],
+      "bullets": [
+        "No enrolles la soga alrededor de los mangos tras entrenar.",
+        "Evita nudos para acortar provisionalmente, pues marcan quiebres permanentes.",
+        "No la dejes sobre radiadores ni bajo el parabrisas en verano."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-cuidado-preventivo",
+      "heading": "Cómo colgar y guardar la cuerda para que no recupere la memoria",
+      "level": 2,
+      "paragraphs": [
+        "En casa, cuelga la cuerda para saltar por su centro sobre un gancho ancho redondeado de al menos 4 cm de radio para no marcar un ángulo agudo.",
+        "Para llevarla en mochila, forma aros amplios de 25 a 30 cm sujetos con cinta de velcro suave, evitando comprimirla contra objetos duros."
+      ],
+      "bullets": [
+        "Usa colgador ancho si entrenas en casa para conservar la simetría.",
+        "En mochila, emplea funda circular amplia sin doblar el cordón a presión."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Completa tres sesiones tras quitar la memoria antes de cortar el sobrante: el PVC recién asentado suele ganar entre 1,5 y 3 cm de longitud."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en quitarse la memoria a una cuerda de PVC nueva?",
+      "answer": "Si aplicas el baño de agua tibia a 45–55 °C seguido de estiramiento bajo tensión y colgado vertical durante una noche, eliminarás cerca del 95 % de las curvas antes de tu primer entrenamiento. Sin tratamiento térmico previo, una comba de PVC suele necesitar entre cuatro y seis sesiones de rodaje en clima templado para perder por completo las ondas del embalaje."
+    },
+    {
+      "question": "¿Se puede usar secador de pelo en lugar de agua caliente para alisar la soga?",
+      "answer": "Sí, el secador doméstico funciona muy bien para corregir dobleces puntuales sin mojar los mangos ni dañar los rodamientos. Configúralo en temperatura media, mantén una distancia prudente de unos 15 cm y desplaza el flujo de aire de forma continua de un extremo a otro durante 60 a 90 segundos mientras sostienes el cable tenso hasta que recupere su firmeza."
+    },
+    {
+      "question": "¿Por qué mi cuerda para saltar vuelve a torcerse aunque ya la enderecé?",
+      "answer": "Ocurre principalmente por dos motivos habituales: enrollar la comba en espirales muy apretadas alrededor de las empuñaduras tras entrenar, o guardarla en ambientes fríos dentro de una mochila deportiva muy comprimida. Para evitar que reaparezcan los dobleces, cuélgala siempre extendida sobre un soporte ancho en casa o transpórtala en aros amplios de al menos 25 cm sujetos con cinta de velcro."
+    },
+    {
+      "question": "¿Este método sirve también para cables de acero recubiertos de PVC?",
+      "answer": "No conviene aplicarlo igual si el alma interior es de acero trenzado. Cuando un cable metálico presenta un pliegue en ángulo vivo, el metal ya ha sufrido deformación plástica irreversible y ni el agua tibia ni el secador lograrán dejarlo recto; en ese caso puedes colgarlo en vertical para suavizar curvas abiertas o sustituirlo por un cable de repuesto nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

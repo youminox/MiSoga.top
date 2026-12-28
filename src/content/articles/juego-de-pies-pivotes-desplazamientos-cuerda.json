@@ -1,0 +1,210 @@
+{
+  "id": 68,
+  "slug": "juego-de-pies-pivotes-desplazamientos-cuerda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-boxeo-combate",
+  "title": "Ejercicios de Footwork de Boxeo con Cuerda: Pivotes y Laterales",
+  "metaDescription": "Guía técnica en español sobre ejercicios footwork boxeo con cuerda: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "ejercicios footwork boxeo con cuerda",
+  "secondaryKeywords": [
+    "cuerdas boxeo combate",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver ejercicios footwork boxeo con cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Footwork de boxeo, pivotes y desplazamientos laterales",
+    "cableDiameter": "4,5 mm – 5,0 mm (PVC macizo) o cuero engrasado",
+    "handleMaterial": "Polímero largo antideslizante (16 – 20 cm)",
+    "surfaceNote": "Tarima de madera, tatami firme o tapete de caucho de 6 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los ejercicios footwork boxeo con cuerda conectan la mecánica de guardia con el ritmo continuo mediante pasos deslizantes laterales, avances cortos y pivotes de 45 a 90 grados sobre el metatarso. Para ejecutarlos sin frenar el giro, pega los codos a las costillas, rota desde las muñecas con cable de PVC de 5 mm o cuero y muévete en pasos de 15 a 25 cm al ritmo de cada rotación.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de progresión para dominar laterales y pivotes con cuerda",
+    "headers": [
+      "Nivel",
+      "Ejercicio",
+      "Trayectoria / Ángulo",
+      "Cadencia",
+      "Bloque"
+    ],
+    "rows": [
+      [
+        "1. Base",
+        "Desplazamiento lateral",
+        "20–25 cm izquierda / derecha",
+        "125–135 rpm",
+        "4 × 60 s"
+      ],
+      [
+        "2. Eje lineal",
+        "Avance y retroceso",
+        "3 pasos adelante / atrás",
+        "130–140 rpm",
+        "4 × 90 s"
+      ],
+      [
+        "3. Ángulo corto",
+        "Pivote en guardia",
+        "Giro 45° sobre pie adelantado",
+        "130–145 rpm",
+        "3 × 2 min"
+      ],
+      [
+        "4. Salida lateral",
+        "Pivote abierto 90°",
+        "Giro 90° cada 8 rotaciones",
+        "135–150 rpm",
+        "3 × 3 min"
+      ],
+      [
+        "5. Combate",
+        "Circuito en cuadro",
+        "Laterales + pivotes libres",
+        "140–160 rpm",
+        "4 × 3 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Boxer 5mm",
+      "badge": "Referencia para Footwork",
+      "bestFor": "Boxeadores que entrenan desplazamientos laterales, cambios de ángulo y pivotes manteniendo referencia táctil del arco",
+      "category": "Cuerda para saltar de PVC sólido para boxeo",
+      "cableMaterial": "PVC macizo de 5,0 mm con núcleo anti-estiramiento",
+      "bearingType": "Eje directo de baja fricción sin holguras",
+      "priceRange": "18 € – 26 € / $18 – $24 USD",
+      "keySpecs": [
+        "Cordón PVC de 5,0 mm",
+        "Mangos largos de 20 cm",
+        "Longitud 3,05 m con snap-lock"
+      ],
+      "pros": [
+        "Devuelve una sensación nítida del arco al pivotar o desplazarse",
+        "Mangos largos que ayudan a mantener los codos pegados al torso"
+      ],
+      "cons": [
+        "El PVC se vuelve más rígido al entrenar en exteriores fríos",
+        "Más lenta que un cable de acero fino en saltos dobles"
+      ],
+      "analysis": "Al practicar ejercicios footwork boxeo con cuerda, el mayor problema surge cuando cambias de dirección o rotas la cadera: un cable demasiado ligero pierde tensión lateral y acaba chocando contra las zapatillas. La Elite SRS Boxer 5mm evita ese fallo gracias a su cordón de PVC macizo de cinco milímetros con núcleo anti-estiramiento, capaz de mantener una parábola redonda y constante incluso mientras te desplazas en lateral. Sus mangos largos de veinte centímetros en polímero antideslizante acercan la salida de la soga a tu centro de gravedad, lo que reduce la apertura involuntaria de brazos durante los pivotes de cuarenta y cinco o noventa grados. Además, el cierre snap-lock permite ajustar sus tres metros originales en segundos sin herramientas, y su eje directo resiste asaltos largos sobre tarima o caucho sin coger holguras.",
+      "queryES": "Elite SRS Boxer 5mm PVC comba boxeo",
+      "queryUS": "Elite SRS Boxer 5mm PVC Jump Rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-base-desplazamiento-y-guardia",
+      "heading": "Control de muñeca y guardia al desplazarse",
+      "level": 2,
+      "paragraphs": [
+        "Saltar en el sitio exige coordinación vertical, pero moverse con la comba obliga a disociar tren superior e inferior. Pega los codos a las costillas y mantén las muñecas delante de la cadera para sostener un plano estable.",
+        "Balancear los hombros al dar un paso acorta el arco de la cuerda para saltar y engancha la puntera. Conserva la guardia firme y los tobillos reactivos sin cruzar pies."
+      ],
+      "bullets": [
+        "Despega los pies solo 2 a 3 cm por pase.",
+        "Conserva la anchura de guardia entre metatarsos.",
+        "Mira al frente para no inclinar el torso."
+      ]
+    },
+    {
+      "id": "desplazamientos-laterales-y-paso-deslizante",
+      "heading": "Desplazamientos laterales y paso deslizante sin cruzar pies",
+      "level": 2,
+      "paragraphs": [
+        "Parte del paso del boxeador alterno a 130 rpm. Para ir a la izquierda, empuja con el metatarso derecho y abre el pie izquierdo 20 cm cuando la soga pasa arriba; el pie derecho acompaña enseguida para recuperar distancia.",
+        "En avance y retroceso aplica el step-drag: mueve primero el pie cercano a la dirección elegida y cierra con el contrario. Nunca juntes los talones ni cruces un pie detrás."
+      ],
+      "bullets": [
+        "Izquierda: abre pie izquierdo y recoge con el derecho.",
+        "Derecha: impulsa desde el metatarso izquierdo.",
+        "Lineal: tres pasos cortos adelante y tres atrás."
+      ],
+      "callout": {
+        "label": "Regla de guardia",
+        "text": "Mueve primero el pie del sentido de marcha y evita que los tobillos se junten bajo la cadera mientras gira la soga."
+      }
+    },
+    {
+      "id": "tecnica-de-pivote-45-y-90-grados-con-comba",
+      "heading": "Pivotes de 45 y 90 grados mientras gira la cuerda",
+      "level": 2,
+      "paragraphs": [
+        "El pivote aprovecha la ventana aérea justo tras rozar el cordón el suelo. Carga el peso sobre el metatarso del pie adelantado como eje y barre la pierna trasera 45 grados antes de buscar los 90 grados.",
+        "Rota caderas, pecho y muñecas en un solo bloque. Si giras los pies dejando los brazos mirando al frente inicial, la comba cruzará tu torso y detendrá la serie."
+      ],
+      "bullets": [
+        "Empieza con pivotes de 45° cada ocho rotaciones.",
+        "Gira sobre la bola del pie adelantado, nunca el talón.",
+        "Alinea hombros y manos al nuevo ángulo en el aire."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-eleccion-de-cuerda-y-suelo",
+      "heading": "Errores habituales, cuerda ideal y superficie",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al retroceder es echar los hombros atrás sobre los talones, elevando la puntera hacia el cable. También conviene evitar pivotar con la rodilla rígida para no sobrecargar el menisco.",
+        "Usa una cuerda de PVC de 4,5 a 5 mm o cuero engrasado sobre tarima, tatami firme o tapete de caucho de 6 mm para girar con suavidad."
+      ],
+      "bullets": [
+        "Inclina levemente el peso adelante al retroceder.",
+        "Flexiona suave ambas rodillas en cada giro.",
+        "Evita asfalto rugoso al practicar pivotes."
+      ]
+    },
+    {
+      "id": "rutina-progresiva-por-asaltos-boxeo",
+      "heading": "Rutina por asaltos para transferir el juego de pies",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja cuatro asaltos de tres minutos con uno de descanso activo. Dedica el primero a laterales cada cuatro saltos, el segundo a recorridos en cuadro y el tercero a pivotes alternos de 45 y 90 grados.",
+        "En el cuarto asalto combina desplazamientos libres cada seis u ocho rotaciones con respiración nasal. Si fallas, retoma cuatro rebotes básicos sin parar el reloj."
+      ],
+      "callout": {
+        "label": "Criterio de progresión",
+        "text": "Sube de 45° a 90° solo tras completar dos asaltos de tres minutos a 135–145 rpm sin tropiezos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué cuerda para saltar funciona mejor para entrenar pivotes y laterales en boxeo?",
+      "answer": "Las combas de PVC macizo de entre 4,5 y 5 mm y las sogas tradicionales de cuero ofrecen el mejor equilibrio entre velocidad y referencia táctil. Al girar la cadera o desplazarte de lado, ese peso intermedio mantiene abierto el arco de la cuerda frente a tu cuerpo. En cambio, los cables metálicos finos de velocidad resultan demasiado ligeros y dificultan percibir pequeñas desviaciones de muñeca."
+    },
+    {
+      "question": "¿En qué momento exacto del giro conviene iniciar un pivote con la comba?",
+      "answer": "El pivote debe iniciarse en la fracción de segundo en que el cordón acaba de pasar por debajo de tus zapatillas y comienza a subir por detrás de la espalda. Mientras la cuerda viaja por la parte alta del arco dispones de tiempo suficiente para girar sobre el metatarso adelantado, recolocar la pierna trasera 45 o 90 grados y alinear las muñecas hacia el nuevo frente antes de aterrizar."
+    },
+    {
+      "question": "¿Por qué me tropiezo casi siempre al desplazarme hacia atrás con la cuerda?",
+      "answer": "Los tropiezos al retroceder suelen deberse a dos gestos: echar el torso hacia atrás sobre los talones y dar pasos demasiado largos. Al cargar el peso detrás, tus punteras quedan más altas y las manos retroceden detrás de la cadera, acortando el espacio útil del arco. Mantén el pecho ligeramente adelantado, empuja con zancadas cortas de 15 a 20 centímetros y conserva las manos delante del ombligo."
+    },
+    {
+      "question": "¿Qué superficie protege mejor tobillos y rodillas al pivotar saltando la soga?",
+      "answer": "Lo ideal es entrenar sobre tarima de madera deportiva, suelo de gimnasio liso o una alfombrilla de caucho denso de 6 a 8 mm de grosor. Estas superficies amortiguan el micro-impacto repetido en pantorrillas y permiten rotar la almohadilla del pie sin quedar bloqueado. Evita el hormigón áspero o la moqueta gruesa, ya que aumentan la torsión sobre la rodilla y desgastan prematuramente el cable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-boxeo-mma",
+    "mejores-cuerdas-de-cuero-boxeo",
+    "everlast-classic-leather-jump-rope",
+    "everlast-evergrip-pvc-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": 124,
+  "slug": "compatibilidad-cables-repuesto-entre-marcas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Compatibilidad de Cables de Repuesto: Qué Grosores Sirven en Cada Mango",
+  "metaDescription": "Guía técnica en español sobre son universales los cables de repuesto de combas: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "son universales los cables de repuesto de combas",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver son universales los cables de repuesto de combas con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cross Training, boxeo, velocidad y cardio multi-superficie",
+    "cableDiameter": "1,8 mm – 5,0 mm (acero 7x7 recubierto, PVC macizo y sistemas modulares)",
+    "handleMaterial": "Cabezales con ojal y prisionero, bloqueo rápido interno o clip propietario",
+    "surfaceNote": "Verifica el diámetro del ojal y el tipo de tope antes de cortar un repuesto nuevo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1263,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La respuesta a si son universales los cables de repuesto de combas es no al cien por cien: solo existe compatibilidad amplia entre cables de acero recubierto de 2,0 a 2,5 mm destinados a mangos con ojal pasante y tornillo prisionero. En cambio, los cables ultrafinos de 1,8 mm, el PVC de 5 mm sin alma metálica y los sistemas con bloqueo interno o mosquetón propietario exigen repuestos específicos.",
+  "comparisonTable": {
+    "caption": "Compatibilidad entre grosores de cable y arquitectura del mango",
+    "headers": [
+      "Grosor y material",
+      "Anclaje compatible",
+      "Mangos habituales",
+      "Paso de ojal",
+      "Riesgo si no encaja"
+    ],
+    "rows": [
+      [
+        "Acero + PVC 1,8 – 2,0 mm",
+        "Doble prisionero o microtope",
+        "Speed ropes competición",
+        "2,2 – 2,8 mm",
+        "Patina en topes anchos"
+      ],
+      [
+        "Acero + PVC 2,5 mm",
+        "Prisionero M3/M4 o clip",
+        "Picsil, Rogue SR, genéricas",
+        "2,8 – 3,5 mm",
+        "Estándar más compatible"
+      ],
+      [
+        "Acero + PVC 3,0 – 4,0 mm",
+        "Casquillo ancho o modular",
+        "Velites Earth, cardio",
+        "3,5 – 4,5 mm",
+        "No entra en ojales finos"
+      ],
+      [
+        "PVC macizo 5,0 mm",
+        "Tapón interno a presión",
+        "Boxeo y freestyle",
+        "5,2 – 6,0 mm",
+        "Sin uso con prisionero"
+      ],
+      [
+        "Cable lastrado con clip",
+        "Mosquetón propietario",
+        "Crossrope quick-clip",
+        "Anclaje dedicado",
+        "Exclusivo de marca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Referencia modular multigrosor",
+      "bestFor": "Deportistas que alternan cables de distinto diámetro y peso en un único par de mangos",
+      "category": "Comba modular con cables intercambiables",
+      "cableMaterial": "Acero trenzado con PVC de 4 mm (admite cables propios de 2,5 mm y 8 mm)",
+      "bearingType": "Doble rodamiento automotriz sellado",
+      "priceRange": "55 € – 99 €",
+      "keySpecs": [
+        "Aluminio aeroespacial con llave Allen integrada",
+        "Admite cables de 2,5 mm, 4 mm y 8 mm",
+        "Cambio rápido sin desmontar rodamientos"
+      ],
+      "pros": [
+        "Alterna velocidad y resistencia en menos de un minuto",
+        "Garantiza tolerancia exacta dentro de su ecosistema"
+      ],
+      "cons": [
+        "Casquillos de 8 mm incompatibles con otras marcas",
+        "Precio superior frente a una speed rope básica"
+      ],
+      "analysis": "La Velites Earth 2.0 ilustra mejor que ningún otro modelo por qué no todos los repuestos son intercambiables entre fabricantes y cómo resolverlo si buscas versatilidad. Su cabezal de aluminio aeroespacial mecanizado admite de fábrica un cable de acero recubierto de 4 mm orientado a entrenamiento comba cardio resistente, pero también acepta cables propios de 2,5 mm para velocidad y cordones pesados de 8 mm. Ese rango tan amplio funciona porque los topes cilíndricos y la llave Allen integrada dentro del mango están dimensionados para centrar cada diámetro sin dañar los rodamientos sellados. Si ya dispones de estos mangos, conviene respetar sus casquillos originales en los extremos gruesos; en cambio, para el formato de 2,5 mm podrás validar mejor la tolerancia de paso si respetas un corte limpio y recto.",
+      "queryES": "Velites Earth 2.0 comba",
+      "queryUS": "Velites Earth 2.0 jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-son-universales-cables-repuesto",
+      "heading": "Qué determina si un cable de repuesto encaja en tus mangos",
+      "level": 2,
+      "paragraphs": [
+        "Al preguntar si son universales los cables de repuesto de combas, muchos miran solo el largo total. En realidad, el ajuste depende de tres medidas: el diámetro exterior con funda, la luz del ojal y el sistema de retención.",
+        "Una cuerda para saltar 7x7 une alma metálica con PVC o nailon exterior. Bastan cinco décimas de milímetro para que el repuesto patine en el casquillo o roce el rodamiento."
+      ],
+      "bullets": [
+        "Diámetro exterior: determina si cruza el ojal sin pelarse.",
+        "Anclaje: prisionero, bloqueo cónico, casquillo o clip.",
+        "Polímero: nailon duro exige mordaza firme; PVC cede antes."
+      ]
+    },
+    {
+      "id": "compatibilidad-grosores-acero-pvc-marcas",
+      "heading": "Qué grosores sirven en cada mango según disciplina y marca",
+      "level": 2,
+      "paragraphs": [
+        "En repuestos mantenimiento ajuste, el formato de 2,5 mm recubierto actúa como estándar oficioso. Encaja en la mayoría de mangos con ojal pasante y tornillo prisionero M3 o M4.",
+        "Fuera de esa franja surgen incompatibilidades. Los hilos de 1,8 o 2,0 mm exigen doble prisionero; las sogas de boxeo de PVC de 5 mm se fijan con tapones a presión."
+      ],
+      "bullets": [
+        "1,8 – 2,0 mm: speed ropes con doble prisionero.",
+        "2,5 mm recubierto: válido en casi el 80 % de mangos.",
+        "3,2 – 4,0 mm: solo cabezales anchos o modulares."
+      ],
+      "callout": {
+        "label": "Regla de tolerancia en el ojal",
+        "text": "El orificio del cabezal debe superar al menos en 0,4 mm el diámetro exterior del cable para girar sin roce."
+      }
+    },
+    {
+      "id": "paso-a-paso-medir-comprobar-compatibilidad",
+      "heading": "Paso a paso para comprobar compatibilidad antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir repuestos genéricos, desmonta tu cable viejo conservando topes y arandelas. Mide el grosor exterior sobre una zona sana y verifica el paso libre del ojal.",
+        "Revisa el cierre. Con prisionero externo basta igualar grosor en ±0,3 mm sobre PVC íntegro; si usa pinza automática o tope prensado, necesitarás recambio original."
+      ],
+      "bullets": [
+        "Mide siempre con funda, nunca solo el acero.",
+        "Descarta terminales prensados en ojales cerrados.",
+        "Comprueba la llave Allen (1,5–2 mm métrica o 5/64\")."
+      ]
+    },
+    {
+      "id": "errores-habituales-mezclar-cables-mangos",
+      "heading": "Errores habituales al mezclar cables y mangos de distinta marca",
+      "level": 2,
+      "paragraphs": [
+        "Forzar un cable de 3,0 o 3,2 mm en un ojal de 2,5 mm raspa la funda en cada giro y corta el cable junto al mango al depurar tu tecnica saltar la cuerda.",
+        "Montar un hilo de 1,8 mm en un tope ancho tampoco funciona: queda descentrado y patina en entrenamiento comba cardio, provocando latigazos."
+      ],
+      "bullets": [
+        "No peles el PVC de la punta para estrecharla.",
+        "No fuerces casquillos prensados sin ranura abierta.",
+        "Evita cortes aplastados en cierres sin tornillo."
+      ],
+      "callout": {
+        "label": "Bloqueo rápido interno",
+        "text": "Una rebaba en la punta atasca las mordazas cónicas. Corta en ángulo recto con cortacables afilado."
+      }
+    },
+    {
+      "id": "tabla-progresion-cambio-grosor-cable",
+      "heading": "Tabla práctica de progresión y selección de grosor compatible",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el grosor correcto evita atascos y acompaña tu evolución. Al inicio percibes mejor el arco con 3,2 a 5 mm; en nivel avanzado conviene bajar a 2,0 o 2,5 mm.",
+        "Usa esta tabla para emparejar cada diámetro con el mango compatible sin holguras ni roturas."
+      ],
+      "table": {
+        "caption": "Progresión por grosor de cable y mango compatible",
+        "headers": [
+          "Nivel",
+          "Grosor ideal",
+          "Mango compatible",
+          "Reserva",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "Iniciación",
+            "4,0 – 5,0 mm PVC",
+            "Tapón interno o ancho",
+            "Ajuste por clip",
+            "Sentir el ritmo"
+          ],
+          [
+            "Cardio base",
+            "3,0 – 3,2 mm acero",
+            "Ojal ≥ 3,6 mm + prisionero",
+            "4 – 5 cm",
+            "Durabilidad en caucho"
+          ],
+          [
+            "Intermedio",
+            "2,5 mm acero + PVC",
+            "Prisionero M3/M4 o clip",
+            "3 – 4 cm",
+            "Simples y dobles"
+          ],
+          [
+            "Avanzado",
+            "2,0 mm acero/nailon",
+            "Doble prisionero fino",
+            "3 cm fijos",
+            "Double unders fluidos"
+          ],
+          [
+            "Competición",
+            "1,8 mm acero fino",
+            "Speed rope precisa",
+            "2,5 – 3 cm",
+            "Máxima cadencia"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Son universales los cables de repuesto de combas entre marcas como Picsil, Rogue o Velites?",
+      "answer": "Son compatibles solo cuando ambos modelos utilizan ojal pasante estándar y tornillo prisionero calibrado para cable de 2,5 mm recubierto. En modelos con bloqueo rápido sin tornillos, cabezales modulares para varios grosores o topes prensados de fábrica, el diámetro de entrada y los casquillos varían entre fabricantes, por lo que conviene confirmar siempre la medida exacta del ojal antes de comprar."
+    },
+    {
+      "question": "¿Puedo poner un cable de 1,8 mm o 2,0 mm en un mango diseñado para 2,5 mm o 3 mm?",
+      "answer": "Puedes pasarlo por el ojal sin problemas, pero la fijación suele fallar si conservas un casquillo ancho de un solo prisionero. Al sobrar espacio lateral, el tornillo aprisiona el cable de forma descentrada, corta el recubrimiento plástico y termina resbalando durante saltos dobles. Si bajas de grosor, cambia también el tope por uno con agujero estrecho o doble tornillo paralelo."
+    },
+    {
+      "question": "¿Qué pasa si intento meter un cable más grueso en un ojal o bloqueo rápido?",
+      "answer": "Forzar una soga de 3,0 o 4,0 mm dentro de un cabezal calibrado para 2,5 mm provoca fricción directa contra el borde metálico en cada revolución. Ese roce raspa la camisa de PVC en pocas sesiones, frena el giro del rodamiento, altera la cadencia de tu cuerda para saltar y puede atascar de forma irreversible las pinzas cónicas de los cierres rápidos."
+    },
+    {
+      "question": "¿Sirven los cables con tope metálico prensado en cualquier cuerda para saltar?",
+      "answer": "No siempre. Muchos repuestos económicos incluyen un terminal cilíndrico o bola prensada en un extremo; ese tope solo sirve si el cabezal de tu mango tiene ranura lateral abierta o un alojamiento del mismo diámetro exacto. Si tu comba exige enhebrar el cable a través de un agujero cerrado de 3 mm, el terminal fijo no pasará y tendrás que cortarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

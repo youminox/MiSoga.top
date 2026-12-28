@@ -1,0 +1,241 @@
+{
+  "id": 292,
+  "slug": "como-ajustar-acortar-cuerda-de-cuentas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-cuentas-freestyle",
+  "title": "Cómo Acortar y Anudar Correctamente una Cuerda de Cuentas",
+  "metaDescription": "Guía técnica en español sobre como acortar y ajustar una cuerda de cuentas: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "como acortar y ajustar una cuerda de cuentas",
+  "secondaryKeywords": [
+    "cuerdas cuentas freestyle",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como acortar y ajustar una cuerda de cuentas con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Freestyle, coordinación y cardio exterior",
+    "cableDiameter": "Cuentas de 1\" o 2\" sobre núcleo trenzado de 3,5–4 mm",
+    "handleMaterial": "Polímero irrompible con arandela y nudo terminal",
+    "surfaceNote": "Deja 1,5 cm de holgura y guarda las cuentas sobrantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber cómo acortar y ajustar una cuerda de cuentas, desliza la arandela del mango, deshaz el nudo del cordón y retira el mismo número de segmentos en ambos extremos hasta que la base del mango llegue a tus axilas al pisar el centro. Deja 1,5 cm libres para que las cuentas giren sin rigidez, anuda firme, prueba el salto y sella la punta con calor.",
+  "comparisonTable": {
+    "caption": "Referencia de largo y cuentas a retirar según estatura",
+    "headers": [
+      "Estatura",
+      "Nivel",
+      "Tope de mango",
+      "Quitar (base 3,05 m)",
+      "Holgura"
+    ],
+    "rows": [
+      [
+        "1,25 – 1,49 m",
+        "Infantil",
+        "Axila completa",
+        "9–12 cuentas/lado",
+        "2 cm"
+      ],
+      [
+        "1,50 – 1,62 m",
+        "Iniciación",
+        "Centro axila",
+        "6–8 cuentas/lado",
+        "1,5–2 cm"
+      ],
+      [
+        "1,63 – 1,75 m",
+        "Cardio base",
+        "Bajo axila",
+        "4–5 cuentas/lado",
+        "1,5 cm"
+      ],
+      [
+        "1,76 – 1,85 m",
+        "Freestyle",
+        "Pecho / esternón",
+        "2–3 cuentas/lado",
+        "1–1,5 cm"
+      ],
+      [
+        "1,86 – 1,95 m",
+        "Avanzado",
+        "Pectoral bajo",
+        "0–1 cuenta/lado",
+        "1–1,5 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Core Beaded 1\"",
+      "badge": "Referencia para ajustar",
+      "bestFor": "Saltadores que buscan una cuerda de cuentas polivalente, fácil de acortar y resistente al asfalto",
+      "category": "Cuerda segmentada de 1\"",
+      "cableMaterial": "Cuentas de polietileno 1\" sobre nailon trenzado",
+      "bearingType": "Giro directo con arandela interna",
+      "priceRange": "20 € – 29 €",
+      "keySpecs": [
+        "Cordón de 3,05 m recortable",
+        "Mangos irrompibles de 12,7 cm (5\")",
+        "Arandela ancha para nudo seguro"
+      ],
+      "pros": [
+        "Desmontaje rápido para quitar cuentas simétricas en minutos",
+        "Cuentas resistentes a cemento y asfalto sin astillarse"
+      ],
+      "cons": [
+        "Exige tijeras y mechero para sellar el nailon",
+        "Sin tapón de goma; requiere asentar el nudo"
+      ],
+      "analysis": "La Elite SRS Core Beaded 1\" es la referencia práctica cuando quieres aprender cómo acortar y ajustar una cuerda de cuentas sin sufrir roturas ni holguras molestas en los mangos. Llega de fábrica con 3,05 metros de longitud sobre un cordón de nailon trenzado que atraviesa dos empuñaduras de polímero irrompible de 5 pulgadas. Su diseño prescinde de rodamientos metálicos y utiliza una arandela interna ancha para retener el nudo terminal, lo que permite deshacer el amarre, extraer cuentas simétricas y probar el arco real antes de efectuar el corte definitivo. Al contar con segmentos de polietileno de 1 pulgada resistentes al asfalto, puedes guardar las cuentas retiradas como repuesto futuro para las piezas centrales más castigadas. Es una herramienta fiable tanto para sesiones de entrenamiento comba cardio como para practicar cuerdas cuentas freestyle en exteriores.",
+      "queryES": "Elite SRS Core Beaded Jump Rope 1",
+      "queryUS": "Elite SRS Core Beaded Jump Rope 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-cuerda-cuentas-antes-de-acortar",
+      "heading": "Cómo funciona el sistema de cuentas, arandela y nudo interno",
+      "level": 2,
+      "paragraphs": [
+        "Una cuerda para saltar segmentada prescinde de tornillos prisioneros. Combina un cordón trenzado de nailon, cuentas cilíndricas huecas y dos mangos abiertos retenidos por una arandela interna.",
+        "Cada cuenta debe rotar libremente sobre el núcleo para absorber la fuerza centrífuga. Si el nudo oprime los segmentos, la soga pierde caída natural y rebota de forma irregular."
+      ],
+      "bullets": [
+        "Núcleo de nailon sin memoria que forma un arco limpio.",
+        "Arandela interna que frena el nudo bajo carga.",
+        "Holgura longitudinal para permitir el giro por pieza."
+      ]
+    },
+    {
+      "id": "medicion-exacta-segun-estatura-y-nivel",
+      "heading": "Cómo medir el largo exacto antes de quitar una cuenta",
+      "level": 2,
+      "paragraphs": [
+        "Calza tus zapatillas de sesión y pisa el centro de la comba bajo un pie. Tira de ambos mangos hacia arriba con hombros relajados para comprobar la altura de la primera cuenta.",
+        "En iniciación o entrenamiento comba cardio, sitúa la base del mango en las axilas. En nivel intermedio o cuerdas cuentas freestyle, acorta hasta dejar el tope a la altura del esternón."
+      ],
+      "callout": {
+        "label": "Regla del dedo de margen",
+        "text": "Deja siempre entre 1 y 2 cm de cordón visible entre la última cuenta y el mango para que los segmentos giren sueltos sin volver rígida la cuerda."
+      }
+    },
+    {
+      "id": "paso-a-paso-acortar-anudar-sellar",
+      "heading": "Paso a paso para acortar, anudar y sellar el cordón",
+      "level": 2,
+      "paragraphs": [
+        "Extrae la arandela del mango, deshaz el nudo y retira el mismo número de cuentas en ambos extremos. Así mantienes el patrón de colores centrado y el peso equilibrado.",
+        "Pasa el cordón por mango y arandela, deja 1,5 cm libres y haz un nudo simple firme o en ocho. Salta tres minutos con el sobrante guardado para validar el arco antes de cortar.",
+        "Tras confirmar la medida, corta el nailon dejando 1,5 cm tras el nudo. Acerca un mechero dos segundos y aplana la punta contra un metal frío para sellar las fibras."
+      ],
+      "bullets": [
+        "Retira piezas simétricas por ambos extremos.",
+        "Prueba el salto real antes de cortar el exceso.",
+        "Cauteriza la punta para evitar que se deshilache."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-ajustar-soga-cuentas",
+      "heading": "Errores habituales al anudar una cuerda de cuentas",
+      "level": 2,
+      "paragraphs": [
+        "Comprimir las cuentas al máximo bloquea los cilindros entre sí y convierte la cuerda en una manguera rígida. Ese exceso de tensión provoca enganches en el suelo y sobrecarga las muñecas.",
+        "Cortar al ras del nudo permite que el amarre se escape por la arandela al girar rápido. Tampoco deseches las cuentas extra: sirven como repuesto cuando el centro se desgaste en cemento."
+      ],
+      "callout": {
+        "label": "Repuesto inteligente",
+        "text": "Guarda las cuentas sobrantes en una bolsa pequeña; cuando las piezas centrales se gasten contra el asfalto, sustituye solo esos segmentos dañados."
+      }
+    },
+    {
+      "id": "tabla-progresion-ajuste-tecnica",
+      "heading": "Progresión técnica para afinar el largo según tu avance",
+      "level": 2,
+      "paragraphs": [
+        "Al depurar tu tecnica saltar la cuerda, tus muñecas bajan hacia las caderas y el codo se pega al flanco. El largo amplio inicial empieza entonces a golpear demasiado lejos delante.",
+        "Esta tabla de guia misoga ordena los ajustes progresivos para pasar de saltos básicos a cruces y sueltas sin perder ritmo."
+      ],
+      "table": {
+        "caption": "Progresión técnica de ajuste según dominio y trucos",
+        "headers": [
+          "Fase",
+          "Muñecas",
+          "Referencia",
+          "Ajuste",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "1. Base",
+            "Abiertas 15–20 cm",
+            "Axila",
+            "Largo inicial",
+            "Ritmo y oído"
+          ],
+          [
+            "2. Boxer step",
+            "Junto a cadera",
+            "Pecho alto",
+            "-1 cuenta/lado",
+            "Golpe preciso"
+          ],
+          [
+            "3. Cruces",
+            "Pegadas al torso",
+            "Esternón medio",
+            "-1 o -2 cuentas/lado",
+            "Cruce limpio"
+          ],
+          [
+            "4. Releases",
+            "Control fino",
+            "Esternón bajo",
+            "Afinar 1 cm en nudo",
+            "Giro y suelta ágil"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo quitar cuentas de un solo lado o de los dos extremos?",
+      "answer": "Retira siempre el mismo número de cuentas en ambos extremos, por ejemplo dos o tres piezas por lado. Así conservas la simetría visual del diseño, mantienes la cuenta central justo bajo los pies y repartes el peso de manera uniforme durante todo el giro. Solo conviene quitar una pieza impar en un lado cuando buscas un ajuste mínimo final sin desmontar la cuerda entera."
+    },
+    {
+      "question": "¿Qué nudo es más seguro para una cuerda de cuentas?",
+      "answer": "Para cordones trenzados de 3,5 a 4 mm con arandela interna funciona de forma fiable un nudo simple bien apretado o un nudo en ocho si el orificio del mango es ancho. Asienta el nudo contra la cara interna de la arandela, tira fuerte de ambos cabos y deja 1,5 cm de cola cauterizada con calor para que nunca se deshaga."
+    },
+    {
+      "question": "¿Por qué no debo apretar las cuentas al máximo al hacer el nudo?",
+      "answer": "Si comprimes las cuentas sin dejar holgura, los cilindros rozan entre sí y pierden su giro individual sobre el cordón de nailon. La soga se vuelve rígida, forma un arco irregular y rebota con brusquedad contra el suelo al saltar. Dejar entre 1 y 2 cm de margen visible permite una rotación fluida y constante a cualquier cadencia de trabajo."
+    },
+    {
+      "question": "¿Puedo alargar la cuerda si la corté demasiado corta?",
+      "answer": "Una vez cortado el cordón de nailon no puedes recuperar longitud real en ese mismo núcleo, aunque puedes compensar ligeramente bajando las muñecas junto a la cadera o desplazando el nudo unos milímetros hacia la punta cauterizada. Por eso conviene saltar varios minutos antes de cortar el exceso y reemplazar únicamente el cordón trenzado si en el futuro necesitas más largo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-cuentas-principiantes-freestyle",
+    "mejores-cuerdas-para-saltar-ninos-infantil",
+    "elite-srs-core-beaded-jump-rope",
+    "elite-srs-heavy-beaded-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

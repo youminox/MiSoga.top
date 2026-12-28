@@ -1,0 +1,222 @@
+{
+  "id": 196,
+  "slug": "combinacion-cuerda-y-sombra-boxeo-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-boxeo-combate",
+  "title": "Rutina de 20 Minutos Combinando Asaltos de Cuerda y Sombra de Boxeo",
+  "metaDescription": "Guía técnica en español sobre rutina cuerda y sombra de boxeo en casa: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "rutina cuerda y sombra de boxeo en casa",
+  "secondaryKeywords": [
+    "cuerdas boxeo combate",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver rutina cuerda y sombra de boxeo en casa con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Boxeo en casa, juego de pies y acondicionamiento",
+    "cableDiameter": "4,5 mm – 5,0 mm (PVC) o 2,5 mm recubierto",
+    "handleMaterial": "Polímero antideslizante (16 – 20 cm) o madera",
+    "surfaceNote": "Esterilla de caucho de 6 mm, tarima o tatami"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una rutina cuerda y sombra de boxeo en casa de 20 minutos se organiza en un calentamiento de 2 minutos, cinco asaltos alternos de 2:30 de trabajo con 30 segundos de pausa y 3 minutos de vuelta a la calma. Salta 90 segundos en paso del boxeador para activar tobillos y pulso, y pasa a 60 segundos de sombra transfiriendo ese apoyo ágil a desplazamientos, fintas y combinaciones.",
+  "comparisonTable": {
+    "caption": "Estructura técnica de la sesión de 20 minutos combinando cuerda y sombra",
+    "headers": [
+      "Bloque",
+      "Tiempo",
+      "Trabajo con cuerda",
+      "Foco en sombra",
+      "Cadencia"
+    ],
+    "rows": [
+      [
+        "Activación",
+        "2:00",
+        "Salto básico suave",
+        "Guardia y jab ligero",
+        "105–115 RPM"
+      ],
+      [
+        "Asalto 1",
+        "2:30 + 0:30",
+        "Boxer step continuo",
+        "Desplazamientos y jab doble",
+        "125–135 RPM"
+      ],
+      [
+        "Asalto 2",
+        "2:30 + 0:30",
+        "Paso alterno talón-punta",
+        "1-2 con esquiva lateral",
+        "130–140 RPM"
+      ],
+      [
+        "Asalto 3",
+        "2:30 + 0:30",
+        "20 s rápidos / 10 s suave",
+        "Ganchos, pivote y crochet",
+        "140–155 RPM"
+      ],
+      [
+        "Asalto 4",
+        "2:30 + 0:30",
+        "Ali Shuffle y rodillas",
+        "Fintas y contragolpe",
+        "145–160 RPM"
+      ],
+      [
+        "Asalto 5 + Cierre",
+        "6:00",
+        "Sprint 60 s + suelta",
+        "Series libres y calma",
+        "160 a 90 RPM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gymboss Classic",
+      "badge": "Temporizador ideal para asaltos",
+      "bestFor": "Alternar tiempos de cuerda, sombra y pausa en casa sin tocar el móvil",
+      "category": "Temporizador de intervalos con clip",
+      "priceRange": "22 € – 28 € / $20 – $26 USD",
+      "keySpecs": [
+        "2 intervalos (2 s – 99 min)",
+        "Hasta 99 repeticiones",
+        "Pitido y vibración (1–9 s)",
+        "1 pila AAA"
+      ],
+      "pros": [
+        "Evita detenerte a mirar el teléfono con manos sudadas",
+        "Vibración clara en cintura incluso con auriculares"
+      ],
+      "cons": [
+        "Pantalla LCD sin luz nocturna",
+        "Solo dos tiempos por ciclo"
+      ],
+      "analysis": "Al ejecutar una rutina de veinte minutos alternando cuerda para saltar y sombra de boxeo, detenerte cada dos minutos para reiniciar el cronómetro del teléfono rompe el ritmo cardiovascular. El Gymboss Classic resuelve ese problema con una lógica mecánica pensada para deportes de combate: configuras un bloque de trabajo —por ejemplo, noventa o ciento cincuenta segundos— y treinta segundos exactos de transición para recoger o soltar la soga. Al sujetarlo con su clip trasero a la cintura del pantalón corto, sientes la vibración del cambio de asalto incluso entrenando en casa con auriculares o temprano sin hacer ruido. Además, permite programar hasta noventa y nueve rondas continuas con una sola pila AAA. Su carcasa compacta apenas pesa, resiste el sudor diario y no estorba al pivotar, esquivar ni acelerar en el sprint final.",
+      "queryES": "Gymboss Classic temporizador intervalos",
+      "queryUS": "Gymboss Classic Interval Timer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-combinar-cuerda-y-sombra",
+      "heading": "Por qué combinar cuerda y sombra multiplica el rendimiento en casa",
+      "level": 2,
+      "paragraphs": [
+        "Unir cuerda y sombra en veinte minutos transfiere el rebote plantar del boxer step directamente a tus desplazamientos en guardia, manteniendo tobillos y pantorrillas reactivos desde el primer asalto.",
+        "Este formato cabe en dos metros cuadrados sin saco ni soportes: la comba eleva el pulso y la sombra exige cintura, rotación torácica y resistencia real de hombros."
+      ],
+      "bullets": [
+        "Transfiere el rebote del salto al juego de pies.",
+        "Sostiene entrenamiento comba cardio intenso sin equipamiento pesado.",
+        "Combina capacidad aeróbica y técnica en veinte minutos."
+      ]
+    },
+    {
+      "id": "desglose-rutina-20-minutos",
+      "heading": "Paso a paso de la rutina de 20 minutos bloque a bloque",
+      "level": 2,
+      "paragraphs": [
+        "Esta rutina cuerda y sombra de boxeo en casa incluye dos minutos de activación, cinco asaltos de tres minutos y tres de vuelta a la calma. En cada ronda alternas noventa segundos de soga con sesenta de sombra y treinta de pausa.",
+        "Empieza los dos primeros asaltos a 125–135 RPM con jab doble y desplazamientos limpios; en los bloques centrales sube el ritmo e integra esquivas laterales, ganchos y pivotes."
+      ],
+      "bullets": [
+        "Min 0–2: movilidad articular y salto básico a 110 RPM.",
+        "Asaltos 1–2: 90 s boxer step + 60 s rectos + 30 s pausa.",
+        "Asaltos 3–4: 90 s Ali Shuffle + 60 s defensa y ganchos.",
+        "Asalto 5 y cierre: sprint final, sombra libre y calma."
+      ],
+      "callout": {
+        "label": "Clave de transición",
+        "text": "Deja la cuerda estirada a un lado de la esterilla al empezar la sombra para evitar pisarla durante un pivote hacia atrás y arrancar el siguiente bloque sin tropiezos."
+      }
+    },
+    {
+      "id": "tecnica-y-sincronia-entre-bloques",
+      "heading": "Ajustes técnicos en la cuerda y la guardia para mantener el ritmo",
+      "level": 2,
+      "paragraphs": [
+        "Conectar la tecnica saltar la cuerda con una sombra ágil exige relajar hombros y muñecas; apretar los mangos durante la comba tensa los trapecios y frena el retorno del jab.",
+        "Gira la soga con codos pegados al torso y conserva esa postura compacta al golpear, exhalando corto en cada combinación para estabilizar el pulso."
+      ],
+      "bullets": [
+        "Apoya los metatarsos tanto al saltar como al pivotar.",
+        "Despega solo 2 o 3 cm para llegar fresco a la sombra.",
+        "Elige PVC de 5 mm o cable 2,5–3 mm en cuerdas boxeo combate."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-entrenar-en-casa",
+      "heading": "Errores habituales en casa y cómo corregirlos rápido",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo frecuente consiste en lanzar manos rápidas durante la sombra olvidando mover los pies y sacar la cabeza de la línea central después de cada ataque.",
+        "También penaliza saltar sobre suelo duro sin esterilla ni zapatillas estables; una goma de seis milímetros protege tus rodillas, amortigua el sonido y alarga la vida del cable."
+      ],
+      "bullets": [
+        "Mirar al suelo: fija la vista al frente en guardia.",
+        "Bajar la mano libre: protege la mejilla al golpear.",
+        "Techo bajo: verifica alcance vertical más margen de arco."
+      ]
+    },
+    {
+      "id": "progresion-semanal-segun-nivel",
+      "heading": "Cómo progresar semana a semana según tu nivel físico",
+      "level": 2,
+      "paragraphs": [
+        "Si empiezas de cero, divide la cuerda en sesenta segundos suaves y treinta caminando en guardia durante dos semanas priorizando apoyos silenciosos antes de acelerar.",
+        "Cuando domines los veinte minutos, sube la soga a dos minutos por asalto o añade cruces siguiendo esta guia misoga tres días por semana."
+      ],
+      "bullets": [
+        "Semanas 1–2: 60 s salto básico + 60 s sombra + 60 s pausa.",
+        "Semanas 3–5: 90 s boxer step + 60 s defensa + 30 s pausa.",
+        "Semana 6+: 120 s ritmo variable + 60 s sombra intensa."
+      ],
+      "callout": {
+        "label": "Frecuencia óptima",
+        "text": "Entrena tres días alternos por semana para consolidar la adaptación del tendón de Aquiles sin sobrecargar gemelos ni sóleos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor empezar cada bloque con la cuerda o con la sombra de boxeo?",
+      "answer": "Conviene iniciar cada asalto saltando la cuerda para saltar y pasar después a la sombra. La soga eleva el pulso con rapidez, activa la reactividad elástica de los tobillos y prepara la coordinación plantar; al soltar los mangos y adoptar la guardia aprovechas esa ligereza en los desplazamientos, las fintas y las salidas laterales, manteniendo el ritmo incluso bajo fatiga cardiovascular acumulada."
+    },
+    {
+      "question": "¿Qué tipo de cuerda funciona mejor para alternar con sombra en casa?",
+      "answer": "Para entrenar en interior destacan una cuerda de PVC macizo de 4,5 a 5 milímetros o una soga de acero recubierto de 2,5 a 3 milímetros. El PVC aporta mejor lectura táctil para dominar el paso del boxeador sin golpear fuerte los muebles, mientras el cable recubierto ofrece mayor velocidad de giro si ya controlas el rebote sobre una esterilla protectora."
+    },
+    {
+      "question": "¿Cuánto espacio necesito para completar esta rutina de 20 minutos?",
+      "answer": "Basta una superficie despejada de dos por dos metros y una altura libre aproximada de dos metros cuarenta centímetros. Con la longitud de la comba bien ajustada hasta el pecho medio o la axila baja, el giro permanece compacto cerca del cuerpo y en la fase de sombra solo necesitas dos pasos cortos por dirección para desplazarte y pivotar con total comodidad."
+    },
+    {
+      "question": "¿Se puede entrenar esta combinación descalzo sobre una esterilla?",
+      "answer": "Es preferible usar zapatillas deportivas ligeras con buen apoyo lateral y suela flexible, incluso encima de una esterilla de caucho denso. Acumular ocho o diez minutos efectivos de salto descalzo aumenta la tensión sobre metatarsos y fascia plantar, mientras que los giros y pivotes rápidos de la fase de sombra exigen siempre tracción estable para proteger adecuadamente ambos tobillos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-boxeo-mma",
+    "mejores-cuerdas-de-cuero-boxeo",
+    "everlast-classic-leather-jump-rope",
+    "everlast-evergrip-pvc-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": 222,
+  "slug": "transicion-single-single-double-unbroken",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Cómo Pasar de Single-Single-Double a Saltos Dobles Continuos",
+  "metaDescription": "Guía técnica en español sobre transicion single single double a double unders: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "transicion single single double a double unders",
+  "secondaryKeywords": [
+    "cuerdas velocidad crossfit",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver transicion single single double a double unders con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cross Training, coordinación rítmica y transición a double unders unbroken",
+    "cableDiameter": "2,5 mm (acero trenzado recubierto de PVC para mayor feedback)",
+    "handleMaterial": "Aluminio ligero (14 cm) con doble rodamiento y autoajuste",
+    "surfaceNote": "Caucho de box o alfombrilla técnica para proteger el cable y mantener rebote uniforme"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La transicion single single double a double unders exige romper la pausa mental tras cada giro doble mediante tres ajustes concretos: igualar la altura del salto simple con la del doble, acelerar solo la muñeca justo al despegar y eliminar el salto de descanso intermedio. Pasa primero del patrón 2:1 al ritmo 1:1 (single-double), encadena pares de saltos dobles sin pausa y consolida series continuas de cinco a diez repeticiones.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos por fase hacia saltos dobles continuos",
+    "headers": [
+      "Fase de transición",
+      "Cadencia",
+      "Altura de salto",
+      "Acción de muñeca"
+    ],
+    "rows": [
+      [
+        "Single-Single-Double (2:1)",
+        "110 – 130 rpm",
+        "Desigual (bajo / alto)",
+        "Acelera tarde y frena"
+      ],
+      [
+        "Single-Double (1:1)",
+        "135 – 155 rpm",
+        "Uniforme (8 – 10 cm)",
+        "Impulso cada dos giros"
+      ],
+      [
+        "Pares unbroken (2 DU)",
+        "155 – 170 rpm",
+        "Estable (9 – 10 cm)",
+        "Dos golpes seguidos"
+      ],
+      [
+        "Bloques 5 – 8 continuos",
+        "165 – 180 rpm",
+        "Compacta (7 – 9 cm)",
+        "Giro continuo sin pausa"
+      ],
+      [
+        "Series largas (20+ DU)",
+        "175 – 195 rpm",
+        "Mínima (6 – 8 cm)",
+        "Inercia fluida y suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picsil Bee Rope",
+      "badge": "Óptima para enlazar series",
+      "bestFor": "Atletas en transición que necesitan sentir el paso del cable sin perder velocidad de giro",
+      "category": "Comba de velocidad Cross Training",
+      "cableMaterial": "Acero trenzado recubierto de PVC (2,5 mm)",
+      "bearingType": "Doble rodamiento de alta velocidad",
+      "priceRange": "29 € – 39 € / $32 – $42 USD",
+      "keySpecs": [
+        "Cable PVC de 2,5 mm",
+        "Aluminio de 14 cm",
+        "Autoajuste sin llave",
+        "Doble rodamiento"
+      ],
+      "pros": [
+        "Feedback táctil claro de 2,5 mm para sentir la comba en cada cambio de ritmo",
+        "Autoajuste sin llaves para acortar la cuerda según mejoras la postura"
+      ],
+      "cons": [
+        "Algo menos veloz en triple unders que un cable desnudo de 1,8 mm",
+        "Exige esterilla protectora sobre cemento abrasivo"
+      ],
+      "analysis": "Durante la transición hacia los saltos dobles continuos, el error más habitual al elegir equipo es saltar demasiado pronto a un cable ultrafino de 1,5 mm que apenas ofrece retorno en las manos. La Picsil Bee Rope resuelve esa etapa intermedia con un cable de acero recubierto en PVC de 2,5 mm que mantiene el arco estable y te permite percibir con exactitud cuándo toca la segunda rotación bajo los pies. Sus mangos de aluminio de 14 cm incorporan doble rodamiento concéntrico para evitar tirones laterales cuando subes la cadencia de 130 a 175 rpm, mientras que el sistema de autoajuste sin llaves resulta clave en esta fase: conforme dejas de doblar los codos y adoptas un salto más erguido, puedes acortar dos o tres centímetros la soga al instante sin buscar herramientas.",
+      "queryES": "Picsil Bee Rope comba velocidad",
+      "queryUS": "Picsil Bee Rope speed jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-atascas-en-single-single-double",
+      "heading": "Por qué el patrón single-single-double bloquea tu progreso",
+      "level": 2,
+      "paragraphs": [
+        "El esquema 2:1 (dos simples y un doble) enseña a girar la cuerda para saltar dos veces en un vuelo, pero instala un vicio: variar la altura del salto y frenar la muñeca al aterrizar.",
+        "Al usar dos simples bajos de descanso, tratas el double under como un esfuerzo aislado en vez de una cadencia continua. Por eso el segundo doble engancha las punteras: pierdes rebote y llegas tarde."
+      ],
+      "bullets": [
+        "Alternar saltos de 3 cm y 12 cm rompe la reactividad del tobillo.",
+        "Frenar los antebrazos tras el doble obliga a re-acelerar desde cero.",
+        "La pausa mental de dos simples retrasa el siguiente despegue."
+      ],
+      "callout": {
+        "label": "Diagnóstico rápido",
+        "text": "Si golpeas las punteras en el segundo salto doble, no falta fuerza: estás frenando la muñeca esperando el suelo."
+      }
+    },
+    {
+      "id": "paso-intermedio-ritmo-single-double-1-a-1",
+      "heading": "El puente técnico obligatorio: dominar el ritmo 1:1",
+      "level": 2,
+      "paragraphs": [
+        "Para superar la transicion single single double a double unders, sustituye el 2:1 por el ritmo 1:1 (un simple y un doble continuos). Al quitar un salto de ajuste, reduces el desfase temporal.",
+        "Salta el simple casi igual de alto que el doble, con rodillas suaves y pecho erguido. Así la soga conserva velocidad de crucero y solo aplicas un chasquido de muñeca en el salto par."
+      ],
+      "bullets": [
+        "Eleva ambos saltos 8–10 cm para estabilizar el tiempo en el aire.",
+        "Marca un metrónomo uniforme: «un, dos-dos, un, dos-dos».",
+        "Pega los codos a las costillas para no ensanchar el arco."
+      ]
+    },
+    {
+      "id": "protocolo-progresivo-cuatro-semanas",
+      "heading": "Protocolo práctico en cuatro semanas para saltos continuos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando completes 20 ciclos seguidos en 1:1 sin tropezar, une double unders en bloques cortos antes de buscar series largas. Entrenar al fallo bajo fatiga fija errores motores.",
+        "Dedica ocho minutos al inicio de tres sesiones semanales con el sistema nervioso fresco. Descansa 35 a 45 segundos entre bloques y avanza tras tres rondas limpias."
+      ],
+      "bullets": [
+        "Semana 1 (1:1): 5 × 12 ciclos (simple + doble) con 35 s de pausa.",
+        "Semana 2 (Pares): 6 × (2 simples + 2 double unders) frenando tras el segundo.",
+        "Semana 3 (Bloques): 5 × (3 a 5 saltos dobles continuos) con manos delante.",
+        "Semana 4 (Densidad): EMOM de 6 minutos con 8 a 12 double unders."
+      ]
+    },
+    {
+      "id": "ajustes-postura-longitud-cuerda-cadencia",
+      "heading": "Ajustes de postura y longitud de la cuerda al acelerar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos atletas se bloquean en la técnica de saltar la cuerda por conservar el cable largo de principiante. Una soga excesiva rebota contra las espinillas y fuerza a abrir los brazos.",
+        "Pisa el centro de la comba y comprueba que los mangos lleguen entre el esternón y el pecho bajo. Con manos delante de la cadera, cada giro exige menos esfuerzo."
+      ],
+      "bullets": [
+        "Mira un punto fijo al frente para no encorvar el cuello.",
+        "Rebota con el metatarso manteniendo piernas casi rectas.",
+        "Usa pinza suave en los mangos para liberar el rodamiento."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-enlazar-series-largas",
+      "heading": "Errores que cortan la serie en el quinto salto",
+      "level": 2,
+      "paragraphs": [
+        "Al enlazar tres o cuatro saltos dobles las manos retroceden y se separan. Al abrir brazos, el arco pierde altura útil y atrapa los cordones.",
+        "Aguantar la respiración también corta la serie: bloquea el diafragma, tensa trapecios y apaga el rebote elástico del tobillo antes de diez repeticiones."
+      ],
+      "bullets": [
+        "Evita doblar talones atrás en el aire.",
+        "Comprueba que tus pulgares siguen adelantados.",
+        "Exhala cada dos o tres saltos desde el inicio."
+      ],
+      "callout": {
+        "label": "Regla de control",
+        "text": "Si fallas en el quinto double under, grábate de perfil diez segundos para detectar si tus manos retroceden."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo lleva completar la transición de single-single-double a double unders continuos?",
+      "answer": "Con tres prácticas semanales de diez minutos al inicio de la sesión, la mayoría consolida series de diez a quince saltos dobles continuos en tres o cuatro semanas. El progreso depende más de la constancia técnica con el sistema nervioso fresco que del volumen total: acumular intentos agotado tras un entrenamiento intenso refuerza el salto desordenado y retrasa la coordinación entre tobillos y muñecas."
+    },
+    {
+      "question": "¿Debo acortar mi cuerda para saltar al pasar al patrón continuo?",
+      "answer": "Casi siempre conviene recortar entre dos y cuatro centímetros respecto a la medida usada en iniciación. Al mejorar el ritmo continuo dejas de abrir tanto los brazos y elevas menos las rodillas, por lo que una soga demasiado larga rebota con fuerza contra el suelo. Pisa el cable con un pie y verifica que los mangos no superen la línea del pecho."
+    },
+    {
+      "question": "¿Por qué tropiezo casi siempre en el segundo o tercer double under seguido?",
+      "answer": "Ocurre porque tras el primer giro doble tu cuerpo asume que la repetición ha terminado, frena brevemente las muñecas y hunde el pecho al aterrizar. Ese microfreno retrasa el segundo impulso mientras el cable sigue cayendo hacia las punteras. Practicar «penguin taps» (dos palmadas laterales en los muslos por salto alto) automatiza la cadencia continua antes de volver a la comba."
+    },
+    {
+      "question": "¿Sirve una cuerda con peso ligero o PVC para entrenar esta transición?",
+      "answer": "Sí, resulta muy útil si todavía no percibes dónde pasa el cable durante el segundo giro aéreo. Una comba de PVC de 4 a 5 mm o un cable de acero recubierto de 2,5 mm aporta mayor retorno táctil que los cables ultrafinos de competición. Evita cuerdas muy pesadas en series largas, porque fatigan los antebrazos y alteran la velocidad de muñeca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

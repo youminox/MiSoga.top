@@ -1,0 +1,230 @@
+{
+  "id": 166,
+  "slug": "evitar-que-alfombrilla-resbale-en-parquet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombrillas-superficies-salto",
+  "title": "Cómo Evitar que la Alfombrilla Se Desplace en Suelos de Parquet o Gres",
+  "metaDescription": "Guía técnica en español sobre evitar que la esterilla de salto resbale en suelo: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "evitar que la esterilla de salto resbale en suelo",
+  "secondaryKeywords": [
+    "alfombrillas superficies salto",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver evitar que la esterilla de salto resbale en suelo con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio, boxeo, freestyle y saltos dobles en interiores",
+    "cableDiameter": "2,0 mm – 5,0 mm (cables de PVC, nailon y acero recubierto)",
+    "handleMaterial": "Base antideslizante de PVC denso, caucho o sub-base de rejilla",
+    "surfaceNote": "Limpia el parquet o gres antes de cada sesión y prioriza bases de más de 3 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1217,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que la esterilla de salto resbale en suelo de parquet o gres, elimina primero el polvo y los restos de cera con un paño humedecido en agua y unas gotas de alcohol isopropílico. Coloca debajo una malla antideslizante de PVC sin pegamentos que dañen el barniz y elige una alfombrilla densa superior a tres kilos con patrón inferior texturizado y bordes planos.",
+  "comparisonTable": {
+    "caption": "Métodos para fijar alfombrillas en parquet y gres",
+    "headers": [
+      "Método",
+      "Agarre",
+      "Seguro barniz",
+      "Durabilidad"
+    ],
+    "rows": [
+      [
+        "Malla PVC antideslizante",
+        "Muy alto",
+        "Sí",
+        "Alta"
+      ],
+      [
+        "Esterilla densa (> 5 kg)",
+        "Alto en limpio",
+        "Sí",
+        "Muy alta"
+      ],
+      [
+        "Limpieza con alcohol",
+        "Medio-alto",
+        "Sí",
+        "Por sesión"
+      ],
+      [
+        "Cinta doble cara",
+        "Extremo",
+        "Riesgo",
+        "Media"
+      ],
+      [
+        "Esterilla yoga fina",
+        "Bajo",
+        "Sí",
+        "Se mueve"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gorilla Mats Large 6x4",
+      "badge": "Máxima estabilidad interior",
+      "bestFor": "Tarima, parquet o gres sin cintas",
+      "category": "Alfombrilla XL antideslizante",
+      "cableMaterial": "Polímero denso (6 mm) sin látex",
+      "bearingType": "Base inferior circular adherente",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "183 × 122 cm",
+        "6 mm grosor",
+        "7,5 kg peso"
+      ],
+      "pros": [
+        "Sus 7,5 kg impiden desplazamientos en cambios rápidos.",
+        "Base texturizada inocua para parquet y gres."
+      ],
+      "cons": [
+        "Exige espacio en pisos pequeños.",
+        "Precio superior a esterillas básicas."
+      ],
+      "analysis": "La Gorilla Mats Large 6x4 resuelve de raíz el deslizamiento cuando entrenas con cuerda para saltar en un piso con tarima flotante o baldosa esmaltada. Su peso cercano a 7,5 kilos genera una presión de contacto uniforme sobre toda la superficie de 183 × 122 centímetros, de modo que la inercia lateral de pasos alternos o cruces de brazos no logra desplazarla ni un milímetro. A diferencia de las colchonetas ligeras de espuma EVA, su cara inferior incorpora un relieve circular en polímero de alta densidad libre de látex que aumenta el coeficiente de rozamiento sin transferir manchas oscuras ni arrancar el barniz de la madera. Además, sus seis milímetros de grosor amortiguan el impacto seco sobre el gres sin hundir los metatarsos ni frenar el rebote limpio y rápido de la soga.",
+      "queryES": "Gorilla Mats Large 6x4 esterilla",
+      "queryUS": "Gorilla Mats Large 6x4 exercise mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-resbala-esterilla-parquet-gres",
+      "heading": "Por qué patina la alfombrilla sobre madera y gres",
+      "level": 2,
+      "paragraphs": [
+        "El deslizamiento surge al combinar un pavimento pulido con fuerzas horizontales repetidas en cada aterrizaje. Tanto el parquet barnizado como el gres porcelánico tienen porosidad mínima; basta polvo fino, pelusa o restos de abrillantador doméstico para actuar como rodamientos bajo la goma.",
+        "A ello se suma la baja masa de muchas colchonetas genéricas. Si una esterilla pesa menos de dos kilos y aterrizas con la comba desplazando el peso corporal hacia delante o hacia un lado, la pisada supera la fricción estática y la pieza empieza a moverse por la sala."
+      ],
+      "bullets": [
+        "Ceras y jabones para madera dejan una película siliconada resbaladiza.",
+        "Esquinas enrolladas reducen el área real de apoyo.",
+        "Suelas blandas empujan la base si aterrizas rígido."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-fijar-alfombrilla",
+      "heading": "Paso a paso para fijar la esterilla en suelo liso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar accesorios extra, aplica una preparación de dos minutos sobre el área de salto. Pasa una mopa seca por el parquet o el gres para retirar arena suelta, y repasa después suelo y base de la alfombrilla con un paño humedecido en agua y un diez por ciento de alcohol isopropílico.",
+        "Espera dos minutos hasta que seque por completo para recuperar la máxima adherencia seca. Si aún cede en series veloces, coloca debajo una malla antideslizante de PVC perforado —como la usada bajo alfombras de salón— recortada dos centímetros más pequeña que el borde superior."
+      ],
+      "callout": {
+        "label": "Precaución barniz",
+        "text": "Evita cintas de embalaje o adhesivos fuertes sobre parquet o tarima: al despegarlos pueden arrancar el barniz."
+      }
+    },
+    {
+      "id": "errores-habituales-y-tecnica-salto",
+      "heading": "Errores de uso y técnica al saltar la cuerda",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces culpamos al material cuando el problema nace en la mecánica de impulso. Al descuidar la tecnica saltar la cuerda —flexionando en exceso las rodillas hacia delante o saltando con avance en vez de rebotar en vertical sobre el metatarso—, cada aterrizaje empuja la base varios milímetros.",
+        "También falla guardar la esterilla doblada y desenrollarla justo antes de tu entrenamiento comba cardio. Si las puntas quedan curvadas hacia arriba, los talones y el cable golpean el borde levantado y arrastran la pieza entera hacia el extremo opuesto."
+      ],
+      "bullets": [
+        "Enrolla la alfombrilla con la cara superior hacia fuera.",
+        "Mantén botes bajos de dos a tres centímetros en el mismo punto.",
+        "Limpia el reverso de la goma semanalmente para quitar polvo."
+      ]
+    },
+    {
+      "id": "criterios-elegir-alfombrilla-antideslizante",
+      "heading": "Criterios para elegir superficies de salto estables",
+      "level": 2,
+      "paragraphs": [
+        "En alfombrillas superficies salto, la masa total y el compuesto de la base marcan la diferencia frente a esterillas básicas de pilates. Una plancha de PVC denso o caucho vulcanizado de 6 a 7 milímetros ofrece firmeza para que la soga rebote limpio mientras su propio peso fija el conjunto.",
+        "Revisa también el dibujo inferior antes de elegir. Los patrones en rejilla, ventosas circulares o panal evacúan el aire atrapado y generan succión mecánica sobre baldosa lisa, superando con claridad a las espumas lisas durante pasos laterales."
+      ],
+      "bullets": [
+        "Busca al menos 3 kg en formato compacto y más de 5 kg en XL.",
+        "Elige polímeros sin aceites plastificantes que manchen la madera.",
+        "Prioriza bordes biselados para evitar tropiezos en giros rápidos."
+      ]
+    },
+    {
+      "id": "tabla-progresion-estabilidad-suelo",
+      "heading": "Progresión para validar el agarre en cuatro fases",
+      "level": 2,
+      "paragraphs": [
+        "Al estrenar base antideslizante o cambiar de estancia, evita empezar con intervalos máximos sin probar antes la tracción. Escalonar el esfuerzo confirma que la esterilla no patina mientras ajustas tu pisada y el largo efectivo de la cuerda para saltar.",
+        "Sigue esta secuencia en tus primeras sesiones sobre madera o cerámica hasta completar series intensas con total firmeza."
+      ],
+      "table": {
+        "caption": "Progresión de tracción y rebote vertical",
+        "headers": [
+          "Fase",
+          "Preparación",
+          "Prueba",
+          "Meta"
+        ],
+        "rows": [
+          [
+            "1. Anclaje",
+            "Suelo limpio y seco",
+            "10 sentadillas",
+            "Desvío < 2 mm"
+          ],
+          [
+            "2. Cadencia baja",
+            "Malla PVC si < 3 kg",
+            "3 × 60 s simple",
+            "Pisada centrada"
+          ],
+          [
+            "3. Paso alterno",
+            "Esquinas planas",
+            "4 × 45 s boxeador",
+            "Sin arrugas"
+          ],
+          [
+            "4. Alta carga",
+            "Limpieza semanal",
+            "Double unders",
+            "Cero deslizamiento"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué poner bajo la alfombrilla en parquet sin dañar el barniz?",
+      "answer": "La solución más segura es una malla antideslizante de PVC expandido sin pegamento, del tipo que se coloca bajo alfombras de salón. Su estructura en cuadrícula aumenta la fricción contra la madera barnizada y retiene el reverso de la esterilla sin dejar residuos químicos ni arrancar el acabado al retirarla. Recórtala un par de centímetros más pequeña que tu alfombrilla para no pisar los bordes al saltar."
+    },
+    {
+      "question": "¿Por qué patina más sobre gres que sobre cemento?",
+      "answer": "El cemento o el asfalto tienen microrugosidad mineral donde las fibras de la goma encajan de forma mecánica. En cambio, el gres esmaltado y el porcelanato son prácticamente vítreos: presentan muy pocos puntos de anclaje real y amplifican cualquier mota de polvo o humedad residual. Por eso sobre cerámica necesitas limpiar la superficie con frecuencia y usar una base texturizada de mayor peso."
+    },
+    {
+      "question": "¿Sirve la cinta doble cara en tarima flotante?",
+      "answer": "Solo se recomienda de forma puntual en suelos cerámicos muy resistentes y utilizando cinta textil removible de baja adherencia aplicada únicamente en las esquinas. En parquet natural, madera aceitada o tarima laminada conviene evitarla por completo, porque los tirones repetidos durante el salto concentran la tensión en cuatro puntos fijos y pueden astillar o levantar la capa superficial del barniz."
+    },
+    {
+      "question": "¿Cuánto debe pesar una esterilla de salto para no moverse?",
+      "answer": "Para entrenar con estabilidad en interiores sin apoyos externos, busca al menos 3 kilos en formatos compactos cercanos a 120 × 60 centímetros, y entre 5 y 7,5 kilos en esterillas amplias de 183 × 122 centímetros. Las colchonetas ligeras de yoga por debajo de 1,5 kilos carecen de masa suficiente para contrarrestar los impulsos laterales de la comba y terminan arrugándose bajo las zapatillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombrillas-para-saltar-la-cuerda",
+    "mejores-esterillas-antirruido-saltar-piso",
+    "crossrope-le-jump-rope-mat",
+    "elite-srs-jump-rope-mat",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

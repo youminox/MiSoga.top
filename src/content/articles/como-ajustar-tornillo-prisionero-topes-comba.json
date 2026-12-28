@@ -1,0 +1,241 @@
+{
+  "id": 55,
+  "slug": "como-ajustar-tornillo-prisionero-topes-comba",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Cómo Fijar el Tornillo Prisionero y Dejar Holgura de Reserva",
+  "metaDescription": "Guía técnica en español sobre como ajustar tornillo prisionero tope cuerda velocidad: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "como ajustar tornillo prisionero tope cuerda velocidad",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como ajustar tornillo prisionero tope cuerda velocidad con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cuerdas de velocidad, Cross Training y boxeo",
+    "cableDiameter": "1,8 mm – 3,2 mm (acero trenzado con funda de PVC o nailon)",
+    "handleMaterial": "Topes de latón, acero o aluminio con prisionero Allen o Phillips",
+    "surfaceNote": "Revisa el par de apriete cada 15 días y protege las puntas con tapón de silicona"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para resolver como ajustar tornillo prisionero tope cuerda velocidad, introduce el cable de acero por el ojal del cabezal, fija primero un extremo y regula el opuesto dejando siempre entre 3 y 5 centímetros de holgura de reserva tras el prisionero. Aprieta el tornillo con llave Allen o destornillador hasta marcar levemente la camisa de PVC sin aplastar el alma metálica, y remata con tapón protector.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de sistemas de tope y tornillo prisionero",
+    "headers": [
+      "Sistema de fijación",
+      "Herramienta",
+      "Holgura tras tope",
+      "Riesgo de deslizamiento",
+      "Punto crítico"
+    ],
+    "rows": [
+      [
+        "Prisionero Allen (M3/M4)",
+        "Llave 1,5–2 mm",
+        "3 – 4 cm",
+        "Muy bajo",
+        "Exceso de par redondea el hexágono"
+      ],
+      [
+        "Tornillo Phillips",
+        "Destornillador PH0",
+        "3 – 5 cm",
+        "Medio",
+        "Revisar apriete tras cada sesión"
+      ],
+      [
+        "Doble prisionero paralelo",
+        "Llave Allen 2 mm",
+        "2,5 – 3 cm",
+        "Casi nulo",
+        "Ideal para cables de 1,8–2,0 mm"
+      ],
+      [
+        "Bloqueo rápido interno",
+        "Manual",
+        "3 – 4 cm",
+        "Bajo",
+        "Puntas abiertas atascan el canal"
+      ],
+      [
+        "Tope por resorte",
+        "Pulsador manual",
+        "4 – 5 cm",
+        "Medio-alto",
+        "Cede antes bajo tirones bruscos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picsil Bee Rope",
+      "badge": "Alternativa sin prisioneros sueltos",
+      "bestFor": "Deportistas que ajustan al milímetro antes de cortar o pierden tornillos Allen",
+      "category": "Comba de velocidad Cross Training",
+      "cableMaterial": "Acero trenzado de 2,5 mm recubierto de PVC",
+      "bearingType": "Doble rodamiento axial de alta velocidad",
+      "priceRange": "29 € – 39 €",
+      "keySpecs": [
+        "Cable de 3,00 m con diámetro de 2,5 mm",
+        "Bloqueo interno sin tornillo prisionero externo",
+        "Mangos de aluminio ligero de 14 cm"
+      ],
+      "pros": [
+        "Elimina tornillos diminutos fáciles de perder en el gimnasio",
+        "Facilita validar la holgura de reserva antes del corte final"
+      ],
+      "cons": [
+        "El PVC exige tapete o caucho fuera del asfalto",
+        "Pide corte perpendicular limpio para entrar sin atascos"
+      ],
+      "analysis": "Si te frustra pelear con tornillos minúsculos en el suelo del gimnasio, la Picsil Bee Rope ofrece una referencia muy práctica dentro de las combas de velocidad. Sustituye el clásico tope de prisionero externo por un bloqueo interno rápido dentro del cabezal de sus mangos de aluminio de 14 cm, manteniendo un cable de acero trenzado de 2,5 mm recubierto en PVC. Esa arquitectura elimina el riesgo de pasar la rosca de un prisionero Allen o perder arandelas al regular tu cuerda para saltar entre series. Aun así, respeta la misma regla de taller que cualquier tope convencional: conserva entre 3 y 4 centímetros de cable sobrante tras el cierre durante las primeras semanas mientras consolidas los codos pegados al tronco. Cuando tu postura quede estable, recorta el sobrante limpio y sella la punta con su tapón.",
+      "queryES": "Picsil Bee Rope comba velocidad",
+      "queryUS": "Picsil Bee Rope speed jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-tope-tornillo-prisionero",
+      "heading": "Cómo funciona el conjunto de tope, casquillo y prisionero",
+      "level": 2,
+      "paragraphs": [
+        "Una cuerda para saltar de velocidad soporta cientos de revoluciones por minuto y tirones centrífugos continuos. Para retener la soga sin doblarla, el cabezal emplea un tope metálico cilíndrico atravesado por un tornillo prisionero.",
+        "Al apretarlo, su punta presiona el PVC contra la pared opuesta del tope sin cortar el alma 7x7. Entre casquillo y ojal descansa una arandela que reduce la fricción durante el giro."
+      ],
+      "bullets": [
+        "El prisionero Allen M3 o M4 reparte la presión sin salientes.",
+        "La arandela protege el ojal frente al golpeteo del casquillo.",
+        "El tapón cubre la punta y frena salidas accidentales."
+      ]
+    },
+    {
+      "id": "paso-a-paso-como-ajustar-tornillo-prisionero",
+      "heading": "Paso a paso para fijar el tornillo prisionero sin dañar el cable",
+      "level": 2,
+      "paragraphs": [
+        "Pasa el cable por ambos ojales en orden: arandela junto al mango y tope en la punta. Fija un extremo con 3 cm de cola y regula el otro pisando el centro hasta llevar los mangos a la axila.",
+        "Apoya el tope móvil en la arandela sin aplastarla y enrosca el prisionero con los dedos. Aplica un cuarto de vuelta firme con la llave Allen y comprueba con un tirón que no patina."
+      ],
+      "callout": {
+        "label": "Control de par",
+        "text": "Detén el apriete al notar firmeza más un octavo de vuelta. Forzar tras ese punto trasrosca el latón o corta hilos de acero."
+      }
+    },
+    {
+      "id": "por-que-dejar-holgura-de-reserva",
+      "heading": "Por qué conviene dejar holgura de reserva antes de cortar",
+      "level": 2,
+      "paragraphs": [
+        "Cortar al ras el primer día inutiliza repuestos nuevos. Al mejorar tu tecnica saltar la cuerda, pegas codos y bajas muñecas, acortando la medida entre 3 y 6 cm; si usas zapatillas altas en entrenamiento comba cardio, necesitarás margen extra.",
+        "La mordida del prisionero fatiga la funda por vibración. Conservar de 3 a 5 cm detrás del tope estabiliza las hebras y permite desplazar el casquillo cuando el PVC se marca."
+      ],
+      "bullets": [
+        "La primera semana deja 6 a 8 cm sujetos con cinta aislante.",
+        "Orienta la cola hacia delante o protégela con termorretráctil.",
+        "Coloca tapón de silicona para evitar arañazos en muñecas o mochilas."
+      ]
+    },
+    {
+      "id": "errores-habituales-topes-cuerdas-velocidad",
+      "heading": "Errores frecuentes al apretar topes y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo habitual es usar llaves métricas en prisioneros en pulgadas o puntas gastadas que redondean el hexágono. Un tornillo pasado queda bloqueado y obliga a sacrificar el extremo del cable.",
+        "También patina montar la comba sin arandela o apretar sobre acero desnudo sin PVC. Revisa la mordida cada quince días para evitar fallos en mitad de una serie."
+      ],
+      "bullets": [
+        "Guarda dos topes y prisioneros de repuesto en tu mochila.",
+        "Aplica una gota mínima de fijador azul si afloja por vibración.",
+        "Cambia el cable si aparecen hilos rotos junto al casquillo."
+      ]
+    },
+    {
+      "id": "progresion-practica-ajuste-reserva",
+      "heading": "Tabla práctica de progresión para la holgura de reserva",
+      "level": 2,
+      "paragraphs": [
+        "Escalonar el recorte en cuatro fases evita quedarte corto mientras depuras tu postura. Primero priorizas margen y al dominar la cadencia eliminas peso sobrante en los extremos.",
+        "Sigue esta guía en tu cuerda para saltar hasta estabilizar saltos simples y dobles."
+      ],
+      "table": {
+        "caption": "Progresión recomendada de ajuste del tope y holgura",
+        "headers": [
+          "Fase",
+          "Referencia de altura",
+          "Holgura tras tope",
+          "Sujeción de cola",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "Mangos a la axila",
+            "6 – 8 cm sin cortar",
+            "Cinta aislante",
+            "Validar calzado y salto"
+          ],
+          [
+            "Semanas 2–3",
+            "Entre axila y pectoral",
+            "4 – 5 cm de reserva",
+            "Recorte parcial + tapón",
+            "Pegar codos al tronco"
+          ],
+          [
+            "Mes 1–2",
+            "Pecho medio (double unders)",
+            "3 cm definitivos",
+            "Tapón o termorretráctil",
+            "Estabilizar arco veloz"
+          ],
+          [
+            "Trimestral",
+            "Mover 1 cm si marca PVC",
+            "2,5 – 3 cm mínimos",
+            "Reapriete y revisión",
+            "Prevenir rotura en mordida"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos centímetros de holgura debo dejar detrás del tornillo prisionero?",
+      "answer": "La medida más equilibrada tras validar tu postura definitiva es dejar entre 3 y 4 centímetros de cable por detrás del tornillo prisionero, y nunca menos de 2,5 centímetros. Ese margen ofrece un apoyo completo al alma trenzada, impide que el extremo se deshilache bajo la presión del apriete y te deja espacio para mover el tope si cambias de zapatillas o de superficie."
+    },
+    {
+      "question": "¿Qué medida de llave Allen usa el tornillo prisionero de una comba de velocidad?",
+      "answer": "La mayoría de modelos europeos y asiáticos montan prisioneros métricos M3 o M4 que requieren una llave hexagonal de 1,5 mm o 2 mm de acero templado. En cambio, algunas cuerdas fabricadas en Estados Unidos utilizan tornillos en pulgadas de 5/64\". Usa siempre la llave que encaje sin holgura lateral; si baila al girar, detente antes de redondear la cabeza del tornillo."
+    },
+    {
+      "question": "¿Por qué se desliza el cable aunque apriete fuerte el tornillo prisionero?",
+      "answer": "Suele ocurrir por tres causas concretas: el recubrimiento de PVC se ha perforado dejando el acero desnudo y resbaladizo bajo la punta del tornillo, la rosca interna del tope está desgastada, o el diámetro del cable es demasiado fino para el agujero del casquillo. Desplaza el tope un centímetro hacia zona sana con PVC íntegro o instala un tope de doble prisionero."
+    },
+    {
+      "question": "¿Puedo usar fijador de roscas en el tornillo prisionero de la cuerda para saltar?",
+      "answer": "Sí, puedes aplicar una cantidad mínima de fijador de roscas de resistencia media —habitualmente de color azul— si entrenas saltos dobles a diario y notas que la vibración continua afloja el prisionero. Evita por completo los fijadores permanentes rojos o el pegamento instantáneo sobre la rosca, ya que bloquearán el tornillo e impedirán volver a regular o sustituir el cable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

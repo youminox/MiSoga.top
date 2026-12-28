@@ -1,0 +1,244 @@
+{
+  "id": 60,
+  "slug": "precision-contador-calorias-cuerda-inteligente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-inteligentes-sin-cable",
+  "title": "Qué Tan Preciso Es el Contador de Saltos y Calorías de una Smart Rope",
+  "metaDescription": "Guía técnica en español sobre son precisos los contadores de calorias en combas: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "son precisos los contadores de calorias en combas",
+  "secondaryKeywords": [
+    "cuerdas inteligentes sin cable",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver son precisos los contadores de calorias en combas con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio inteligente, control calórico e intervalos HIIT",
+    "cableDiameter": "4,0 mm (acero recubierto) o bolas cortas sin cable",
+    "handleMaterial": "ABS ergonómico o aluminio con rodamiento y sensor Hall",
+    "surfaceNote": "Interior con bolas cortas sobre parquet; cable completo sobre tapete"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si te preguntas si son precisos los contadores de calorias en combas, conviene separar dos métricas distintas. El contador de saltos de una cuerda para saltar con doble o triple sensor Hall alcanza una exactitud del 97 % al 99 % al detectar rotaciones completas del eje. En cambio, las calorías mostradas son una estimación matemática basada en giros, tiempo y peso corporal, con un margen de error habitual del 15 % al 30 %.",
+  "comparisonTable": {
+    "caption": "Precisión real de saltos y estimación calórica según arquitectura de la comba",
+    "headers": [
+      "Sistema de medición",
+      "Error en saltos",
+      "Error en calorías",
+      "Variables usadas",
+      "Fiabilidad HIIT"
+    ],
+    "rows": [
+      [
+        "1 sensor Hall (básica)",
+        "8–12 %",
+        "25–35 %",
+        "Giros y peso fijo",
+        "Baja por rebotes"
+      ],
+      [
+        "2 sensores Hall",
+        "3–5 %",
+        "18–28 %",
+        "Giros, tiempo y peso",
+        "Media-alta"
+      ],
+      [
+        "3 sensores Hall (360°)",
+        "<1,5 %",
+        "15–22 %",
+        "RPM y peso en app",
+        "Alta en vueltas"
+      ],
+      [
+        "Acelerómetro muñeca",
+        "6–15 %",
+        "20–30 %",
+        "Inercia y frecuencia",
+        "Variable"
+      ],
+      [
+        "Smart rope + banda pecho",
+        "<1,5 %",
+        "5–10 %",
+        "RPM reales y pulso",
+        "Óptima"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RENPHO Smart Jump Rope R-Q008",
+      "badge": "Referencia conteo magnético",
+      "bestFor": "Validar saltos con fiabilidad en casa y registrar volumen semanal en app",
+      "category": "Cuerda inteligente LCD con Bluetooth",
+      "cableMaterial": "Acero recubierto en PVC (4 mm) + bolas cortas",
+      "bearingType": "Eje 360° con triple sensor magnético Hall",
+      "priceRange": "20 € – 32 €",
+      "keySpecs": [
+        "Triple sensor Hall contra rebotes",
+        "Pantalla LCD con saltos y calorías",
+        "Peso editable en app Renpho Health",
+        "Modo cable largo y bolas sin cable"
+      ],
+      "pros": [
+        "Alta precisión contando vueltas bajo 190 RPM",
+        "Ajusta calorías según tu peso en la app",
+        "Bolas lastradas cortas para techos bajos"
+      ],
+      "cons": [
+        "El visor redondea calorías sin leer pulso",
+        "En saltos dobles registra dos unidades"
+      ],
+      "analysis": "La RENPHO Smart Jump Rope R-Q008 muestra con mucha claridad la diferencia práctica entre precisión mecánica y estimación metabólica dentro de una cuerda para saltar inteligente. Su triple sensor magnético Hall en el mango derecho mantiene un conteo de vueltas muy estable incluso alternando aceleraciones y pausas breves, un detalle decisivo para controlar el volumen real de tu entrenamiento comba cardio. Para calcular calorías, la aplicación Renpho Health cruza las rotaciones registradas con el peso corporal que configures en tu perfil, evitando el clásico valor fijo de 70 kilogramos que suele inflar o recortar el resultado. Sin embargo, al no leer frecuencia cardíaca ni distinguir si llevas montado el cable de acero o las bolas de sus cuerdas inteligentes sin cable, conviene utilizar su cifra energética como guía comparativa semanal.",
+      "queryES": "RENPHO Smart Jump Rope R-Q008",
+      "queryUS": "RENPHO Smart Jump Rope R-Q008"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-precision-saltos-y-calorias",
+      "heading": "Por qué el contador de saltos es exacto y el de calorías es aproximado",
+      "level": 2,
+      "paragraphs": [
+        "Contar vueltas es un problema físico cerrado: un imán gira frente a sensores Hall en el eje y cada secuencia de 360 grados suma una unidad. En modelos de triple sensor, la precisión supera el 98 % tanto con cable como con bolas cortas.",
+        "Calcular kilocalorías exige estimar consumo de oxígeno sin mascarilla ni pulsómetro. La placa traduce tus giros por minuto a un equivalente metabólico teórico (MET) y lo multiplica por tu masa y el tiempo activo."
+      ],
+      "bullets": [
+        "El sensor Hall detecta rotaciones del eje, nunca impactos del pie.",
+        "El algoritmo asigna un MET entre 8,8 y 12,3 según la cadencia.",
+        "Sin pulso cardíaco, la fatiga acumulada no altera el cálculo."
+      ]
+    },
+    {
+      "id": "como-calculan-calorias-apps-smart-rope",
+      "heading": "Cómo calculan las calorías las combas inteligentes y qué omiten",
+      "level": 2,
+      "paragraphs": [
+        "La fórmula habitual multiplica MET × 3,5 × peso en kilogramos dividido entre 200 por cada minuto saltado. Si dejas el perfil sin configurar, muchas apps asumen 70 kg y generan errores constantes.",
+        "El chip tampoco conoce el gramaje del cable ni la altura del salto. Entrenar con una soga lastrada de 450 gramos eleva el gasto muscular mucho más que girar bolas ligeras con rebotes mínimos."
+      ],
+      "callout": {
+        "label": "Dato fisiológico",
+        "text": "Dos personas de 75 kg a 120 RPM pueden diferir hasta un 20 % en gasto real según su economía de salto y el peso de la cuerda."
+      }
+    },
+    {
+      "id": "paso-a-paso-calibrar-medicion-cuerda",
+      "heading": "Paso a paso para verificar los saltos y afinar el gasto calórico",
+      "level": 2,
+      "paragraphs": [
+        "Antes de confiar en tu historial semanal, realiza una auditoría rápida del mango y de tu perfil en la app. Esta prueba detecta al instante si el cable patina o si el peso guardado es erróneo.",
+        "Con cuerdas inteligentes sin cable, cuida la simetría entre muñecas: mover solo el brazo maestro genera pulsos válidos con menor esfuerzo cardiovascular."
+      ],
+      "bullets": [
+        "Paso 1: Introduce tu peso actual en la aplicación antes de iniciar.",
+        "Paso 2: Haz 100 saltos simples contados y comprueba que marque entre 98 y 102.",
+        "Paso 3: Usa cuenta atrás por tiempo para pausar el cálculo en descansos.",
+        "Paso 4: En HIIT exigente, combina la comba con banda pectoral o reloj."
+      ]
+    },
+    {
+      "id": "errores-habituales-disparan-margen-error",
+      "heading": "Errores habituales que disparan el margen de error en tu sesión",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común aparece al dejar activo el modo libre mientras descansas o ajustas la técnica saltar la cuerda. Balancear los mangos al caminar suma vueltas falsas y tiempo activo irreal.",
+        "También alteran la lectura los double unders, donde el eje rota dos veces por salto, y los cables mal bloqueados que resbalan sobre 140 RPM."
+      ],
+      "bullets": [
+        "Balancear el mango en pausas añadiendo giros fantasma.",
+        "Apretar mal el tope del cable perdiendo tracción rápida.",
+        "Comparar sesiones sin cable con cuerda pesada sin corregir intensidad."
+      ]
+    },
+    {
+      "id": "tabla-progresion-validacion-metricas",
+      "heading": "Tabla práctica de progresión y control técnico por volumen",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de perseguir una cifra exacta de calorías en pantalla, usa los saltos totales y la cadencia media (RPM) como referencia fiable. Son las únicas variables repetibles cada semana.",
+        "Esta tabla organiza cuatro semanas de entrenamiento comba cardio con metas de giros verificados y gasto orientativo para 70 kg."
+      ],
+      "table": {
+        "caption": "Progresión semanal por saltos verificados y rango calórico orientativo (base 70 kg)",
+        "headers": [
+          "Semana",
+          "Montaje",
+          "Objetivo saltos",
+          "Cadencia (RPM)",
+          "Gasto estimado"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "Bolas sin cable",
+            "800 saltos (10 min)",
+            "95 – 105 RPM",
+            "95 – 115 kcal"
+          ],
+          [
+            "Semana 2",
+            "Cable PVC o bolas",
+            "1.200 saltos (12 min)",
+            "105 – 120 RPM",
+            "125 – 150 kcal"
+          ],
+          [
+            "Semana 3",
+            "Cable completo",
+            "1.600 saltos (15 min)",
+            "120 – 135 RPM",
+            "165 – 195 kcal"
+          ],
+          [
+            "Semana 4",
+            "HIIT 40 s / 20 s",
+            "2.000 saltos (18 min)",
+            "130 – 150 RPM",
+            "205 – 245 kcal"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Son precisos los contadores de calorias en combas económicas sin Bluetooth?",
+      "answer": "Su cálculo es puramente orientativo y suele presentar un margen de error del 25 % al 35 %. Al no vincularse con una app para ajustar tu peso corporal exacto ni tu ritmo real por intervalos, aplican una constante fija por cada minuto o rotación. Si pesas menos de 60 kg o superas los 90 kg, la cifra se alejará bastante del gasto real, aunque sirve para comparar sesiones."
+    },
+    {
+      "question": "¿Cuenta igual las calorías una cuerda inteligente sin cable que una tradicional?",
+      "answer": "El algoritmo del mango registra exactamente la misma cifra porque el sensor Hall lee giros del eje y no distingue qué accesorio está conectado. Sin embargo, a nivel fisiológico las cuerdas inteligentes sin cable exigen algo menos de tensión continua y arrastre aerodinámico que un cable largo completo, salvo que montes bolas lastradas de mayor gramaje para compensar la resistencia."
+    },
+    {
+      "question": "¿Por qué mi reloj deportivo y mi smart rope muestran calorías distintas?",
+      "answer": "Cada dispositivo mide señales fisiológicas diferentes. El reloj deportivo calcula el gasto energético combinando tu frecuencia cardíaca óptica, aceleración de muñeca y perfil completo de edad, sexo y peso. En cambio, la cuerda para saltar solo conoce las rotaciones del mango y el peso guardado en su app, por lo que en series HIIT el reloj refleja mejor la deuda de oxígeno."
+    },
+    {
+      "question": "¿Cómo compruebo si el contador de saltos de mi comba está fallando?",
+      "answer": "Realiza una prueba controlada de exactamente 100 saltos simples a ritmo estable cercano a 110 RPM contando mentalmente o grabando un vídeo breve. Si una comba equipada con doble o triple sensor Hall marca por debajo de 97 o por encima de 103 vueltas, cambia las pilas, limpia el cabezal giratorio y revisa que el cable no resbale dentro del cierre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-inteligentes-app",
+    "mejores-cuerdas-para-saltar-sin-cable-casa",
+    "renpho-smart-jump-rope-r-q008",
+    "renpho-smart-jump-rope-2",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

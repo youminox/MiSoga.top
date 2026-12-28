@@ -1,0 +1,209 @@
+{
+  "id": 76,
+  "slug": "lubricar-limpiar-rodamientos-cuerda-velocidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Mantenimiento de Rodamientos: Lubricación en Seco PTFE vs Aceite",
+  "metaDescription": "Guía técnica en español sobre como limpiar y lubricar rodamientos comba crossfit: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "como limpiar y lubricar rodamientos comba crossfit",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como limpiar y lubricar rodamientos comba crossfit con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Mantenimiento de combas de velocidad, Cross Training y boxeo",
+    "cableDiameter": "1,8 mm – 3,0 mm (rodamientos sellados ABEC / 608 / MR)",
+    "handleMaterial": "Aluminio mecanizado o polímero con doble rodamiento axial",
+    "surfaceNote": "Sacude el polvo de magnesio tras entrenar y evita golpear los mangos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber como limpiar y lubricar rodamientos comba crossfit sin bloquear el giro, desmonta los ejes, retira el polvo de magnesio con aire comprimido y baña los cartuchos en alcohol isopropílico hasta disolver la grasa vieja. Tras secarlos veinte minutos al aire, aplica lubricante en seco PTFE en boxes con tiza o una microgota de aceite sintético ligero en suelos limpios.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de lubricantes y métodos para rodamientos de cuerda",
+    "headers": [
+      "Producto o método",
+      "Base química",
+      "Atracción de tiza",
+      "Resistencia al giro",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Spray seco PTFE",
+        "Teflón en portador volátil",
+        "Muy baja (película seca)",
+        "Mínima (alta cadencia)",
+        "Boxes CrossFit con magnesio"
+      ],
+      [
+        "Aceite sintético ISO 15",
+        "Éster de baja viscosidad",
+        "Media (exige una gota)",
+        "Muy baja y silenciosa",
+        "Interior limpio o tarima"
+      ],
+      [
+        "Alcohol isopropílico 99 %",
+        "Disolvente sin residuo",
+        "Nula (desengrasante)",
+        "No lubrica por sí solo",
+        "Lavado previo obligatorio"
+      ],
+      [
+        "WD-40 multiusos clásico",
+        "Disolvente e hidrocarburos",
+        "Alta tras evaporarse",
+        "Se reseca en días",
+        "Evitar como lubricante final"
+      ],
+      [
+        "Grasa densa de litio",
+        "Aceite espeso con jabón",
+        "Muy alta (forma pasta)",
+        "Elevada (frena saltos)",
+        "Descartado en combas rápidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Doble rodamiento sellado de alta inercia",
+      "bestFor": "Atletas de Cross Training que buscan giro fluido con mantenimiento mínimo",
+      "category": "Cuerda para saltar de aluminio y lastre modular",
+      "cableMaterial": "Acero recubierto intercambiable de 2,5 mm a 8 mm",
+      "bearingType": "Doble rodamiento de bolas de grado aeroespacial",
+      "priceRange": "55 € – 69 €",
+      "keySpecs": [
+        "Mangos de aluminio anodizado con doble rodamiento axial",
+        "Sistema modular apto para cables finos y lastrados",
+        "Cabezales desmontables que facilitan revisar el eje"
+      ],
+      "pros": [
+        "Sellado eficaz contra el polvo de magnesio del box",
+        "Rotación concéntrica estable en series de saltos dobles"
+      ],
+      "cons": [
+        "Precio superior al de combas básicas de plástico",
+        "Exige llave Allen para intercambiar diámetros de cable"
+      ],
+      "analysis": "La Velites Earth 2.0 sirve como referencia técnica para comprobar cuánto influye el estado del rodamiento en la fluidez real de una cuerda para saltar. Sus mangos de aluminio anodizado integran un conjunto de doble rodamiento de bolas pensado para girar con precisión bajo tensión, tanto al montar el cable ligero de 2,5 mm en sesiones intensas de double unders como al entrenar con cables lastrados de mayor diámetro. Gracias a sus tapas y ejes accesibles, resulta sencillo inspeccionar la zona del sello cuando se acumula sudor o polvo de magnesio tras varias semanas de trabajo. Limpiar esos cartuchos periódicamente en alcohol isopropílico y protegerlos con una película fina de PTFE seco mantiene intacta la respuesta de muñeca y alarga notablemente la vida útil de todo el cabezal.",
+      "queryES": "Velites Earth 2.0 comba rodamientos",
+      "queryUS": "Velites Earth 2.0 jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-rodamiento-comba-velocidad",
+      "heading": "Cómo funcionan los rodamientos de tu comba y por qué pierden giro",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del cabezal de una comba rápida trabajan uno o dos rodamientos miniatura formados por pistas metálicas, jaula y bolas de acero o cerámica. Su función es absorber la torsión del cable para convertir el giro de muñeca en rotación limpia sin retorcer la soga.",
+        "Con las sesiones diarias, el sudor y el polvo de magnesio se filtran por el borde del sello. Al mezclarse con la grasa original forman una pasta abrasiva que frena las bolas y provoca tirones justo en mitad de una serie."
+      ],
+      "bullets": [
+        "Sello metálico (ZZ): ofrece mínima fricción, pero deja entrar polvo fino.",
+        "Sello de goma (2RS): aísla mejor frente a la tiza, con leve retención inicial.",
+        "Casquillo sin bolas: requiere limpieza en seco más frecuente por fricción directa."
+      ]
+    },
+    {
+      "id": "limpieza-paso-a-paso-alcohol-isopropilico",
+      "heading": "Cómo limpiar rodamientos de comba CrossFit paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Nunca lubriques encima de suciedad vieja, porque empujarás partículas abrasivas hacia las pistas. Desmonta el eje del mango siguiendo el diseño de tu cuerda para saltar y deja los cartuchos sobre un paño limpio sin pelusa.",
+        "Retira el polvo suelto con aire comprimido y sumerge los rodamientos cinco minutos en alcohol isopropílico al 99 %. Agita el recipiente para disolver la grasa degradada y deja secar veinte minutos al aire antes de lubricar."
+      ],
+      "bullets": [
+        "Evita acetona fuerte si el cartucho lleva sellos laterales de goma.",
+        "Descarta agua del grifo o aire muy caliente, pues oxidan el acero.",
+        "Limpia también la rosca interna del cabezal con un bastoncillo seco."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si notas arenilla en un rodamiento sellado 2RS, levanta con suavidad un sello de goma usando un alfiler plano antes del baño en alcohol; así evacúas por completo el residuo interno."
+      }
+    },
+    {
+      "id": "lubricacion-seco-ptfe-vs-aceite-ligero",
+      "heading": "Lubricación en seco PTFE vs aceite sintético: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "El spray seco con PTFE deposita teflón sólido mediante un portador que evapora al instante. Al quedar seco al tacto, no atrapa magnesio ni tierra del suelo, por lo que domina en boxes de Cross Training y entrenamientos exteriores.",
+        "El aceite sintético ligero (ISO 15 a 22) amortigua mejor la vibración metálica y aporta un giro silencioso en tarimas limpias. Sin embargo, cualquier exceso líquido fuera del sello actúa como imán para pelusas y polvo."
+      ],
+      "bullets": [
+        "Usa PTFE en seco si entrenas con tiza, en grupo o al aire libre.",
+        "Usa una microgota de aceite sintético solo en interiores limpios sobre tapete.",
+        "Gira el eje diez segundos tras aplicar y seca el exterior con microfibra."
+      ]
+    },
+    {
+      "id": "errores-criticos-que-arruinan-rodamientos",
+      "heading": "Errores habituales que bloquean el giro y acortan la vida útil",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido es usar WD-40 clásico como lubricante permanente. Aunque suelta piezas agarrotadas al momento, sus disolventes lavan la protección interna y dejan las pistas secas en pocas jornadas.",
+        "Tampoco rellenes el cabezal con grasa espesa de litio o aceites domésticos. La grasa densa frena una soga que supera trescientas vueltas por minuto, mientras los aceites vegetales se enrancian y bloquean la jaula."
+      ],
+      "bullets": [
+        "No sumerjas mangos completos si integran espuma o adhesivos internos.",
+        "No lances la comba contra hormigón tras un WOD: los golpes descentran el eje."
+      ]
+    },
+    {
+      "id": "calendario-mantenimiento-y-progresion",
+      "heading": "Calendario práctico de mantenimiento y cuándo sustituir el cartucho",
+      "level": 2,
+      "paragraphs": [
+        "Un hábito breve evita averías en plena temporada. Quienes saltan cuatro o cinco días en box con magnesio deben cepillar los cabezales cada semana y realizar lavado con alcohol más PTFE cada ocho semanas.",
+        "Ningún lubricante corrige pistas picadas por óxido o bolas deformadas. Si tras limpiar y secar percibes clics rítmicos u holgura lateral, mide el cartucho y reemplaza el par completo."
+      ],
+      "callout": {
+        "label": "Progresión recomendada",
+        "text": "Box con tiza: cepillado semanal en seco y lavado + PTFE cada 60 días. Sala interior limpia sobre alfombrilla: limpieza profunda y aceite ligero cada 4 a 6 meses."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el WD-40 para lubricar los rodamientos de una comba de CrossFit?",
+      "answer": "El aerosol WD-40 tradicional no es adecuado como lubricante definitivo para rodamientos de velocidad. Aunque desbloquea piezas atascadas de forma momentánea gracias a sus disolventes, termina arrastrando la película lubricante interna y reseca las pistas metálicas en pocas sesiones de salto. Úsalo únicamente para soltar un tornillo oxidado y aplica después PTFE seco o aceite sintético ligero tras limpiar con alcohol."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo limpiar y lubricar los rodamientos de mi cuerda?",
+      "answer": "La periodicidad depende directamente del entorno de entrenamiento y de si utilizas magnesio en las manos. Si entrenas cuatro o cinco días semanales en un box con polvo en suspensión, realiza una limpieza profunda con alcohol isopropílico y lubricante seco PTFE cada dos meses. En casa sobre alfombrilla limpia o tarima suele bastar con hacerlo cada cuatro a seis meses."
+    },
+    {
+      "question": "¿Qué cantidad de aceite sintético o spray PTFE se debe aplicar?",
+      "answer": "En rodamientos miniatura de alta velocidad siempre rinde mucho mejor la dosis mínima posible. Si optas por aceite sintético ligero de baja viscosidad, deposita exactamente una microgota sobre la pista de bolas y haz girar el eje diez segundos antes de limpiar el sobrante. Si eliges spray seco PTFE, basta una pulsación breve y esperar cinco minutos completos a que evapore."
+    },
+    {
+      "question": "¿Cómo sé si un rodamiento está roto y necesita recambio en lugar de limpieza?",
+      "answer": "Después de completar el baño en alcohol isopropílico y secar por completo el cartucho, sujeta el anillo interior con los dedos y haz girar el aro exterior todavía sin lubricante. Si percibes vibración áspera, puntos donde se traba de golpe, ruido metálico seco o holgura lateral evidente, las bolas o pistas están dañadas y conviene sustituir el par de rodamientos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

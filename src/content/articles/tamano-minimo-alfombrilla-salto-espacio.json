@@ -1,0 +1,216 @@
+{
+  "id": 118,
+  "slug": "tamano-minimo-alfombrilla-salto-espacio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alfombrillas-superficies-salto",
+  "title": "Espacio Mínimo y Medidas de Alfombrilla para Saltar Seguro en Casa",
+  "metaDescription": "Guía técnica en español sobre medidas minimas espacio y alfombrilla para saltar: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "medidas minimas espacio y alfombrilla para saltar",
+  "secondaryKeywords": [
+    "alfombrillas superficies salto",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver medidas minimas espacio y alfombrilla para saltar con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Entrenamiento doméstico en piso, patio o garaje",
+    "cableDiameter": "Apta para PVC 4–5 mm, cuentas 1\" y cable recubierto o lastrado",
+    "handleMaterial": "Base de PVC o goma alta densidad (6 – 7 mm) de 120 × 90 a 183 × 122 cm",
+    "surfaceNote": "Requiere 200 × 150 cm libres en planta y estatura + 70 cm de techo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1210,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para definir las medidas mínimas de espacio y alfombrilla para saltar en casa, emplea una base firme de al menos 120 × 90 cm (o 137 × 91 cm en formato técnico) con 6 a 7 mm de grosor. Alrededor del tapete, despeja un rectángulo libre de 200 × 150 cm y verifica una altura de techo igual a tu estatura más 70 cm.",
+  "comparisonTable": {
+    "caption": "Medidas mínimas de espacio y alfombrilla según estatura y disciplina",
+    "headers": [
+      "Perfil o disciplina",
+      "Alfombrilla mínima",
+      "Zona libre",
+      "Techo mínimo",
+      "Grosor ideal"
+    ],
+    "rows": [
+      [
+        "Salto básico (hasta 1,75 m)",
+        "120 × 90 cm",
+        "180 × 140 cm",
+        "240–250 cm",
+        "6 mm PVC firme"
+      ],
+      [
+        "Velocidad (1,76–1,90 m)",
+        "137 × 91 cm",
+        "200 × 150 cm",
+        "255–270 cm",
+        "6–6,35 mm denso"
+      ],
+      [
+        "Cuerda lastrada / exterior",
+        "137 × 91 cm ovalada",
+        "210 × 160 cm",
+        "255–275 cm",
+        "6,35–8 mm goma"
+      ],
+      [
+        "Boxer step y cruces",
+        "150 × 100 cm",
+        "220 × 170 cm",
+        "260–275 cm",
+        "6–7 mm compacto"
+      ],
+      [
+        "Salón (comba + HIIT)",
+        "183 × 122 cm",
+        "240 × 180 cm",
+        "260–280 cm",
+        "7 mm polímero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope LE Mat",
+      "badge": "Referencia en Formato Compacto",
+      "bestFor": "Saltadores en piso o terraza con poco sitio que buscan una alfombrilla ovalada estable y sin esquinas levantadas",
+      "category": "Alfombrilla técnica para comba",
+      "cableMaterial": "PVC de alta densidad (6,35 mm)",
+      "bearingType": "Perímetro ovalado con bordes biselados",
+      "priceRange": "85 € – 105 € / $89 – $99 USD",
+      "keySpecs": [
+        "137 × 91 cm ovalada",
+        "6,35 mm alta densidad",
+        "Peso ~3,2 kg",
+        "Bordes biselados"
+      ],
+      "pros": [
+        "Cubre la línea frontal del cable sin invadir el salón",
+        "Bisel perimetral que evita tropiezos laterales"
+      ],
+      "cons": [
+        "Precio superior al de esterillas rectangulares genéricas",
+        "Anchura justa para ejercicios amplios de suelo"
+      ],
+      "analysis": "La Crossrope LE Mat ejemplifica cuánta superficie real demanda el salto técnico sin desperdiciar sitio en casa. Su silueta ovalada de 137 × 91 cm aporta exactamente la longitud necesaria para que el arco de la cuerda golpee dentro de la goma —entre 20 y 35 cm por delante de las punteras— mientras sus 91 cm de ancho permiten ejecutar pasos del boxeador con margen. Con 6,35 mm de PVC de alta densidad y unos 3,2 kg de masa, asienta plana sobre tarima, baldosa o cemento sin hundirse bajo el metatarso ni resbalar al acelerar. Su mayor ventaja frente a esterillas cortadas a escuadra reside en el bisel perimetral: el rebaje suave impide esquinas curvadas hacia arriba y reduce tropiezos al entrar o salir del tapete en circuitos combinados.",
+      "queryES": "Crossrope LE Jump Rope Mat",
+      "queryUS": "Crossrope LE Jump Rope Mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-altura-techo-y-radio-giro",
+      "heading": "Cómo calcular la altura del techo y el radio lateral de giro",
+      "level": 2,
+      "paragraphs": [
+        "El primer límite doméstico suele estar sobre la cabeza. Cuando la cuerda para saltar pasa por arriba, la cúspide del arco rebasa entre 55 y 70 cm la coronilla según el largo del cable, el impulso y la posición de las muñecas.",
+        "Suma 70 cm a tu estatura con calzado para hallar el techo mínimo. Con 1,75 m podrás saltar bajo 2,50 m ajustando bien la comba y despegando 3 cm; desde 1,85 m necesitarás 2,60 m o acortar al máximo el cable."
+      ],
+      "bullets": [
+        "Techo mínimo: estatura + 70 cm libres.",
+        "Ancho libre: 150 cm sin muebles.",
+        "Largo libre: 200 cm despejados."
+      ]
+    },
+    {
+      "id": "medidas-minimas-alfombrilla-segun-estilo",
+      "heading": "Medidas mínimas de alfombrilla para saltar según tu estatura y estilo",
+      "level": 2,
+      "paragraphs": [
+        "Tus pies ocupan unos 40 × 40 cm, pero la zona crítica la marca el impacto de la soga. Con buena postura, el cable golpea 20–35 cm delante de las punteras; una base corta deja ese roce fuera y daña cable o parqué.",
+        "El mínimo funcional arranca en 120 × 90 cm para salto estacionario y sube a 137 × 91 cm o 150 × 100 cm si superas 1,80 m o alternas pasos. Para combinar comba y suelo, pasa a 183 × 122 cm."
+      ],
+      "bullets": [
+        "120 × 90 cm: mínimo para salto básico.",
+        "137 × 91 cm: estándar técnico en salón.",
+        "183 × 122 cm: óptimo para cruces y HIIT."
+      ]
+    },
+    {
+      "id": "grosor-y-densidad-frente-a-espuma-blanda",
+      "heading": "Por qué 6–7 mm de densidad importan más que un tamaño gigante",
+      "level": 2,
+      "paragraphs": [
+        "Las colchonetas blandas de yoga (10–15 mm) perjudican la técnica: se hunden bajo el metatarso, restan reactividad al tobillo y frenan el cable.",
+        "Un tapete de 6 a 7 mm en PVC compacto o goma densa protege la tarima sin deformarse y conserva un rebote limpio para mantener la cadencia."
+      ],
+      "bullets": [
+        "Descarta esterillas de 60 cm de ancho.",
+        "Exige 2,5 kg mínimos para que no patine.",
+        "Busca textura apta para suelas deportivas."
+      ],
+      "callout": {
+        "label": "Prueba rápida de densidad",
+        "text": "Presiona el tapete con el pulgar: si se hunde más de 2 mm o tarda en recuperar su forma, resulta demasiado blando para saltar con continuidad."
+      }
+    },
+    {
+      "id": "distribucion-segura-en-salon-o-dormitorio",
+      "heading": "Cómo colocar la alfombrilla en casa sin golpear lámparas ni muebles",
+      "level": 2,
+      "paragraphs": [
+        "Gira la comba despacio a un lado antes de empezar para medir la distancia a lámparas, ventiladores o televisores. Deja 100 cm libres delante de cristales o pantallas ante fallos bruscos.",
+        "Sitúa tus pies 10 cm detrás del centro del tapete para cubrir el impacto delantero. Con vecinos debajo, coloca la base cerca de un muro de carga."
+      ],
+      "bullets": [
+        "Retira alfombras textiles bajo el tapete.",
+        "Evita colocarte bajo lámparas colgantes.",
+        "Calza zapatillas para proteger los dedos."
+      ],
+      "callout": {
+        "label": "Reducción de ruido en pisos",
+        "text": "Un tapete denso de 6–7 mm junto a zapatillas amortiguadas y aterrizajes suaves sobre metatarsos atenúa notablemente la vibración transmitida al piso inferior."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-elegir-tamano-y-espacio",
+      "heading": "Errores habituales al medir el espacio o comprar tapete",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más repetido es medir el techo con una soga sin recortar. Un cable largo obliga a abrir codos, ensancha el arco y hace rozar techos que bastarían bien ajustados.",
+        "Enrollar el tapete al revés sin correas también curva sus esquinas hacia arriba y provoca enganches continuos con las puntas del cable."
+      ],
+      "bullets": [
+        "Pisa el centro: mangos a las axilas.",
+        "No apiles dos colchonetas blandas.",
+        "Enrolla con la cara de salto hacia fuera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede saltar la cuerda en un piso con techo de 2,50 metros?",
+      "answer": "Sí, la mayoría de personas hasta 1,78 m pueden saltar bajo un techo de 2,50 m si ajustan correctamente la longitud de la comba, mantienen los codos pegados al torso y despegan apenas 2 o 3 cm del suelo. Si superas esa estatura o ejecutas double unders muy altos, comprueba primero girando despacio y recorta el cable sobrante al mínimo funcional."
+    },
+    {
+      "question": "¿Sirve una esterilla de yoga de 180 × 60 cm para saltar la comba?",
+      "answer": "No es recomendable de forma habitual: sus 60 cm de ancho resultan demasiado estrechos para cubrir la oscilación lateral de los brazos y el cable acaba golpeando fuera del tapete. Además, la espuma blanda de yoga se hunde bajo el metatarso y se desgarra rápido con zapatillas. Una base específica desde 90 cm de ancho protege mucho mejor suelo, tobillos y soga."
+    },
+    {
+      "question": "¿Qué medida elegir si mido más de 1,85 m o salto con soga lastrada?",
+      "answer": "Con estaturas superiores a 1,85 m necesitas una cuerda más larga cuyo punto de impacto avanza bastante delante de las punteras, por lo que conviene elegir al menos 137 × 91 cm o 150 × 100 cm. Si entrenas con cables lastrados de 1/4 o 1/2 libra, busca además un grosor firme de 6,35 a 7 mm en PVC de alta densidad o goma compacta."
+    },
+    {
+      "question": "¿Cuánto espacio libre necesito delante y detrás para no golpear muebles?",
+      "answer": "Reserva un rectángulo mínimo de 200 cm de largo por 150 cm de ancho totalmente libre de sillas, mesas bajas y estanterías, situándote ligeramente centrado pero con más margen hacia delante (al menos 100 cm desde tus punteras). Si hay televisores, cristales, puertas o lámparas colgantes cerca, amplía esa distancia de seguridad hasta 120 cm para entrenar con total margen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alfombrillas-para-saltar-la-cuerda",
+    "mejores-esterillas-antirruido-saltar-piso",
+    "crossrope-le-jump-rope-mat",
+    "elite-srs-jump-rope-mat",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

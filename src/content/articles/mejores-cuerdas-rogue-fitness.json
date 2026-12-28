@@ -1,0 +1,305 @@
+{
+  "id": 281,
+  "slug": "mejores-cuerdas-rogue-fitness",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Mejores Cuerdas Rogue Fitness: Gama SR-1, SR-2S y SR-3",
+  "metaDescription": "Guía de compra de mejores cuerdas rogue fitness: comparamos los modelos actuales (Rogue SR-1 y Rogue SR-2S 3.0) en Amazon España y USA/Latam con tabla.",
+  "primaryKeyword": "mejores cuerdas rogue fitness",
+  "secondaryKeywords": [
+    "rogue sr-1",
+    "rogue sr-2s 3.0",
+    "rogue sr-3",
+    "amazon espana",
+    "cuerda para saltar comba"
+  ],
+  "searchIntentSummary": "brand comercial enfocado en mejores cuerdas rogue fitness con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Rogue SR-1",
+    "Rogue SR-2S 3.0",
+    "Rogue SR-3",
+    "Rogue Replacement Cable"
+  ],
+  "ropeSpecBadge": {
+    "discipline": "CrossFit, double unders, HIIT y acondicionamiento metabólico",
+    "cableDiameter": "2,3 mm recubierto (3/32\") · 1,8 mm acero inoxidable desnudo SR",
+    "handleMaterial": "Nailon con fibra de vidrio (SR-1/SR-3) o aluminio aeronáutico (SR-2S 3.0)",
+    "surfaceNote": "Caucho de box o tarima; evitar asfalto directo sin esterilla protectora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1700,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores cuerdas Rogue Fitness destacan por su fiabilidad en CrossFit y saltos dobles. La Rogue SR-1 equilibra cuatro rodamientos y mangos de nailon irrompibles; la Rogue SR-2S 3.0 ofrece aluminio corto de 13,3 cm; la Rogue SR-3 abarata costes con casquillos de baja fricción; y el Rogue Replacement Cable permite alternar entre 2,3 mm recubierto y 1,8 mm desnudo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama de velocidad Rogue Fitness en Amazon",
+    "headers": [
+      "Modelo",
+      "Mangos",
+      "Largo / Diámetro",
+      "Sistema de giro",
+      "Cable"
+    ],
+    "rows": [
+      [
+        "Rogue SR-1",
+        "Nailon fibra vidrio",
+        "17,1 cm · cónico",
+        "4 rodamientos cartucho",
+        "2,3 mm recubierto"
+      ],
+      [
+        "Rogue SR-2S 3.0",
+        "Aluminio aeronáutico",
+        "13,3 cm · 15,9 mm",
+        "Rodamientos + swivel",
+        "2,3 mm recubierto"
+      ],
+      [
+        "Rogue SR-3",
+        "Nailon fibra vidrio",
+        "17,1 cm · cónico",
+        "Casquillos (bushing)",
+        "2,3 mm recubierto"
+      ],
+      [
+        "Rogue Replacement Cable",
+        "Repuesto serie SR",
+        "3,05 m recortable",
+        "Tope prensado + móvil",
+        "2,3 mm / 1,8 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rogue SR-1",
+      "badge": "Más Equilibrada",
+      "bestFor": "CrossFit, saltos dobles y uso diario",
+      "category": "Comba de velocidad con rodamientos",
+      "cableMaterial": "Acero recubierto de PU/nailon de 2,3 mm (3/32\")",
+      "bearingType": "4 rodamientos de bolas de cartucho sellados",
+      "priceRange": "28 € – 39 € / $25 – $35 USD",
+      "keySpecs": [
+        "Nailon reforzado",
+        "4 rodamientos",
+        "Mangos 17,1 cm",
+        "Cable 2,3 mm"
+      ],
+      "pros": [
+        "Mangos irrompibles ante caídas",
+        "Giro limpio sin holguras",
+        "Buen control en agarre adelantado"
+      ],
+      "cons": [
+        "Resbala algo sin magnesio",
+        "Cable algo grueso para triple unders"
+      ],
+      "analysis": "La Rogue SR-1 es el estándar de referencia dentro del catálogo de velocidad de Rogue Fitness y la primera cuerda para saltar que conviene considerar si entrenas CrossFit con regularidad. Sus empuñaduras miden 17,1 cm (6,75 pulgadas) y están moldeadas en resina de nailon reforzada con fibra de vidrio, un polímero muy rígido que soporta golpes constantes contra el suelo sin doblarse ni abollarse. El perfil cónico pasa de 12,7 mm junto al cabezal a 22,2 mm en la base, adaptándose tanto a quienes sujetan en pinza cerca del eje como a quienes apoyan la palma completa. En el interior incorpora cuatro rodamientos de bolas de cartucho por comba (dos por mango), logrando una rotación fluida y concéntrica que mantiene el plano de giro estable al acelerar en tandas largas de double unders. Equipa de serie un cable recubierto de 2,3 mm (3/32 pulgadas) y 3,05 metros regulable mediante tope ajustable, ofreciendo el peso justo para sentir dónde pasa la soga bajo los pies sin penalizar la velocidad ni el ritmo.",
+      "queryES": "Rogue SR-1 speed rope comba",
+      "queryUS": "Rogue SR-1 bearing speed rope"
+    },
+    {
+      "name": "Rogue SR-2S 3.0",
+      "badge": "Gama Alta Aluminio",
+      "bestFor": "Manos ágiles y alta cadencia",
+      "category": "Comba de aluminio de mango corto",
+      "cableMaterial": "Acero recubierto de 2,3 mm (3/32\") con prisionero",
+      "bearingType": "Rodamientos de bolas con cabezal giratorio swivel",
+      "priceRange": "48 € – 65 € / $44 – $58 USD",
+      "keySpecs": [
+        "Aluminio 13,3 cm",
+        "Diámetro 15,9 mm",
+        "Cabezal swivel",
+        "Cable 3,05 m"
+      ],
+      "pros": [
+        "Mangos cortos muy ágiles",
+        "Aluminio aeronáutico sin flexión",
+        "Cabezal giratorio de alta precisión"
+      ],
+      "cons": [
+        "Precio casi doble que SR-1",
+        "Corta para manos muy grandes"
+      ],
+      "analysis": "La Rogue SR-2S 3.0 traslada la ingeniería metálica de la serie SR-2 a un formato compacto pensado para maximizar la agilidad de muñeca. Sus mangos de aluminio de grado aeronáutico se acortan hasta los 13,3 cm (5,25 pulgadas) con un diámetro fino y uniforme de 15,9 mm (5/8 de pulgada), frente a los 17,1 cm de la versión SR-2 estándar. Esa geometría estilizada resulta especialmente cómoda para atletas con manos medianas o pequeñas y para quienes ejecutan el giro con agarre en pinza entre pulgar e índice cerca del eje. La tercera generación 3.0 refina el cabezal giratorio con rodamientos de bolas de alto rendimiento que responden al instante cuando pasas de saltos simples a bloques rápidos de cincuenta o cien double unders seguidos. Incluye cable recubierto de 2,3 mm y 3,05 metros de longitud bruta, permitiendo ajustar la medida con precisión. Aunque cuesta casi el doble que la SR-1, esta comba ofrece una sensación mecánica sólida, cero flexión en el mango y una durabilidad sobresaliente durante años de entrenamiento en el box.",
+      "queryES": "Rogue SR-2S 3.0 comba",
+      "queryUS": "Rogue SR-2S speed rope 3.0"
+    },
+    {
+      "name": "Rogue SR-3",
+      "badge": "Opción Económica",
+      "bestFor": "Cardio diario y entreno exterior",
+      "category": "Comba de velocidad con casquillos",
+      "cableMaterial": "Acero recubierto de 2,3 mm (3/32\") y 3,05 m",
+      "bearingType": "Casquillos de baja fricción (bushing, sin bolas)",
+      "priceRange": "19 € – 27 € / $18 – $24 USD",
+      "keySpecs": [
+        "Casquillo bushing",
+        "Mangos 17,1 cm",
+        "Nailon fibra vidrio",
+        "Cable 2,3 mm"
+      ],
+      "pros": [
+        "No se gripa con polvo o tiza",
+        "Chasis igual de duro que SR-1",
+        "Precio accesible dentro de Rogue"
+      ],
+      "cons": [
+        "Arranque menos suelto que SR-1",
+        "Exige muñeca más activa"
+      ],
+      "analysis": "La Rogue SR-3 demuestra que no siempre necesitas rodamientos de bolas sellados para entrenar a buen ritmo en el gimnasio o al aire libre. Exteriormente comparte el mismo chasis cónico de 17,1 cm en nailon reforzado con fibra de vidrio y el cable recubierto de 2,3 mm que monta la SR-1, pero sustituye los cuatro cartuchos de bolas por un sistema de casquillos (bushings) de baja fricción. En la práctica, esta solución aporta dos ventajas reales: rebaja el precio final y elimina piezas pequeñas susceptibles de ensuciarse con polvo, humedad o magnesio acumulado tras varios WODs semanales. Al girar la soga se percibe una mínima resistencia inicial comparada con los rodamientos de la SR-1 o la SR-2S 3.0, pero una vez lanzada mantiene un arco estable y muy predecible para series medias de saltos simples, pasos alternos y double unders básicos. Para entrenamientos funcionales cotidianos, viajes o parques exteriores donde una comba más delicada sufriría desgaste prematuro en sus rodamientos, la SR-3 cumple con gran solvencia técnica y un mantenimiento mecánico prácticamente nulo.",
+      "queryES": "Rogue SR-3 speed rope",
+      "queryUS": "Rogue SR-3 bushing speed rope"
+    },
+    {
+      "name": "Rogue Replacement Cable",
+      "badge": "Repuesto Oficial",
+      "bestFor": "Renovar cable o pasar a 1,8 mm",
+      "category": "Cable de repuesto oficial Rogue SR",
+      "cableMaterial": "Acero recubierto 2,3 mm o acero desnudo 1,8 mm",
+      "bearingType": "Compatible con cabezales SR-1, SR-2 y SR-3",
+      "priceRange": "9 € – 16 € / $7 – $14 USD",
+      "keySpecs": [
+        "Largo 3,05 m",
+        "2,3 mm o 1,8 mm",
+        "Tope fijo incluido",
+        "Acero trenzado"
+      ],
+      "pros": [
+        "Opción recubierta o acero desnudo",
+        "Compatible con toda gama SR",
+        "Instalación rápida con prisionero"
+      ],
+      "cons": [
+        "El 1,8 mm dura poco en asfalto",
+        "Latigazo duro en cable desnudo"
+      ],
+      "analysis": "El Rogue Replacement Cable es el complemento imprescindible si ya usas cualquier modelo de la familia SR o quieres exprimir tu comba actual sin comprar mangos nuevos. Rogue comercializa estos cables de 3,05 metros (120 pulgadas) en dos variantes bien diferenciadas según tu nivel técnico y la superficie donde saltes habitualmente. La opción estándar recubierta de 2,3 mm (3/32 pulgadas) replica el tacto equilibrado que viene de fábrica, protege los hilos de acero frente al roce moderado y ofrece suficiente feedback táctil para aprender saltos dobles sin perder ritmo. Por otro lado, los cables de competición SR en acero inoxidable desnudo de 1,8 mm eliminan cualquier funda plástica para reducir drásticamente la resistencia aerodinámica y la inercia rotacional, permitiendo acelerar las revoluciones por minuto en pruebas cronometradas o triple unders avanzados. Eso sí, el cable desnudo de 1,8 mm exige técnica muy pulida y suelo exclusivo de caucho o tarima interior, ya que el cemento abrasivo lo desgasta en pocas sesiones y cada fallo sobre las piernas deja marca inmediata.",
+      "queryES": "Rogue Replacement Cable comba",
+      "queryUS": "Rogue speed rope replacement cable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-gama-rogue-sr1-sr2s-sr3",
+      "heading": "Diferencias entre SR-1, SR-2S 3.0 y SR-3",
+      "level": 2,
+      "paragraphs": [
+        "SR-1 y SR-3 comparten nailon con fibra de vidrio de 17,1 cm, pero SR-1 usa cuatro rodamientos y SR-3 casquillos.",
+        "SR-2S 3.0 pasa a aluminio corto de 13,3 cm y 15,9 mm, acercando el giro a los dedos."
+      ],
+      "bullets": [
+        "SR-1: 4 rodamientos sellados.",
+        "SR-2S 3.0: aluminio 13,3 cm.",
+        "SR-3: casquillos simples."
+      ],
+      "callout": {
+        "label": "Nomenclatura",
+        "text": "\"S\" indica mango corto (13,3 cm) y \"L\" largo (19 cm); el modelo base mide 17,1 cm."
+      }
+    },
+    {
+      "id": "rodamientos-cartucho-vs-casquillos-bushing-velocidad",
+      "heading": "Rodamientos vs. casquillos en double unders",
+      "level": 2,
+      "paragraphs": [
+        "Desde 150 rpm, los rodamientos de SR-1 y SR-2S 3.0 reducen el roce y mantienen la inercia circular.",
+        "El casquillo de SR-3 aporta una leve resistencia útil al aprender, aunque cansa antes en tandas largas."
+      ],
+      "bullets": [
+        "Rodamientos: series largas fluidas.",
+        "Bushing: inmune al polvo."
+      ]
+    },
+    {
+      "id": "cables-recubiertos-vs-acero-desnudo-superficie",
+      "heading": "Cable de 2,3 mm frente a 1,8 mm desnudo",
+      "level": 2,
+      "paragraphs": [
+        "El cable recubierto de 2,3 mm equilibra control y vida útil sobre caucho o tarima de gimnasio.",
+        "El acero desnudo de 1,8 mm gira más rápido en competición, pero se pela rápido en hormigón."
+      ],
+      "table": {
+        "caption": "Cables Rogue según suelo",
+        "headers": [
+          "Cable",
+          "Diámetro",
+          "Suelo",
+          "Nivel"
+        ],
+        "rows": [
+          [
+            "Recubierto",
+            "2,3 mm",
+            "Caucho/tarima",
+            "Todos"
+          ],
+          [
+            "Desnudo SR",
+            "1,8 mm",
+            "Caucho liso",
+            "Avanzado"
+          ],
+          [
+            "Recubierto",
+            "2,3 mm",
+            "Exterior + mat",
+            "Exterior"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-longitud-corte-cuerdas-rogue",
+      "heading": "Cómo ajustar y cortar tu comba Rogue",
+      "level": 2,
+      "paragraphs": [
+        "Pisa el centro del cable de 3,05 m, sube los mangos entre pecho y axila y fija el tope.",
+        "Prueba tres sesiones antes de cortar el sobrante con alicates cortacables afilados."
+      ],
+      "bullets": [
+        "Axila: margen de aprendizaje.",
+        "Pecho: arco más rápido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo acertar al elegir tu comba Rogue Fitness en Amazon",
+    "paragraphs": [
+      "Al comparar las mejores cuerdas Rogue Fitness en Amazon España o Amazon USA/Latam, el primer filtro consiste en decidir entre rodamientos sellados o casquillos. Si tu meta es progresar en CrossFit y encadenar tandas limpias de double unders varias veces por semana, conviene descartar la SR-3 y apostar directamente por la Rogue SR-1 o la Rogue SR-2S 3.0; esa suavidad extra en el cabezal ahorra fatiga en muñecas y antebrazos durante bloques largos.",
+      "El segundo punto clave es la ergonomía del mango frente al tamaño de tu mano y tu agarre habitual. La SR-1 ofrece empuñaduras cónicas de 17,1 cm en nailon con fibra de vidrio que aguantan golpes sin deformarse y permiten sujetar tanto en pinza como a mano llena. La SR-2S 3.0 recorta el mango a 13,3 cm en aluminio fino de 15,9 mm, ideal para manos compactas o agarres adelantados de alta cadencia; verifica siempre en la ficha que sea la edición corta \"2S 3.0\" y no la SR-2 estándar.",
+      "Por último, revisa qué extras incluye el vendedor oficial y suma desde el primer pedido un Rogue Replacement Cable de 2,3 mm o una esterilla densa de goma protectora si entrenas fuera del box. Disponer de un repuesto preparado en tu mochila evita frenar tu progresión técnica cuando el recubrimiento empiece a desgastarse tras meses de entrenamiento intenso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor cuerda Rogue Fitness para empezar a hacer double unders?",
+      "answer": "La Rogue SR-1 es la opción más equilibrada para aprender y consolidar double unders. Combina cuatro rodamientos de cartucho de giro muy suave con mangos cónicos de nailon prácticamente irrompibles y un cable recubierto de 2,3 mm que aporta el peso exacto para sentir dónde pasa la comba bajo los pies sin fatigar en exceso los antebrazos durante las primeras semanas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Rogue SR-2 3.0 normal y la Rogue SR-2S 3.0?",
+      "answer": "La diferencia principal está en la longitud y el grosor de las empuñaduras de aluminio. La SR-2 3.0 estándar monta mangos largos de 17,1 cm (6,75 pulgadas) y 22,2 mm en la base, mientras que la versión corta Rogue SR-2S 3.0 reduce el mango a 13,3 cm (5,25 pulgadas) con un perfil esbelto de 15,9 mm pensado para manos más ágiles y rápidas."
+    },
+    {
+      "question": "¿Los cables de repuesto Rogue sirven para los modelos SR-1, SR-2S y SR-3?",
+      "answer": "Sí, los Rogue Replacement Cables de 3,05 metros están diseñados para encajar en los cabezales de toda la serie SR, incluyendo la SR-1, la SR-2S 3.0 y la SR-3. Únicamente debes apretar bien el tornillo prisionero o el tope de sujeción tras regular la longitud y utilizar alicates cortacables afilados para realizar un corte limpio sin deshilachar el trenzado de acero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

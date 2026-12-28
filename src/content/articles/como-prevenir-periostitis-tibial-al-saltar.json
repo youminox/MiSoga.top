@@ -1,0 +1,217 @@
+{
+  "id": 74,
+  "slug": "como-prevenir-periostitis-tibial-al-saltar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "temporizadores-calzado-proteccion",
+  "title": "Periostitis Tibial (Shin Splints) al Saltar: Causas y Prevención",
+  "metaDescription": "Guía técnica en español sobre como prevenir dolor espinillas periostitis tibial saltar cuerda: paso a paso, errores habituales, tabla práctica de.",
+  "primaryKeyword": "como prevenir dolor espinillas periostitis tibial saltar cuerda",
+  "secondaryKeywords": [
+    "temporizadores calzado proteccion",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como prevenir dolor espinillas periostitis tibial saltar cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cardio de impacto controlado, técnica de pies y prevención tibial",
+    "cableDiameter": "4,0 mm – 5,0 mm (PVC ligero o acero recubierto de 2,5 mm)",
+    "handleMaterial": "Polímero antideslizante o aluminio ligero con rodamientos fluidos",
+    "surfaceNote": "Madera flotante, tartán o alfombrilla densa de 6–8 mm; evita hormigón o asfalto desnudo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1266,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para prevenir el dolor en las espinillas y la periostitis tibial al saltar la cuerda, limita el despegue a 2 o 3 cm aterrizando siempre sobre los metatarsos con las rodillas ligeramente flexionadas. Entrena sobre madera o alfombrilla densa de 6 a 8 mm, usa zapatillas con amortiguación vigente, progresa el volumen semanal como máximo un 10 % y fortalece sóleo y tibial anterior.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de progresión y control de periostitis tibial con la comba",
+    "headers": [
+      "Fase",
+      "Superficie",
+      "Volumen",
+      "Técnica y cadencia",
+      "Trabajo preventivo"
+    ],
+    "rows": [
+      [
+        "Semanas 1–2",
+        "Tarima o PVC 6–8 mm",
+        "6 × 30–45 s",
+        "Básico bajo · 105 RPM",
+        "Tibial en pared (2×15)"
+      ],
+      [
+        "Semanas 3–4",
+        "Tapete denso o tartán",
+        "8 × 60 s",
+        "Paso boxeador · 120 RPM",
+        "Sóleo excéntrico (3×12)"
+      ],
+      [
+        "Mes 2+ HIIT",
+        "Caucho o madera",
+        "15–25 min totales",
+        "Alterno · 130+ RPM",
+        "Movilidad de tobillo"
+      ],
+      [
+        "Molestia leve",
+        "Solo caucho/madera",
+        "Reducir 50 % · 48 h",
+        "Sin saltos dobles",
+        "Isométricos de sóleo"
+      ],
+      [
+        "Dolor agudo",
+        "Sin impacto",
+        "0 min de soga",
+        "Bici o elíptica",
+        "Valoración profesional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Crossrope LE Mat",
+      "badge": "Superficie protectora de referencia",
+      "bestFor": "Saltar en terraza, hormigón o baldosa reduciendo la vibración hacia las espinillas",
+      "category": "Alfombrilla técnica de PVC para salto",
+      "cableMaterial": "PVC de alta densidad (6,35 mm)",
+      "bearingType": "Bordes biselados antitropezones",
+      "priceRange": "85 € – 105 € / $89 – $99 USD",
+      "keySpecs": [
+        "137 × 91 cm ovalada enfocada en el giro",
+        "6,35 mm de PVC compacto de alta densidad",
+        "Bordes biselados que no se curvan",
+        "3,2 kg con base firme antideslizante"
+      ],
+      "pros": [
+        "Atenúa el choque seco del hormigón sin hundir el metatarso",
+        "Mantiene rebote elástico limpio para pasos rápidos",
+        "Protege cables de PVC y acero frente al desgaste exterior"
+      ],
+      "cons": [
+        "Coste superior al de tapetes genéricos",
+        "Ancho justo para desplazamientos laterales amplios"
+      ],
+      "analysis": "Cuando entrenas con comba sobre cemento pulido, asfalto o baldosa cerámica, cada minuto de salto multiplica más de cien impactos secos que viajan directo desde los metatarsianos hasta el borde medial de la tibia. La Crossrope LE Mat ataca esa causa mecánica sin caer en el error de las colchonetas de yoga blandas, que se comprimen bajo el antepié, fatigan el tendón de Aquiles y provocan tropiezos constantes. Sus 6,35 mm de PVC de alta densidad ofrecen el punto justo de firmeza elástica: atenúan la vibración inicial del aterrizaje mientras devuelven un rebote vivo y predecible para sostener el paso del boxeador. Sus bordes biselados quedan planos contra el suelo, evitando que las esquinas se levanten durante bloques de intervalos, y sus 3,2 kg permiten enrollarla y llevarla al parque para proteger tus espinillas y el recubrimiento de tu soga.",
+      "queryES": "Crossrope LE Jump Rope Mat alfombrilla",
+      "queryUS": "Crossrope LE Jump Rope Mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-biomecanicas-periostitis-tibial-comba",
+      "heading": "Por qué aparece la periostitis tibial al saltar la cuerda",
+      "level": 2,
+      "paragraphs": [
+        "La periostitis tibial medial (shin splints) es una inflamación del tejido conjuntivo que recubre la tibia por tracción repetida del sóleo y del tibial posterior. Aunque tu capacidad aeróbica mejora en dos semanas, el hueso necesita entre cuatro y ocho semanas para adaptarse a cientos de microimpactos.",
+        "El problema surge al combinar subidas bruscas de volumen semanal, saltos altos con golpe de talón y sesiones largas sobre suelos rígidos como asfalto o baldosa."
+      ],
+      "bullets": [
+        "Picos de carga: pasar de cinco minutos suaves a veinte minutos diarios.",
+        "Aterrizaje pesado o colapso interno del arco plantar al fatigarse.",
+        "Continuar saltando cuando el gemelo pierde elasticidad."
+      ]
+    },
+    {
+      "id": "tecnica-aterrizaje-y-superficie-protectora",
+      "heading": "Técnica de aterrizaje elástico y superficie protectora",
+      "level": 2,
+      "paragraphs": [
+        "Ajusta la cuerda para saltar hasta la altura de tus axilas pisando el centro con un pie. Despega apenas 2 o 3 cm, aterriza en silencio sobre los metatarsos con rodillas desbloqueadas (10–15 grados) y alterna el paso del boxeador para repartir la carga entre ambas piernas.",
+        "Entrena sobre madera flotante, tartán o una alfombrilla densa de PVC de 6 a 8 mm encima de pisos duros. Evita esterillas blandas de espuma que hunden el pie."
+      ],
+      "bullets": [
+        "Mantén el talón suspendido sin golpear plano contra el suelo.",
+        "Usa el paso del boxeador en bloques largos de cardio.",
+        "Prioriza cables ligeros de PVC (4–5 mm) en fase de adaptación."
+      ],
+      "callout": {
+        "label": "Regla del 10 % semanal",
+        "text": "No aumentes el tiempo total semanal de soga en más de un 10 % entre semanas consecutivas, aunque tu pulso aguante más."
+      }
+    },
+    {
+      "id": "calzado-plantillas-y-control-volumen",
+      "heading": "Calzado, amortiguación y control de intervalos",
+      "level": 2,
+      "paragraphs": [
+        "Evita saltar descalzo o con zapatillas planas de lona sobre cemento. Elige zapatillas de entrenamiento funcional o running ligero con entresuela EVA intacta, buena sujeción de talón y drop moderado de 4 a 8 mm para aliviar la tensión sobre Aquiles y tibia.",
+        "Si notas sobrecarga plantar o pronación marcada, añade plantillas técnicas con soporte de arco o absorción viscoelástica y entrena con temporizador por rondas de 30 a 60 segundos."
+      ],
+      "bullets": [
+        "Renueva zapatillas cuando la espuma delantera pierda rebote.",
+        "Pausa con el temporizador antes de ensuciar la técnica por fatiga.",
+        "Nunca uses lastres en los tobillos mientras saltas la comba."
+      ]
+    },
+    {
+      "id": "fortalecimiento-tibial-gemelo-soleo",
+      "heading": "Fortalecimiento específico de tibial anterior, gemelo y sóleo",
+      "level": 2,
+      "paragraphs": [
+        "Estirar de forma pasiva no basta para blindar la espinilla; el tejido necesita fuerza excéntrica para absorber cientos de rebotes por minuto. Dedica ocho minutos tres días por semana a fortalecer la musculatura anterior y posterior de la pierna.",
+        "Combina elevaciones de punteras con la espalda en la pared para activar el tibial anterior y elevaciones de talón con rodilla doblada para reforzar el sóleo."
+      ],
+      "bullets": [
+        "Elevaciones de tibial contra pared: 2–3 series de 15–20 repeticiones.",
+        "Sóleo en escalón con rodilla flexionada: 3 series de 12 bajadas lentas.",
+        "Movilidad de dorsiflexión de tobillo antes de cada sesión."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-protocolo-retorno",
+      "heading": "Errores habituales y cuándo detener el entrenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Ignorar un dolor inicial esperando que desaparezca al entrar en calor agrava la inflamación del periostio al enfriarse o a la mañana siguiente. Reducir la carga a tiempo acorta la recuperación a pocos días.",
+        "Diferencia una molestia difusa a lo largo de varios centímetros del borde interno tibial de un dolor agudo y puntual al palpar el hueso."
+      ],
+      "bullets": [
+        "Calienta cinco minutos tobillos y gemelos antes de coger la comba.",
+        "Cambia temporalmente a bici estática si hay molestia persistente.",
+        "Retoma con series breves cada 48 horas sobre superficie elástica."
+      ],
+      "callout": {
+        "label": "Señal de alarma",
+        "text": "Si duele un punto óseo concreto de menos de dos centímetros o molesta al caminar, para los saltos y acude a fisioterapia para descartar fractura por estrés."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo dejar de saltar la cuerda si tengo periostitis tibial?",
+      "answer": "En una molestia leve inicial suele bastar con suspender el impacto de la comba entre cinco y diez días mientras mantienes tu fondo en bicicleta o elíptica y fortaleces sóleo y tibial anterior. Cuando puedas caminar rápido y realizar veinte saltos suaves en el sitio sin dolor durante ni al día siguiente, retoma la soga con series cortas cada 48 horas."
+    },
+    {
+      "question": "¿Qué zapatillas o plantillas ayudan más a prevenir el dolor de espinillas?",
+      "answer": "Funcionan mejor las zapatillas ligeras de cross-training o running con entresuela reactiva vigente, buena sujeción lateral y un drop de cuatro a ocho milímetros. Si entrenas sobre suelo duro o pronas al fatigarte, sustituir la plantilla de serie por una plantilla viscoelástica o con soporte de arco reduce notablemente la vibración que sube hacia la tibia en cada salto diario."
+    },
+    {
+      "question": "¿Conviene estirar fuerte los gemelos o aplicar hielo cuando duele la tibia?",
+      "answer": "Durante las primeras 48 horas de molestia aguda, el frío local durante diez minutos alivia la sensibilidad superficial, pero estirar con fuerza un músculo irritado suele aumentar la tracción sobre el periostio inflamado. Resulta mucho más efectivo reducir temporalmente el volumen de salto, descargar el gemelo con rodillo sin presionar el hueso e iniciar contracciones isométricas muy suaves y controladas."
+    },
+    {
+      "question": "¿Cómo distinguir la periostitis tibial de una fractura por estrés al entrenar con comba?",
+      "answer": "La periostitis tibial genera una molestia difusa a lo largo de cuatro o más centímetros por el borde interno de la espinilla y suele ceder tras calentar unos minutos. Una fractura por estrés provoca dolor agudo en un punto óseo muy concreto que empeora progresivamente con cada impacto, duele al caminar o saltar en una pierna y molesta en reposo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-temporizadores-intervalos-boxeo-hiit",
+    "mejores-plantillas-proteccion-articular-saltar",
+    "gymboss-classic-interval-timer",
+    "cuantas-calorias-se-queman-saltando-la-cuerda",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

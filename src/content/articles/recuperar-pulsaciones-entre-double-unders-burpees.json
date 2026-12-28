@@ -1,0 +1,249 @@
+{
+  "id": 238,
+  "slug": "recuperar-pulsaciones-entre-double-unders-burpees",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-velocidad-crossfit",
+  "title": "Control de Respiración Entre Double Unders, Burpees y Thrusters",
+  "metaDescription": "Guía técnica en español sobre control respiracion double unders en wod: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones de.",
+  "primaryKeyword": "control respiracion double unders en wod",
+  "secondaryKeywords": [
+    "cuerdas velocidad crossfit",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver control respiracion double unders en wod con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "CrossFit, WOD metabólicos y double unders",
+    "cableDiameter": "2,0 – 2,5 mm (acero recubierto PVC)",
+    "handleMaterial": "Aluminio ligero con doble rodamiento",
+    "surfaceNote": "Caucho de box o esterilla protectora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El control respiracion double unders en wod consiste en evitar la apnea en thrusters y burpees, realizar dos exhalaciones profundas de tres segundos antes de agarrar la comba y sostener una salida rítmica de aire cada dos o tres saltos dobles. Al soltar trapecios y ordenar el ciclo respiratorio en la transición, estabilizas entre 8 y 12 pulsaciones sin tropezar.",
+  "comparisonTable": {
+    "caption": "Patrón respiratorio y pulso en un WOD con comba, burpees y thrusters",
+    "headers": [
+      "Fase",
+      "Estrés ventilatorio",
+      "Patrón respiratorio",
+      "Pulso",
+      "Clave técnica"
+    ],
+    "rows": [
+      [
+        "Thrusters",
+        "Compresión torácica",
+        "Inhalar abajo, exhalar arriba",
+        "165–180 lpm",
+        "Evitar apnea arriba"
+      ],
+      [
+        "Burpees",
+        "Cambio postural",
+        "Exhalar al bajar y subir",
+        "170–185 lpm",
+        "Ritmo continuo"
+      ],
+      [
+        "Transición (3–5 s)",
+        "Deuda de oxígeno",
+        "2 ciclos nasal–oral lentos",
+        "-8 a -12 lpm",
+        "Soltar trapecios"
+      ],
+      [
+        "Double unders",
+        "Precisión en fatiga",
+        "Exhalar cada 2–3 giros",
+        "160–175 lpm",
+        "Rebote bajo y ágil"
+      ],
+      [
+        "Descarga activa",
+        "Fatiga de gemelos",
+        "Exhalación prolongada",
+        "145–160 lpm",
+        "Dos simples tras fallo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picsil Bee Rope",
+      "badge": "Estabilidad en Fatiga",
+      "bestFor": "Enlazar double unders tras bloques exigentes de burpees y barra",
+      "category": "Cuerda de velocidad CrossFit",
+      "cableMaterial": "Acero recubierto PVC de 2,5 mm",
+      "bearingType": "Doble rodamiento integrado",
+      "priceRange": "29 € – 39 €",
+      "keySpecs": [
+        "Cable PVC 2,5 mm",
+        "Autoajuste sin llaves",
+        "Aluminio de 14 cm",
+        "Doble rodamiento"
+      ],
+      "pros": [
+        "Cable de 2,5 mm con gran retorno táctil sobre 175 lpm",
+        "Autoajuste rápido sin llaves ni tornillos sueltos",
+        "Mangos ergonómicos que alivian antebrazos cargados"
+      ],
+      "cons": [
+        "Menos veloz en punta que hilos desnudos de 1,8 mm",
+        "Exige esterilla sobre hormigón abrasivo"
+      ],
+      "analysis": "Cuando llegas a la cuerda para saltar tras veinte burpees o una serie intensa de thrusters, tus antebrazos acumulan lactato y la ventilación va al límite. En ese momento, un cable ultrafino desaparece bajo la percepción de tus muñecas y dispara los enganches. La Picsil Bee Rope resuelve ese problema mediante su cable de acero recubierto de 2,5 mm y sus mangos de aluminio ligero de 14 cm con doble rodamiento. Ese grosor ofrece la masa exacta para sentir el arco de la soga en el aire sin tensar los dedos, ayudándote a relajar hombros y sostener una respiración rítmica. Además, su sistema de autoajuste rápido sin herramientas permite calibrar la altura exacta al esternón en pocos segundos, aportando fiabilidad constante en cualquier entrenamiento comba cardio o competición funcional de alta densidad metabólica.",
+      "queryES": "Picsil Bee Rope comba velocidad",
+      "queryUS": "Picsil Bee Rope speed jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-dispara-el-pulso-en-este-triplete",
+      "heading": "Por qué se dispara el pulso al mezclar thrusters, burpees y comba",
+      "level": 2,
+      "paragraphs": [
+        "Combinar thrusters, burpees y saltos dobles genera una demanda ventilatoria alta. En el thruster, la barra sobre los hombros comprime el tórax y provoca apneas involuntarias que retienen dióxido de carbono.",
+        "En los burpees, alternar suelo y extensión altera la presión mientras comprimes el diafragma. Tomar la comba justo después en hiperventilación tensa el cuello y multiplica los fallos."
+      ],
+      "bullets": [
+        "Apnea en thrusters: acumula CO2 y dispara el jadeo.",
+        "Burpees rápidos: elevan el pulso por encima del 90 %.",
+        "Tropiezos con la soga: cortan la ventilación y suman estrés."
+      ]
+    },
+    {
+      "id": "paso-a-paso-control-respiracion-double-unders-wod",
+      "heading": "Protocolo paso a paso para controlar la respiración en double unders",
+      "level": 2,
+      "paragraphs": [
+        "El control respiracion double unders en wod empieza antes de levantar los mangos. Dedicar tres segundos a exhalar largo mientras caminas reduce ocho latidos y devuelve precisión.",
+        "Ya en el aire, ancla la respiración a la cadencia del cable. Evita jadeos altos; mantén la mandíbula suelta y exhala de forma rítmica cada dos saltos."
+      ],
+      "bullets": [
+        "Paso 1 — Transición: inhala dos segundos por nariz y exhala tres por boca.",
+        "Paso 2 — Postura: sacude las manos abajo para relajar antebrazos.",
+        "Paso 3 — Arranque: haz los primeros cinco saltos al 80 %.",
+        "Paso 4 — Ciclo: expulsa aire suave cada dos giros dobles."
+      ],
+      "callout": {
+        "label": "Regla de los 3 segundos",
+        "text": "Invertir tres segundos en dos exhalaciones profundas antes de empezar cuesta menos tiempo que tropezar en la décima repetición."
+      }
+    },
+    {
+      "id": "como-respirar-en-thrusters-y-burpees-antes-de-saltar",
+      "heading": "Cómo respirar en thrusters y burpees antes de tomar la soga",
+      "level": 2,
+      "paragraphs": [
+        "No puedes corregir en la cuerda para saltar lo que desordenaste con la barra. En cada thruster, toma aire al descender y exhala con firmeza al empujar la carga sobre la cabeza.",
+        "En los burpees, usa dos exhalaciones por repetición: una al tocar el suelo y otra al subir caderas. Así llegas a las cuerdas velocidad crossfit con ritmo ventilatorio controlado."
+      ],
+      "bullets": [
+        "Parte las series de thrusters antes de perder fluidez respiratoria.",
+        "Mantén paso constante en burpees sin esprintar al inicio.",
+        "Abre los dedos camino a la comba para descargar el agarre."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-ajustes-de-tecnica",
+      "heading": "Errores habituales bajo fatiga y ajustes de técnica",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en la tecnica saltar la cuerda con pulso alto es encoger trapecios hacia las orejas. Esa rigidez eleva los mangos, acorta el arco útil y obliga a flexionar rodillas.",
+        "También perjudica usar cables ultrafinos de 1,5 mm cuando estás agotado. Un diámetro de 2,0 a 2,5 mm ofrece mejor referencia táctil del giro bajo fatiga muscular."
+      ],
+      "bullets": [
+        "Apretar los mangos con fuerza en lugar de guiar entre pulgar e índice.",
+        "Mirar al suelo en vez de mantener la vista al frente.",
+        "Acelerar muñecas sin estabilizar el rebote elástico de tobillos."
+      ]
+    },
+    {
+      "id": "progresion-practica-cuatro-semanas",
+      "heading": "Tabla práctica de progresión en cuatro semanas",
+      "level": 2,
+      "paragraphs": [
+        "Esta progresión enseña a bajar pulsaciones entre bloques dentro de un entrenamiento comba cardio real. Entrénala dos veces por semana priorizando series limpias sin tropiezos antes de subir repeticiones.",
+        "Registra cuántas repeticiones encadenas tras los burpees. Si fallas antes de tiempo, amplía la transición respiratoria a cinco segundos en la ronda siguiente."
+      ],
+      "table": {
+        "caption": "Progresión de 4 semanas para recuperar pulso en WODs",
+        "headers": [
+          "Semana",
+          "Bloque previo",
+          "Meta comba",
+          "Respiración",
+          "Volumen"
+        ],
+        "rows": [
+          [
+            "Semana 1",
+            "8 thrusters + 6 burpees",
+            "20 dobles",
+            "3 exhalaciones previas",
+            "4 × / 60 s"
+          ],
+          [
+            "Semana 2",
+            "10 thrusters + 8 burpees",
+            "30 dobles",
+            "2 ciclos 2 s / 3 s",
+            "5 × / 45 s"
+          ],
+          [
+            "Semana 3",
+            "12 thrusters + 10 burpees",
+            "40 dobles",
+            "Exhalar cada 2 giros",
+            "5 × / 30 s"
+          ],
+          [
+            "Semana 4",
+            "15 thrusters + 12 burpees",
+            "50 seguidos",
+            "Transición de 3 s",
+            "6 × / 20 s"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene parar tres o cinco segundos antes de empezar los double unders tras burpees?",
+      "answer": "Sí, cuando tu pulso se dispara tras una serie exigente de burpees, dedicar tres a cinco segundos a caminar hacia la comba y hacer dos exhalaciones profundas resulta más veloz que arrancar sin control. Esa breve pausa relaja los trapecios, estabiliza el ritmo cardíaco y evita tropiezos tempranos que rompen la concentración y te obligan a perder valiosos segundos reiniciando cada bloque."
+    },
+    {
+      "question": "¿Debo respirar por la nariz o por la boca durante los double unders en un WOD?",
+      "answer": "En un WOD metabólico necesitas máximo intercambio de aire, por lo que respirar solo por la nariz se queda corto muy pronto. Resulta mucho más eficaz usar la inhalación nasal en las transiciones breves para frenar la hiperventilación y pasar a una respiración mixta nasal-oral o bucal rítmica durante los saltos, coordinando una exhalación suave cada dos o tres giros dobles."
+    },
+    {
+      "question": "¿Por qué tropiezo más con la cuerda justo después de hacer thrusters?",
+      "answer": "Los thrusters fatigan directamente los deltoides anteriores, los antebrazos y los cuádriceps mientras comprimen la caja torácica con la barra sobre los hombros. Al sujetar la comba justo después, tiendes a encoger los trapecios y abrir demasiado los codos por cansancio acumulado, lo que acorta el arco efectivo del cable y provoca enganches continuos contra tus punteras, tobillos o pantorrillas."
+    },
+    {
+      "question": "¿Qué grosor de cable facilita mantener el ritmo con pulsaciones altas?",
+      "answer": "Para la mayoría de practicantes en WOD intensos, un cable de acero recubierto en PVC entre 2,0 mm y 2,5 mm ofrece el mejor compromiso. Aporta la inercia necesaria para percibir dónde pasa la soga bajo los pies cuando estás fatigado, sin exigir la fuerza extra en muñecas que demandan las cuerdas lastradas ni perder sensibilidad como los cables ultrafinos de competición."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-calidad-precio",
+    "mejores-cuerdas-velocidad-crossfit-double-unders",
+    "picsil-bee-rope",
+    "picsil-sphinx-rope",
+    "mejores-cuerdas-para-saltar-con-peso-lastre"
+  ]
+}

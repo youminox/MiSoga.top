@@ -1,0 +1,201 @@
+{
+  "id": 218,
+  "slug": "por-que-se-suelta-el-tope-al-saltar-rapido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "repuestos-mantenimiento-ajuste",
+  "title": "Por Qué Se Afloja el Tope del Cable en Pleno WOD y Cómo Fijarlo",
+  "metaDescription": "Guía técnica en español sobre solucion se suelta tope tornillo cuerda saltar: paso a paso, errores habituales, tabla práctica de progresión y.",
+  "primaryKeyword": "solucion se suelta tope tornillo cuerda saltar",
+  "secondaryKeywords": [
+    "repuestos mantenimiento ajuste",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver solucion se suelta tope tornillo cuerda saltar con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Cross-Training, Boxeo y Velocidad (Double Unders)",
+    "cableDiameter": "1,8 mm – 3,0 mm (acero desnudo o recubierto)",
+    "handleMaterial": "Aluminio CNC o polímero técnico con cabezal metálico",
+    "surfaceNote": "Revisar apriete, rosca y tapón protector antes de cada WOD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La solución más eficaz cuando se suelta el tope de tornillo en tu cuerda para saltar consiste en desengrasar el prisionero, retirar 2 mm de funda plástica solo bajo el punto de mordida para morder el alma metálica limpia, aplicar una gota de fijador de roscas medio azul y colocar el tapón de goma. Así anulas el deslizamiento por vibración centrífuga en saltos dobles.",
+  "comparisonTable": {
+    "caption": "Diagnóstico mecánico y solución progresiva cuando falla el tope de tornillo",
+    "headers": [
+      "Síntoma en el WOD",
+      "Causa mecánica",
+      "Acción inmediata",
+      "Solución definitiva",
+      "Frecuencia de revisión"
+    ],
+    "rows": [
+      [
+        "Cable patina 1-3 cm en dobles",
+        "Mordida sobre PVC blando",
+        "Reapretar con Allen 2 mm",
+        "Pelar 2 mm en asiento",
+        "Tras cada corte"
+      ],
+      [
+        "Tornillo gira libre al vibrar",
+        "Falta de retención roscada",
+        "Dos vueltas de cinta PTFE",
+        "Fijador azul medio 243",
+        "Cada cambio de cable"
+      ],
+      [
+        "Sobrante golpea la muñeca",
+        "Sin tapón o punta larga",
+        "Sujetar con termorretráctil",
+        "Cortar a 2 cm + tapón",
+        "Antes de cada WOD"
+      ],
+      [
+        "Llave patina en cabeza M3",
+        "Hexágono interior barrido",
+        "Cambiar por tornillo nuevo",
+        "Llave Allen Cr-V exacta",
+        "Mensual o con holgura"
+      ],
+      [
+        "Hilos rotos junto al tope",
+        "Punta afilada sin casquillo",
+        "Cortar punta y recorrer",
+        "Prisionero de punta plana",
+        "Cada 15 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picsil Bee Rope",
+      "badge": "Ajuste rápido sin llave Allen",
+      "bestFor": "Atletas cansados de perder mini tornillos M3 durante viajes o competencias",
+      "category": "Cuerda de velocidad con cierre roscado manual",
+      "cableMaterial": "Acero trenzado de 2,5 mm recubierto en PVC",
+      "bearingType": "Doble rodamiento de bolas sellado en el eje",
+      "priceRange": "20 € – 30 €",
+      "keySpecs": [
+        "Sistema de bloqueo manual mediante collarín moleteado sin Allen",
+        "Cable de 300 cm con diámetro estándar de 2,5 mm",
+        "Mangos ergonómicos de 13,5 cm y 110 g de peso total"
+      ],
+      "pros": [
+        "Permite reajustar la longitud en segundos entre bloques de entrenamiento",
+        "Menor riesgo de barrer roscas diminutas frente a prisioneros M3"
+      ],
+      "cons": [
+        "Conviene comprobar el apriete manual antes de series largas de dobles",
+        "El recubrimiento se marca rápido si se entrena sobre cemento áspero"
+      ],
+      "analysis": "Cuando el dolor de cabeza recurrente es que el prisionero lateral se afloja o la llave Allen de 1,5 mm se queda olvidada en casa, la Picsil Bee Rope propone una arquitectura práctica basada en un cabezal de rosca moleteada con pinza interna cónica. Al apretar con los dedos el collarín exterior, las mordazas distribuyen la presión alrededor del cable de 2,5 mm en lugar de clavar un único tornillo puntual sobre el recubrimiento plástico. Esa superficie de contacto repartida reduce la fatiga localizada del acero y evita muescas prematuras al acelerar en saltos dobles o triples. Basta girar el tope manualmente tras el calentamiento para confirmar que no cedió con los cambios de temperatura, ajustar el largo milimétrico si cambias de zapatillas y proteger la punta con su tapón de goma.",
+      "queryES": "Picsil Bee Rope comba saltar",
+      "queryUS": "Picsil Bee Rope jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-vibra-y-se-suelta-el-tope",
+      "heading": "Por qué se afloja el tope al acelerar la cadencia",
+      "level": 2,
+      "paragraphs": [
+        "En saltos simples suaves, una cuerda para saltar gira a unas 100 RPM con tracción moderada. Al encadenar saltos dobles o triples en un WOD, la cadencia sube a 170-210 RPM y la fuerza centrífuga dispara la carga sobre el cabezal.",
+        "Cada impacto contra el suelo envía una onda de choque hacia el tope metálico. Si el tornillo solo aprieta funda de PVC o nailon, el plástico cede por calor y crea holgura para que el cable patine."
+      ],
+      "bullets": [
+        "Fluencia del PVC: la fricción ablanda el recubrimiento bajo el prisionero.",
+        "Microvibración radial: sin retenedor, las roscas M3 retroceden giro a giro.",
+        "Sobrante largo: más de 4 cm libres actúan como péndulo."
+      ]
+    },
+    {
+      "id": "paso-a-paso-fijar-tornillo-sin-danar-cable",
+      "heading": "Cómo fijar el tornillo de tu comba paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Desmonta el tope y limpia tornillo y collarín con alcohol isopropílico para quitar grasa de fábrica. Si tu soga usa funda de 2,5 a 3 mm y patina, retira solo 2 mm de plástico en el asiento del prisionero.",
+        "Aplica una gota de fijador anaeróbico medio (azul 243) sobre la rosca, o dos vueltas de cinta PTFE si ajustarás el largo pronto. Aprieta con llave Allen endurecida hasta un tope firme y cierra la punta con tapón de goma."
+      ],
+      "bullets": [
+        "Desengrasa rosca y collarín antes de aplicar retenedor.",
+        "Asienta el tornillo sobre acero limpio o casquillo de latón.",
+        "Deja curar 20 minutos antes de saltar series rápidas.",
+        "Deja 1,5-2 cm de sobrante rematados con tapón."
+      ],
+      "callout": {
+        "label": "Advertencia mecánica",
+        "text": "Evita cianocrilato y fijador rojo permanente en aluminio: bloquean la rosca de por vida y parten la llave al cambiar el cable."
+      }
+    },
+    {
+      "id": "errores-habituales-apriete-y-roscas",
+      "heading": "Errores habituales que barren la rosca y dañan el cable",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en el box es apretar en exceso un prisionero M3 con la llave blanda de cortesía. Sus aristas se redondean rápido y deforman el hexágono interior del tornillo hasta inutilizarlo.",
+        "Tampoco fijes el tope sobre un pliegue doblado del cable ni saltes sin tapón final. Sin ese retenedor de goma, medio milímetro de holgura basta para que el tope salga disparado entre el caucho."
+      ],
+      "bullets": [
+        "No uses llaves imperiales aproximadas en tornillos métricos.",
+        "Desecha prisioneros con punta cónica que abran hilos del acero.",
+        "Comprueba que el cable gire libre sin rozar bordes afilados."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-tope-o-sistema-sujecion",
+      "heading": "Revisión preventiva y cuándo cambiar de sistema",
+      "level": 2,
+      "paragraphs": [
+        "Quien supera los 800 double unders semanales somete la unión a miles de flexiones térmicas. Adopta una rutina breve: tacto manual antes del WOD, control de par cada dos semanas y prisionero nuevo en cada cambio de cable.",
+        "Si el tornillo baila en el collarín o gira sin freno, la rosca del aluminio está fatigada. Sustituye el tope completo o elige una comba con cierre cónico moleteado o anclaje interno sin herramientas."
+      ],
+      "bullets": [
+        "Nivel inicial: verifica firmeza y tapón antes de saltar.",
+        "Nivel competitivo: lleva dos tornillos M3 y llave Cr-V de repuesto."
+      ],
+      "callout": {
+        "label": "Tip de mochila",
+        "text": "Guarda dos prisioneros M3 de punta plana, dos tapones de silicona y una llave Allen Cr-V de 2 mm en tu bolsa: salvan cualquier WOD."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor solución cuando se suelta el tope de tornillo en una cuerda para saltar?",
+      "answer": "La solución más fiable es limpiar las roscas con alcohol, retirar apenas dos milímetros de funda plástica donde apoya la punta del tornillo para morder el acero interior, aplicar una microgota de fijador de roscas azul de resistencia media y colocar un tapón de goma en el extremo. Así evitas que el PVC blando ceda por fricción y mantienes firme el ajuste durante series intensas de dobles."
+    },
+    {
+      "question": "¿Puedo usar pegamento instantáneo o Loctite rojo para fijar el tornillo de la comba?",
+      "answer": "No es recomendable utilizar pegamento instantáneo ni fijador rojo permanente en el tope de tu comba. Esos compuestos sellan el tornillo de acero contra el collarín de aluminio con demasiada dureza, lo que provoca que se barra la cabeza hexagonal al intentar soltarlo en el futuro. Usa siempre fijador anaeróbico azul de fuerza media o cinta de teflón PTFE si prefieres un ajuste reversible."
+    },
+    {
+      "question": "¿Es mejor pelar el recubrimiento de PVC donde aprieta el tornillo?",
+      "answer": "Sí, cuando entrenas a alta velocidad con cables recubiertos de 2,5 mm o 3 mm, pelar dos milímetros de PVC únicamente en el punto de contacto evita que el plástico se aplaste y genere holgura en pleno WOD. Si prefieres no descubrir el acero para evitar que se deshilache, intercala un casquillo metálico o usa un tope con tornillo de punta plana en lugar de punta cónica afilada."
+    },
+    {
+      "question": "¿Qué hago si ya se barrió la cabeza Allen del tornillo prisionero?",
+      "answer": "Si la llave gira libre dentro del tornillo pasado, coloca una tira fina de banda elástica plana entre la punta de la llave y el hueco hexagonal para ganar tracción, o utiliza una punta Torx ligeramente mayor encajada con suavidad. Una vez extraído, desecha el prisionero dañado, revisa que la rosca del tope siga sana e instala un tornillo nuevo de acero inoxidable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-repuesto-acero-cuerda-saltar",
+    "mejores-accesorios-fundas-cortacables-comba",
+    "picsil-cable-repuesto-acero",
+    "como-medir-longitud-cuerda-segun-estatura",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": 35,
+  "slug": "como-hacer-paso-del-boxeador-boxer-step",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-boxeo-combate",
+  "title": "Cómo Hacer el Paso del Boxeador (Boxer Step): Técnica y Ritmo",
+  "metaDescription": "Guía técnica en español sobre como hacer el paso del boxeador con cuerda: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "como hacer el paso del boxeador con cuerda",
+  "secondaryKeywords": [
+    "cuerdas boxeo combate",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver como hacer el paso del boxeador con cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Boxeo técnico, juego de pies y resistencia cardiovascular",
+    "cableDiameter": "4,5 mm – 5,0 mm (PVC sólido) o cuero tradicional",
+    "handleMaterial": "Polímero largo antideslizante (16 – 20 cm)",
+    "surfaceNote": "Entrenar sobre tarima de madera, tatami o tapete de caucho de 6 mm"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aprender cómo hacer el paso del boxeador con cuerda, traslada cerca del 70 % de tu peso a una pierna en cada giro mientras la otra roza el suelo con el metatarso. Mantén los codos pegados al torso, gira solo desde las muñecas elevando los pies 2 o 3 cm y alterna apoyos en ritmos 2-2 o 1-1 para encadenar asaltos de tres minutos sin fatigar los gemelos.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de progresión para automatizar el paso del boxeador",
+    "headers": [
+      "Fase",
+      "Patrón",
+      "Cadencia",
+      "Bloque",
+      "Foco técnico"
+    ],
+    "rows": [
+      [
+        "1. Sin cuerda",
+        "Cambio peso 70/30",
+        "110–120 ppm",
+        "3 x 60 s",
+        "Traslado lateral de cadera"
+      ],
+      [
+        "2. Ritmo 2-2",
+        "2 derecha / 2 izquierda",
+        "120–130 rpm",
+        "4 x 45 s",
+        "Sincronizar giro y doble toque"
+      ],
+      [
+        "3. Alterno 1-1",
+        "1 apoyo por pierna",
+        "130–145 rpm",
+        "4 x 90 s",
+        "Arco bajo y pie libre suelto"
+      ],
+      [
+        "4. Desplazamientos",
+        "1-1 con giros",
+        "140–160 rpm",
+        "3 x 3 min",
+        "Muñecas fijas al moverse"
+      ],
+      [
+        "5. Asaltos boxeo",
+        "Alterno + cambios",
+        "145–170 rpm",
+        "5 x 3 min",
+        "Regular aire sin detener la comba"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Boxer 5mm PVC",
+      "badge": "Referencia para Boxer Step",
+      "bestFor": "Boxeadores que buscan feedback táctil nítido para coordinar el paso del boxeador",
+      "category": "Comba de PVC sólido para boxeo",
+      "cableMaterial": "PVC macizo de 5,0 mm con núcleo anti-estiramiento",
+      "bearingType": "Eje directo de baja fricción sin holguras",
+      "priceRange": "18 € – 26 € / $18 – $24 USD",
+      "keySpecs": [
+        "Cordón PVC de 5,0 mm",
+        "Mangos largos de 20 cm",
+        "Longitud 3,05 m con snap-lock"
+      ],
+      "pros": [
+        "Transmite con claridad dónde pasa el arco",
+        "Ideal para cruces y sesiones largas"
+      ],
+      "cons": [
+        "Se endurece en exteriores fríos",
+        "Más lenta que acero en dobles"
+      ],
+      "analysis": "Al practicar cómo hacer el paso del boxeador con cuerda, el peso del cordón resulta decisivo frente a los cables ultrafinos de velocidad. La Elite SRS Boxer 5mm PVC incorpora un cordón macizo de 5 milímetros con núcleo anti-estiramiento que te hace sentir exactamente dónde viaja el arco en cada rotación, reduciendo tropiezos al alternar apoyos. Sus mangos extralargos de 20 centímetros en polímero resistente acercan la salida de la soga hacia la línea media del cuerpo, lo que facilita los desplazamientos laterales, cambios de ritmo y cruces entre asaltos sin tensar los hombros. Además, su eje de giro directo soporta sesiones exigentes sobre tarima, caucho o pavimento liso sin coger holguras, y el cierre snap-lock ajusta sus 3,05 metros originales en segundos sin herramientas ni recortes definitivos el primer día.",
+      "queryES": "Elite SRS Boxer Jump Rope 5mm PVC",
+      "queryUS": "Elite SRS Boxer 5mm PVC Jump Rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-del-paso-del-boxeador",
+      "heading": "Por qué el paso del boxeador ahorra energía frente al salto básico",
+      "level": 2,
+      "paragraphs": [
+        "Al saltar con ambos pies juntos, tus dos gemelos absorben el peso completo en cada aterrizaje. Ese impacto simétrico agota la pantorrilla en pocos minutos y eleva el pulso antes de completar el primer asalto.",
+        "El boxer step sustituye ese rebote rígido por un balanceo alterno: cerca del 70 % de la carga recae sobre una pierna mientras el pie contrario roza el piso con el metatarso. Esa micro-descarga sostiene el cardio con menor fatiga local."
+      ],
+      "bullets": [
+        "Reduce la tensión acumulada en sóleos y tendón de Aquiles.",
+        "Transfiere el traslado real de peso usado al desplazarse en el ring.",
+        "Permite bajar pulsaciones sin detener el giro de la comba."
+      ]
+    },
+    {
+      "id": "progresion-paso-a-paso-sin-y-con-cuerda",
+      "heading": "Progresión paso a paso para ejecutar la técnica con fluidez",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al empezar es acelerar los pies antes de dominar el cambio de peso. Dedica dos minutos iniciales a balancear la cadera de un lado a otro sin cuerda para fijar el ritmo lateral.",
+        "Después introduce la soga con el patrón 2-2: dos rebotes cortos sobre el pie derecho y dos sobre el izquierdo. Cuando ese apoyo sea cómodo, pasa al ritmo 1-1 clásico alternando en cada giro."
+      ],
+      "bullets": [
+        "Sin cuerda: traslada el peso 70/30 mientras simulas giros de muñeca.",
+        "Patrón 2-2: dos toques suaves por lado manteniendo el pecho erguido.",
+        "Patrón 1-1: un apoyo dominante por rotación y pie libre casi descargado."
+      ],
+      "callout": {
+        "label": "Clave biomecánica",
+        "text": "Empuja el suelo con el metatarso de la pierna de apoyo en lugar de levantar las rodillas hacia atrás. Cuanto más rasantes pasen las punteras, más económico resulta el paso."
+      }
+    },
+    {
+      "id": "postura-munecas-y-cadencia",
+      "heading": "Control de muñecas, longitud de soga y cadencia ideal",
+      "level": 2,
+      "paragraphs": [
+        "La postura superior decide la estabilidad de toda la serie. Pega los codos a las costillas, sitúa las manos ligeramente delante de la cadera y dibuja círculos compactos únicamente con las muñecas.",
+        "Para esta disciplina funciona mejor una cuerda para saltar de PVC de 4,5 a 5 mm o de cuero que un cable metálico fino. Su masa intermedia dibuja una parábola estable entre 130 y 150 revoluciones por minuto."
+      ],
+      "bullets": [
+        "Medida óptima: al pisar el centro, los topes alcanzan entre pecho y axila.",
+        "Superficie recomendada: tarima, tatami o tapete de caucho de 6 mm."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-aprender",
+      "heading": "Errores habituales que frenan el ritmo y cómo corregirlos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos deportistas creen ejecutar el paso del boxeador cuando en realidad corren en el sitio levantando los talones hacia los glúteos. Ese gesto vertical rompe el eje lateral y provoca enganches en la puntera trasera.",
+        "Tampoco repartas el peso al 50 % moviendo los pies más rápido que las muñecas. Si la cadera no viaja sobre la pierna de apoyo, la coordinación se pierde tras cinco giros y obliga a frenar."
+      ],
+      "bullets": [
+        "Saltar alto (más de 4 cm): mantén la mirada al frente y tobillos reactivos.",
+        "Apoyar el talón libre: conserva siempre el contacto sobre la almohadilla plantar.",
+        "Abrir los brazos por fatiga: grábate de frente para revisar la línea de codos."
+      ]
+    },
+    {
+      "id": "rutina-por-asaltos-boxeo-cardio",
+      "heading": "Rutina práctica por asaltos para consolidar el movimiento",
+      "level": 2,
+      "paragraphs": [
+        "La vía más directa para automatizar el gesto es trabajar por asaltos cronometrados como en combate. Empieza con cuatro bloques de dos minutos y progresa gradualmente hacia asaltos completos de tres minutos.",
+        "Si fallas en mitad de la ronda, evita parar el cronómetro: recoge la comba, retoma cinco segundos el ritmo 2-2 y vuelve al alterno 1-1 para entrenar la calma bajo cansancio."
+      ],
+      "callout": {
+        "label": "Protocolo de 15 minutos",
+        "text": "Completa 4 asaltos de 3 minutos con 1 minuto de pausa activa: primer minuto en 2-2 suave, segundo minuto en paso 1-1 fluido y tercero alternando 20 segundos vivos con 10 de control."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se cansan menos los gemelos con el paso del boxeador que saltando con ambos pies?",
+      "answer": "Al trasladar alrededor del 70 % de tu peso corporal a una pierna en cada rotación mientras la otra apenas roza el piso, cada pantorrilla obtiene un micro-descanso alterno en cada ciclo completo. Ese reparto evita la contracción continua simultánea de ambos gemelos, alivia la carga sobre el tendón de Aquiles y permite sostener varios asaltos de tres minutos con mucha menor fatiga muscular."
+    },
+    {
+      "question": "¿Qué tipo de cuerda para saltar conviene más para aprender el boxer step?",
+      "answer": "Conviene empezar con una comba de PVC sólido de entre 4,5 y 5 mm o una soga de cuero tradicional. Ese peso moderado ofrece una señal táctil muy nítida del arco al pasar sobre la cabeza y frente a las zapatillas, mientras que los cables ultrafinos de acero giran demasiado rápido y dificultan sincronizar el traslado lateral de cadera durante las primeras semanas."
+    },
+    {
+      "question": "¿Qué altura de salto y cadencia son ideales en esta técnica?",
+      "answer": "Basta con despegar los pies entre 2 y 3 centímetros del suelo en cada pase del cordón, lo justo para librar el diámetro del cable sin encoger las rodillas hacia atrás ni golpear fuerte al caer. Para consolidar la técnica funciona muy bien una cadencia estable de 125 a 140 revoluciones por minuto, subiendo hacia 150 o 165 rpm en fases avanzadas."
+    },
+    {
+      "question": "¿Cuánto tiempo lleva automatizar el paso del boxeador si ya domino el salto básico?",
+      "answer": "Si ya encadenas 100 saltos básicos seguidos sin tropiezos, dedicar diez minutos diarios a la progresión 2-2 y 1-1 suele bastar para automatizar el gesto en una o dos semanas. La clave consiste en priorizar series cortas de 45 a 60 segundos con codos estables, torso relajado y muñecas activas antes que insistir cuando las pantorrillas pierden elasticidad por cansancio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-boxeo-mma",
+    "mejores-cuerdas-de-cuero-boxeo",
+    "everlast-classic-leather-jump-rope",
+    "everlast-evergrip-pvc-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

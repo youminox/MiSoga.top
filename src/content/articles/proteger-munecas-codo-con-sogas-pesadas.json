@@ -1,0 +1,217 @@
+{
+  "id": 110,
+  "slug": "proteger-munecas-codo-con-sogas-pesadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-con-peso-lastre",
+  "title": "Cómo Proteger Muñecas y Epicóndilo al Entrenar con Sogas de 1 kg",
+  "metaDescription": "Guía técnica en español sobre evitar dolor munecas y codo cuerda pesada: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "evitar dolor munecas y codo cuerda pesada",
+  "secondaryKeywords": [
+    "cuerdas con peso lastre",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver evitar dolor munecas y codo cuerda pesada con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Acondicionamiento de fuerza-resistencia con soga pesada",
+    "cableDiameter": "9,5 mm – 14 mm (cuerda lastrada de 450 g a 1 kg+)",
+    "handleMaterial": "Aluminio moleteado o polímero ergonómico con doble rodamiento sellado",
+    "surfaceNote": "Caucho denso de 6–8 mm o tarima; evita cemento directo para impedir rebotes bruscos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1250,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar el dolor de muñecas y codo con una cuerda pesada de 1 kg, pega los codos a los costados, mantén el antebrazo alineado con un agarre neutro sin apretar en exceso el mango y genera el giro desde una rotación corta del antebrazo sin quebrar la muñeca. Limita las series iniciales a 20–30 segundos, usa doble rodamiento y progresa desde 250–450 gramos.",
+  "comparisonTable": {
+    "caption": "Progresión técnica según peso de la cuerda",
+    "headers": [
+      "Peso",
+      "Torque muñeca",
+      "Riesgo codo",
+      "Intervalo",
+      "Foco técnico"
+    ],
+    "rows": [
+      [
+        "100–150 g",
+        "Muy bajo",
+        "Mínimo",
+        "2–4 min",
+        "Giro fino de muñeca"
+      ],
+      [
+        "250–310 g",
+        "Bajo",
+        "Bajo",
+        "8 × 40 s / 25 s",
+        "Codos a 95°"
+      ],
+      [
+        "450–520 g",
+        "Moderado",
+        "Medio",
+        "8 × 30 s / 35 s",
+        "Agarre neutro"
+      ],
+      [
+        "900 g–1 kg",
+        "Alto",
+        "Alto en fatiga",
+        "8 × 20 s / 45 s",
+        "Rotación antebrazo"
+      ],
+      [
+        "1,3–2 kg",
+        "Muy alto",
+        "Crítico sin base",
+        "6 × 15 s / 60 s",
+        "Bloque hombro-tronco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Velites Earth 2.0",
+      "badge": "Progresión modular segura",
+      "bestFor": "Adaptar muñecas y codos antes de pasar a 1 kg",
+      "category": "Comba modular lastrada",
+      "cableMaterial": "Acero recubierto 4 mm (2,5/8 mm opc.)",
+      "bearingType": "Doble rodamiento sellado",
+      "priceRange": "55 € – 99 € / $60 – $110 USD",
+      "keySpecs": [
+        "310 g hasta >1,25 kg",
+        "Aluminio 15 mm",
+        "Lastres 50/100/200 g",
+        "Doble rodamiento"
+      ],
+      "pros": [
+        "Escala la carga protegiendo el epicóndilo",
+        "Rodamientos fluidos sin tirones axiales",
+        "Grosor ergonómico que evita apretar de más"
+      ],
+      "cons": [
+        "Cable 8 mm y pesas se venden aparte",
+        "No iguala el grosor de una battle rope"
+      ],
+      "analysis": "Saltar directamente con una soga de 1 kg sin acondicionar el tendón extensor común suele desencadenar epicondilitis lateral. La Velites Earth 2.0 evita ese salto brusco porque permite escalar la carga por etapas: partes de 310 gramos con su cable recubierto de 4 mm y añades bloques internos roscables de 50, 100 o 200 gramos por mango, o cambias al cable de 8 mm. Ese progreso gradual fortalece muñecas y antebrazos sin picos traumáticos de fuerza centrífuga. Sus mangos de aluminio aeroespacial de 15 mm ofrecen un agarre seguro sin obligarte a estrangular la empuñadura cuando aparece el sudor, mientras el doble rodamiento sellado disipa parte de la torsión en cada revolución. Es una opción fiable para construir tolerancia tendinosa antes de afrontar bloques exigentes de entrenamiento con comba pesada.",
+      "queryES": "Velites Earth 2.0 comba lastre",
+      "queryUS": "Velites Earth 2.0 weighted jump rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-muneca-epicondilo-soga-1kg",
+      "heading": "Por qué una soga de 1 kg sobrecarga muñecas y epicóndilo",
+      "level": 2,
+      "paragraphs": [
+        "Al pasar de una cuerda para saltar ligera de 110 gramos a una soga de 1 kg, la fuerza centrífuga en cada giro se multiplica casi por diez. Los flexores sostienen el mango mientras los extensores del carpo estabilizan el arco.",
+        "Cuando quiebras la muñeca hacia arriba o hacia fuera en vez de mantenerla neutra, los tendones del epicóndilo lateral sufren microtracciones continuas que provocan dolor en la cara externa del codo o irritación carpiana."
+      ],
+      "bullets": [
+        "Inercia alta: la masa del cable tracciona hacia delante en cada vuelta.",
+        "Agarre rígido: apretar en exceso bloquea el antebrazo y carga tendones.",
+        "Fricción axial: sin rodamientos fluidos aumenta la torsión en muñeca."
+      ],
+      "callout": {
+        "label": "Dato biomecánico",
+        "text": "Una comba de 1 kg a 65 RPM genera varios kilos de tracción dinámica sobre el tendón extensor si alejas los codos."
+      }
+    },
+    {
+      "id": "tecnica-agarre-postura-evitar-dolor",
+      "heading": "Técnica correcta de agarre y postura para proteger las articulaciones",
+      "level": 2,
+      "paragraphs": [
+        "Una correcta técnica para saltar la cuerda pesada traslada el giro desde la muñeca hacia una rotación corta del antebrazo y hombro. Sujeta los mangos con firmeza media, sin tensar nudillos ni trapecios.",
+        "Mantén los codos pegados a los costados a unos 95 grados y las manos a la altura de la cadera. Así la muñeca sigue alineada con el antebrazo y los rodamientos absorben la rotación."
+      ],
+      "bullets": [
+        "Muñeca neutra: evita flexiones o extensiones bruscas al bajar el cable.",
+        "Brazos compactos: separa las manos 15 cm de la cadera sin abrir los codos.",
+        "Longitud justa: pisando el centro, los mangos deben llegar bajo el pecho."
+      ]
+    },
+    {
+      "id": "calentamiento-articular-y-ejercicios-preventivos",
+      "heading": "Calentamiento específico y fortalecimiento excéntrico del antebrazo",
+      "level": 2,
+      "paragraphs": [
+        "Nunca comiences series con cuerdas con peso lastre de 1 kg en frío. Dedica cinco minutos a movilizar muñecas, antebrazos y hombros, seguidos de un minuto suave con comba ligera para preparar los tendones.",
+        "Fuera del entrenamiento con comba cardio, el tendón del epicóndilo responde mejor al trabajo excéntrico lento que al estiramiento agresivo. Reforzar extensores y rotadores dos días semanales mejora su tolerancia mecánica."
+      ],
+      "bullets": [
+        "Movilidad previa: círculos lentos de muñeca y giros de antebrazo durante 3 minutos.",
+        "Extensión excéntrica: sube mancuerna de 1–2 kg con ayuda y baja en 4 segundos (3 × 12).",
+        "Pronosupinación lenta: rota una carga ligera lateralmente con codo pegado (2 × 15)."
+      ]
+    },
+    {
+      "id": "progresion-cargas-e-intervalos-seguros",
+      "heading": "Progresión hacia 1 kg, duración de intervalos y superficie ideal",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar dolor en muñecas y codo con cuerda pesada, nunca copies la duración de una soga rápida. Un kilo exige intervalos cortos de 15 a 30 segundos antes de que falle el agarre.",
+        "Entrena sobre tarima, caucho de 6 mm o alfombrilla densa. Si el cable de 1 kg golpea cemento desnudo, el rebote duro transmite vibración directa hacia carpo y epicóndilo."
+      ],
+      "bullets": [
+        "Deja 48 horas entre sesiones pesadas para recuperar el tendón.",
+        "Alterna días con cable ligero de PVC para sumar volumen cardio.",
+        "Corta la serie en cuanto los antebrazos pierdan alineación."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-protocolo-si-duele",
+      "heading": "Errores habituales y protocolo si aparece molestia en el codo",
+      "level": 2,
+      "paragraphs": [
+        "Intentar cruces o saltos dobles con 1 kg multiplica las torsiones laterales de la muñeca. Limita la sesión al salto básico bajo o paso alterno estable, evitando gestos asimétricos.",
+        "Distingue la fatiga muscular simétrica del antebrazo de un pinchazo en el hueso externo del codo. Si duele al apretar la mano o extender dedos, para la soga pesada siete a catorce días."
+      ],
+      "bullets": [
+        "Evita cables largos que obliguen a elevar los brazos y tensar los codos.",
+        "Descarta mangos finos resbaladizos que exijan apretar demasiado al sudar.",
+        "Retoma tras molestia con cable de 250 g en bloques breves de 20 segundos."
+      ],
+      "callout": {
+        "label": "Señal de alarma",
+        "text": "Si duele al palpar el relieve externo del codo o empeora al día siguiente, suspende la soga lastrada y acude a fisioterapia."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me duele la parte externa del codo al entrenar con soga de 1 kg?",
+      "answer": "Ese dolor suele indicar irritación del tendón extensor común en el epicóndilo lateral del húmero. Aparece cuando giras una cuerda pesada quebrando la muñeca, abriendo los codos hacia fuera o apretando el mango al máximo, lo que somete al antebrazo a tracción excesiva. Corregir la postura, acortar las series a 20 segundos y emplear rodamientos fluidos frena la sobrecarga tendinosa."
+    },
+    {
+      "question": "¿Es mejor una cuerda de 1 kg con rodamientos que una battle rope rígida?",
+      "answer": "Sí, para proteger muñecas y codos conviene elegir una soga pesada con doble rodamiento sellado. Los rodamientos permiten que el cable rote sobre su eje sin transmitir torsión directa hacia el carpo ni obligarte a girar toda la mano en cada revolución. Si entrenas con una cuerda textil rígida sin rodamientos, limita cada intervalo a 15 segundos y mantén muñecas firmes."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para usar una cuerda de 1 kg si soy principiante?",
+      "answer": "Si empiezas desde cero con la comba, acumula primero seis a ocho semanas de base con cuerdas de 100 a 250 gramos, pasa luego a un cable de 450 gramos durante un mes y solo después introduce intervalos breves de 1 kg. Aunque tu capacidad aeróbica mejore rápido, los tendones del antebrazo necesitan más semanas para tolerar fuerzas centrífugas altas."
+    },
+    {
+      "question": "¿Sirven las muñequeras o bandas de epicondilitis para saltar con peso?",
+      "answer": "Una banda de descarga para epicondilitis o una muñequera semirrígida pueden aliviar la tensión en fases de retorno controlado, pero nunca deben tapar un dolor activo ni compensar una mala técnica de giro. Lo prioritario es bajar a un cable de 250–450 gramos, acortar cada serie, alinear muñeca y antebrazo y reforzar los extensores con ejercicios excéntricos suaves dos días semanales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-para-saltar-con-peso-lastre",
+    "mejores-sogas-pesadas-battle-jump-rope",
+    "velites-earth-2-0",
+    "crossrope-get-lean-set",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}

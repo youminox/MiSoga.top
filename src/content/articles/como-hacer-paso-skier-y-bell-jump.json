@@ -1,0 +1,215 @@
+{
+  "id": 230,
+  "slug": "como-hacer-paso-skier-y-bell-jump",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-cuentas-freestyle",
+  "title": "Variaciones Dinámicas: Paso Esquiador (Skier) y Campana (Bell Jump)",
+  "metaDescription": "Guía técnica en español sobre paso esquiador y campana saltando la cuerda: paso a paso, errores habituales, tabla práctica de progresión y recomendaciones.",
+  "primaryKeyword": "paso esquiador y campana saltando la cuerda",
+  "secondaryKeywords": [
+    "cuerdas cuentas freestyle",
+    "tecnica saltar la cuerda",
+    "entrenamiento comba cardio",
+    "guia misoga"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica para resolver paso esquiador y campana saltando la cuerda con progresión y tabla técnica",
+  "amazonBrandsModels": [],
+  "ropeSpecBadge": {
+    "discipline": "Freestyle técnico, agilidad multidireccional y cardio dinámico",
+    "cableDiameter": "Cuentas de 1\" (2,54 cm) o PVC sólido de 4,5 – 5,0 mm",
+    "handleMaterial": "Polímero irrompible de 5\" a 8\" con giro directo",
+    "surfaceNote": "Tarima de madera, caucho de 6 mm o pista lisa de cemento pulido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar el paso esquiador y campana saltando la cuerda con fluidez, mantén ambos pies juntos y desacopla los tobillos del giro constante de las muñecas. En el skier desplázate lateralmente de lado a lado entre 10 y 15 cm por salto, mientras que en el bell jump avanzas y retrocedes sobre una línea imaginaria amortiguando siempre sobre los metatarsos y manteniendo el torso estable.",
+  "comparisonTable": {
+    "caption": "Progresión técnica para Paso Esquiador (Skier) y Campana (Bell Jump)",
+    "headers": [
+      "Fase",
+      "Eje",
+      "Amplitud",
+      "Cadencia",
+      "Foco técnico"
+    ],
+    "rows": [
+      [
+        "1. Sin cuerda",
+        "Lateral / sagital",
+        "10–12 cm",
+        "110–120 ppm",
+        "Pies juntos y rodillas blandas"
+      ],
+      [
+        "2. Skier",
+        "Lateral (izq./der.)",
+        "12–15 cm",
+        "115–135 rpm",
+        "Hombros quietos al oscilar"
+      ],
+      [
+        "3. Bell Jump",
+        "Sagital (del./atrás)",
+        "12–15 cm",
+        "115–135 rpm",
+        "Torso recto sin echarse atrás"
+      ],
+      [
+        "4. Mix 2:2",
+        "2 Skier + 2 Bell",
+        "10–14 cm",
+        "125–145 rpm",
+        "Transición en punto muerto"
+      ],
+      [
+        "5. Cruz 4 ejes",
+        "Box continuo",
+        "10–12 cm",
+        "130–150 rpm",
+        "Muñecas fijas junto a cadera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Elite SRS Core Beaded",
+      "badge": "Estándar Freestyle",
+      "bestFor": "Saltadores que practican desplazamientos laterales y frontales con lectura nítida del arco",
+      "category": "Cuerda para saltar de cuentas 1\"",
+      "cableMaterial": "Cuentas 1\" sobre nailon trenzado",
+      "bearingType": "Giro directo con arandela interna",
+      "priceRange": "20 € – 29 € / $20 – $25 USD",
+      "keySpecs": [
+        "Cuentas de 1\" (2,54 cm)",
+        "Mangos 5\" irrompibles",
+        "Longitud 3,05 m ajustable"
+      ],
+      "pros": [
+        "Feedback acústico y táctil claro en suelo duro",
+        "Arco estable sin deformarse en cambios de eje"
+      ],
+      "cons": [
+        "Más lenta que acero en dobles seguidos",
+        "Mangos lisos si sudas mucho"
+      ],
+      "analysis": "Al trabajar variaciones dinámicas como el paso esquiador y la campana, el comportamiento de la cuerda para saltar marca la diferencia entre fluir o tropezar al tercer giro. Un cable metálico demasiado liviano pierde tensión cuando el cuerpo se desplaza lateralmente, provocando bucles irregulares. La Elite SRS Core Beaded resuelve ese problema mediante cuentas de polímero de una pulgada montadas sobre nailon trenzado, una distribución de masa uniforme que conserva un arco redondo y predecible en cada cambio de eje. Además, el clic regular de las cuentas contra el piso actúa como metrónomo natural para sincronizar el rebote de los tobillos sin mirar abajo. Sus mangos cortos de cinco pulgadas aguantan golpes frecuentes en suelo duro, integran arandela de giro suave sin rodamientos y permiten acortar la soga con precisión retirando cuentas simétricas.",
+      "queryES": "Elite SRS Core Beaded Jump Rope",
+      "queryUS": "Elite SRS Core Beaded Jump Rope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-paso-skier-y-bell-jump",
+      "heading": "En qué consisten el paso esquiador (skier) y la campana (bell jump)",
+      "level": 2,
+      "paragraphs": [
+        "El paso esquiador y la campana marcan la transición del rebote estático al desplazamiento multidireccional con comba. Ambos mantienen los pies juntos mientras las piernas trazan un péndulo corto bajo un torso firme.",
+        "En el skier saltas de izquierda a derecha en el plano frontal, imitando el slalom. En el bell jump avanzas y retrocedes sobre una línea transversal como una campana, fortaleciendo tobillos."
+      ],
+      "bullets": [
+        "Skier: desplazamiento lateral en el plano frontal.",
+        "Bell Jump: desplazamiento adelante-atrás en el plano sagital.",
+        "Mejora reflejos plantares y variedad cardiovascular."
+      ]
+    },
+    {
+      "id": "biomecanica-pies-juntos-y-munecas",
+      "heading": "Biomecánica del péndulo inferior y control de muñecas",
+      "level": 2,
+      "paragraphs": [
+        "Para encadenar ambos pasos sin tropiezos disocia hombros y cadera. Mientras los pies oscilan lateralmente o adelante y atrás, las manos quedan quietas junto a los bolsillos girando solo desde las muñecas.",
+        "Mantén rodillas blandas, tobillos pegados y apoyo exclusivo en metatarsos sin golpear talones. Un despegue rasante de dos o tres centímetros basta para librar la soga."
+      ],
+      "bullets": [
+        "Codos junto a costillas y antebrazos neutros.",
+        "Amplitud corta de 10 a 15 cm por salto.",
+        "Vista fija al frente sin bajar la cabeza."
+      ],
+      "callout": {
+        "label": "Clave postural",
+        "text": "Imagina equilibrar un vaso sobre la coronilla: tus pies oscilan como un péndulo bajo la cadera mientras cabeza y hombros quedan centrados."
+      }
+    },
+    {
+      "id": "progresion-paso-a-paso-desde-cero",
+      "heading": "Progresión paso a paso para dominar ambos movimientos",
+      "level": 2,
+      "paragraphs": [
+        "Intentar series largas el primer día genera tensión en hombros y gemelos. Usa una línea del piso —junta de tarima o cinta— como guía espacial en cuatro fases breves.",
+        "Empieza sin cuerda para fijar la amplitud. Después integra la comba de cuentas intercalando cuatro saltos básicos antes de pasar al ritmo continuo y combinar ambas variaciones."
+      ],
+      "bullets": [
+        "Sin soga: 3 x 30 s saltando lateral y sagitalmente sobre línea.",
+        "Patrón 4 + 4: cuatro básicos y cuatro skier; repite en campana.",
+        "Continuo: bloques de 30 s manteniendo sonido regular.",
+        "Mix 2:2: dos esquiadores y dos campanas sin pausa neutra."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-correcciones",
+      "heading": "Errores habituales al saltar en skier y bell jump",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es abrir el desplazamiento más de veinte centímetros. Saltar demasiado lejos gira la cadera, inclina los hombros y acorta el arco útil en un lateral.",
+        "En el bell jump suele echarse el tronco atrás al avanzar los pies. Limitar cada salto al ancho de una zapatilla corrige la postura y evita enganches."
+      ],
+      "bullets": [
+        "Separar tobillos: sujeta un pañuelo entre los pies sin cuerda.",
+        "Acelerar muñecas: cuenta «uno, dos, tres, cuatro» a pulso constante.",
+        "Mirar al piso: fija la vista a tres metros al frente."
+      ]
+    },
+    {
+      "id": "combinaciones-freestyle-y-rutina-cardio",
+      "heading": "Combinaciones freestyle, rutina HIIT y ajuste de la soga",
+      "level": 2,
+      "paragraphs": [
+        "Al dominar ambos ejes puedes unirlos en cruz —izquierda, derecha, adelante, atrás— formando el patrón «four-way box», habitual en cuerdas cuentas freestyle para activar el core y sostener pulsaciones altas.",
+        "Usa una cuerda para saltar de cuentas de una pulgada o PVC de 5 mm ajustada al pecho medio; una comba corta penaliza el retroceso en campana."
+      ],
+      "bullets": [
+        "Enlaza 4 skier + 4 bell jump + 4 side swings sin parar.",
+        "Entrena sobre tarima o caucho de 6 mm para cuidar tobillos."
+      ],
+      "callout": {
+        "label": "Circuito de 10 minutos",
+        "text": "Completa 8 rondas de 40 s de trabajo y 20 s de pausa: alterna 10 s básicos, 10 s skier, 10 s campana y 10 s mix 2:2."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia técnica entre el paso esquiador y el bell jump con cuerda?",
+      "answer": "La diferencia principal está en el plano de desplazamiento manteniendo siempre ambos pies juntos. En el paso esquiador (skier) saltas de izquierda a derecha en el plano frontal, simulando el descenso de un esquiador entre puertas. En la campana (bell jump) te desplazas hacia delante y hacia atrás en el plano sagital sobre una línea imaginaria, como el movimiento pendular de una campana, manteniendo el torso erguido y estable."
+    },
+    {
+      "question": "¿Qué longitud y tipo de cuerda funcionan mejor para aprender skier y bell jump?",
+      "answer": "Resulta ideal utilizar una cuerda de cuentas de una pulgada o una comba de PVC sólido de 4,5 a 5 milímetros, ya que su peso repartido transmite con nitidez dónde pasa el arco bajo los pies. Al pisar el centro del cordón con una zapatilla, el extremo del cable o la base de los mangos debe alcanzar aproximadamente el pecho medio para disponer de margen limpio al desplazarte hacia atrás."
+    },
+    {
+      "question": "¿Por qué me tropiezo al pasar del skier al bell jump sin detener la soga?",
+      "answer": "El tropiezo suele deberse a que los brazos acompañan el giro de dirección o a que abres demasiado el desplazamiento por encima de veinte centímetros. Cuando la cadera se aleja del centro vertical, la cuerda queda descentrada respecto a un pie. Mantén los codos pegados al tronco, acorta el paso a diez o quince centímetros y realiza la transición justo cuando la comba cruza por encima de tu cabeza."
+    },
+    {
+      "question": "¿Cuántos centímetros conviene desplazarse en cada salto para no perder estabilidad?",
+      "answer": "La amplitud más eficiente se sitúa entre diez y quince centímetros a cada lado o adelante y atrás desde el eje neutro. Desplazamientos más amplios obligan a elevar en exceso las rodillas, fatigan prematuramente los gemelos y desestabilizan la rotación uniforme de las muñecas. Usar una junta del suelo o una línea de cinta adhesiva ayuda a calibrar la distancia exacta durante las primeras semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-cuentas-principiantes-freestyle",
+    "mejores-cuerdas-para-saltar-ninos-infantil",
+    "elite-srs-core-beaded-jump-rope",
+    "elite-srs-heavy-beaded-jump-rope",
+    "mejores-cuerdas-para-saltar-calidad-precio"
+  ]
+}
