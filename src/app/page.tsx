@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelRopeScrollFilm from "@/components/home/RavelRopeScrollFilm";
 import RavelRopeShowcaseSection from "@/components/home/RavelRopeShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import RopeLengthCalculator from "@/components/RopeLengthCalculator";
 import JumpRopeIntervalTimer from "@/components/JumpRopeIntervalTimer";
 
@@ -103,6 +104,9 @@ export default function HomePage() {
 
       {/* 4. Interactive Boxing, Tabata, HIIT & EMOM Interval Timer */}
       <JumpRopeIntervalTimer />
+
+      {/* 4b. Live Amazon Creators ES Star Products Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 5. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
