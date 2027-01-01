@@ -13,7 +13,8 @@ export const metadata: Metadata = {
 export default function TerminosCondicionesPage() {
   return (
     <article className="pb-20 pt-28 sm:pt-32">
-      <div className="wrap max-w-4xl space-y-6 rounded-[2rem] border border-[#100d0c]/12 bg-white p-8 shadow-sm sm:p-11">
+      <div className="wrap max-w-4xl">
+        <div className="space-y-6 rounded-[2rem] border border-[#100d0c]/12 bg-white p-5 shadow-sm sm:p-11 break-words">
         <h1 className="ravel-h text-3xl sm:text-5xl">Términos y Condiciones de Uso.</h1>
         <p className="text-[16px] leading-[1.7] text-[#100d0c]/85">
           El acceso y navegación por <strong>{SITE_DOMAIN}</strong>, titularidad de{" "}
@@ -42,6 +43,7 @@ export default function TerminosCondicionesPage() {
           enlaces de afiliado se formalizan exclusivamente dentro de Amazon bajo sus propios
           términos de venta y garantía.
         </p>
+      </div>
       </div>
     </article>
   );

@@ -13,7 +13,8 @@ export const metadata: Metadata = {
 export default function AvisoAfiliadosPage() {
   return (
     <article className="pb-20 pt-28 sm:pt-32">
-      <div className="wrap max-w-4xl space-y-6 rounded-[2rem] border border-[#100d0c]/12 bg-white p-8 shadow-sm sm:p-11">
+      <div className="wrap max-w-4xl">
+        <div className="space-y-6 rounded-[2rem] border border-[#100d0c]/12 bg-white p-5 shadow-sm sm:p-11 break-words">
         <h1 className="ravel-h text-3xl sm:text-5xl">Aviso de Afiliados de Amazon.</h1>
         <p className="text-[16px] leading-[1.7] text-[#100d0c]/85">
           <strong>{SITE_DOMAIN}</strong>, propiedad de{" "}
@@ -46,6 +47,7 @@ export default function AvisoAfiliadosPage() {
           en cualquier momento. El precio vigente será siempre el que figure en la ficha oficial del
           producto en Amazon al completar tu compra.
         </p>
+      </div>
       </div>
     </article>
   );
